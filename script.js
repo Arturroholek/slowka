@@ -164,6 +164,10 @@ function loadSubjects(){
     });
 }
 
+var SKELETON=new Array(7).join('<div class="skeleton"></div>');
+var ICON_MULTI='<i class="ph ph-checks"></i>Wybierz kilka';
+var ICON_CANCEL='<i class="ph ph-x"></i>Anuluj';
+
 function renderSubjectGrid(){
   var html='';
   for(var i=0;i<subjects.length;i++){
@@ -173,7 +177,7 @@ function renderSubjectGrid(){
         +'<span class="subject-info">'
         +'<span class="subject-name">'+s.name+'</span>'
         +'<span class="subject-desc">'+s.desc+'</span>'
-        +'</span></button>';
+        +'</span><i class="ph ph-caret-right subject-go" aria-hidden="true"></i></button>';
   }
   var grid=document.getElementById('subjectGrid');
   grid.innerHTML=html;
@@ -188,7 +192,7 @@ function renderSubjectGrid(){
 // ─── LOAD a subject's words JSON ─────────────────────────
 function loadSubject(idx){
   activeSubject = subjects[idx];
-  document.getElementById('subjectGrid').innerHTML='<div class="loading">Ładowanie…</div>';
+  document.getElementById('subjectGrid').innerHTML=SKELETON;
 
   fetch(activeSubject.file)
     .then(function(r){ return r.json(); })
@@ -230,7 +234,7 @@ function showPicker(){
   selectedCats = {};
   var mt = document.getElementById('multiToggle');
   mt.className = 'multi-toggle';
-  mt.textContent = '☑ Wybierz kilka';
+  mt.innerHTML = ICON_MULTI;
 
   document.getElementById('pickerTitle').textContent = activeSubject.name;
   document.getElementById('pickerSubtitle').textContent = activeSubject.desc;
@@ -278,10 +282,10 @@ function updateStartSelectedBtn(){
     allBtn.style.display='none';
     if(count>0){
       btn.className='start-selected-btn show';
-      btn.textContent='▶ Graj wybrane ('+count+')';
+      btn.innerHTML='<i class="ph-fill ph-play"></i>Graj wybrane ('+count+')';
     } else {
       btn.className='start-selected-btn show disabled';
-      btn.textContent='Zaznacz kategorie…';
+      btn.textContent='Zaznacz kategorie';
     }
   } else {
     allBtn.style.display='';
@@ -293,7 +297,7 @@ document.getElementById('multiToggle').addEventListener('click',function(){
   selectMode=!selectMode;
   selectedCats={};
   this.className='multi-toggle'+(selectMode?' active':'');
-  this.textContent=selectMode?'✕ Anuluj':'☑ Wybierz kilka';
+  this.innerHTML=selectMode?ICON_CANCEL:ICON_MULTI;
   renderCatGrid();
   updateStartSelectedBtn();
 });
@@ -309,7 +313,9 @@ function updateHardBtn(){
   var n=hardWords().length;
   btn.style.display=selectMode?'none':'';
   btn.className='hard-btn'+(n===0?' disabled':'');
-  btn.textContent=n===0?'☆ Trudne słówka — oznacz gwiazdką w quizie':'★ Trudne słówka ('+n+')';
+  btn.innerHTML=n===0
+    ?'<i class="ph ph-star"></i>Oznacz trudne słówka gwiazdką w quizie'
+    :'<i class="ph-fill ph-star"></i>Trudne słówka ('+n+')';
 }
 
 document.getElementById('allBtn').addEventListener('click',function(){ startQuiz('__all__'); });
@@ -329,7 +335,7 @@ document.getElementById('logoBtn').addEventListener('click',function(){
 // ─── QUIZ ─────────────────────────────────────────────────
 function catLabel(category){
   if(category==='__all__') return 'Wszystkie';
-  if(category==='__hard__') return '★ Trudne słówka';
+  if(category==='__hard__') return 'Trudne słówka';
   if(Array.isArray(category)){
     if(category.length<=2) return category.join(' + ');
     return category[0]+' + '+(category.length-1)+' innych';
@@ -374,6 +380,7 @@ function renderQuestion(){
   var wd=document.getElementById('wordDisplay');
   wd.textContent=w.pl;
   wd.className='word-display'+(w.pl.length>16?' vlong':w.pl.length>10?' long':'');
+  void wd.offsetWidth; wd.classList.add('enter');
   updateStarBtn();
 
   var inp=document.getElementById('answerInput');
@@ -390,7 +397,8 @@ function renderQuestion(){
     var cls=i<current?(historyBits[i]?' c':' w'):'';
     html+='<div class="streak-dot'+cls+'"></div>';
   }
-  document.getElementById('streaks').innerHTML=html;
+  // przy długich rundach kropki robią się nieczytelne - wtedy wystarczy pasek na górze
+  document.getElementById('streaks').innerHTML=queue.length<=40?html:'';
   setTimeout(function(){document.getElementById('answerInput').focus();},80);
 }
 
@@ -399,7 +407,7 @@ function updateStarBtn(){
   var w=queue[current];
   var on=!!w&&isHard(w);
   btn.className='star-btn'+(on?' on':'');
-  btn.textContent=on?'★':'☆';
+  btn.innerHTML=on?'<i class="ph-fill ph-star"></i>':'<i class="ph ph-star"></i>';
   var t=on?'Usuń z trudnych słówek':'Dodaj do trudnych słówek';
   btn.title=t;btn.setAttribute('aria-label',t);
 }
@@ -432,13 +440,13 @@ function check(){
     sessionCorrect++;historyBits[current]=true;
     inp.classList.add('correct');
     fb.className='feedback correct-fb show';
-    fb.innerHTML='<span>✓</span> Świetnie! '+answerHtml(queue[current]);
+    fb.innerHTML='<i class="ph-fill ph-check-circle"></i><span>Dobrze. '+answerHtml(queue[current])+'</span>';
     document.getElementById('scoreDisplay').textContent=sessionCorrect;
   } else {
     historyBits[current]=false;wrongQueue.push(queue[current]);
     inp.classList.add('wrong');
     fb.className='feedback wrong-fb show';
-    fb.innerHTML='<span>✗</span> Poprawna: '+answerHtml(queue[current]);
+    fb.innerHTML='<i class="ph-fill ph-x-circle"></i><span>Poprawna odpowiedź: '+answerHtml(queue[current])+'</span>';
   }
   document.getElementById('progressFill').style.width=((current+1)/queue.length*100)+'%';
   document.getElementById('nextBtn').className='next-btn show';
@@ -477,12 +485,17 @@ function showResults(){
   }
   showScreen('screenResults');
   var pct=Math.round(sessionCorrect/sessionTotal*100);
-  document.getElementById('resultsEmoji').textContent=pct>=80?'🏆':pct>=50?'💪':'📚';
   var rc=document.getElementById('resultsCat');
   rc.textContent=catLabel(activeCategory);
   rc.title=catFullLabel(activeCategory);
   document.getElementById('finalScore').textContent=sessionCorrect+' / '+sessionTotal;
-  document.getElementById('resultsDetail').textContent='Wynik: '+pct+'% — '+(pct>=80?'Znakomity wynik! 🔥':pct>=50?'Nieźle, ćwicz dalej!':'Więcej nauki i do przodu!');
+  var meter=document.getElementById('resultsMeter');
+  meter.style.width='0';
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ meter.style.width=pct+'%'; }); });
+  document.getElementById('resultsDetail').textContent=pct+'% poprawnych. '
+    +(pct>=80?'Ta kategoria siedzi. Możesz iść dalej.'
+      :pct>=50?'Nieźle. Jeszcze jedna runda i będzie pewniej.'
+      :'Warto przejść tę kategorię jeszcze raz.');
 
   var nextCat=null;
   if(isSingle){
@@ -490,9 +503,10 @@ function showResults(){
     if(idx>=0&&idx<categoryOrder.length-1) nextCat=categoryOrder[idx+1];
   }
 
-  var html='<button class="btn-primary" id="retryBtn">Powtórz</button>';
-  if(nextCat) html+='<button class="btn-primary" id="nextCatBtn">'+nextCat+' →</button>';
-  html+='<button class="btn-secondary" id="pickerBtn">← Kategorie</button>';
+  var html='';
+  if(nextCat) html+='<button class="btn-primary" id="nextCatBtn" title="'+escHtml(nextCat)+'">'+escHtml(nextCat)+'<i class="ph ph-arrow-right"></i></button>';
+  html+='<button class="'+(nextCat?'btn-secondary':'btn-primary')+'" id="retryBtn"><i class="ph ph-arrow-counter-clockwise"></i>Powtórz</button>';
+  html+='<button class="btn-secondary" id="pickerBtn">Kategorie</button>';
   document.getElementById('resultsActions').innerHTML=html;
 
   document.getElementById('retryBtn').addEventListener('click',function(){startQuiz(activeCategory);});

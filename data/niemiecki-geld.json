@@ -312,10 +312,12 @@
     "cat": "Przy bankomacie"
   },
   {
-    "pl": "wziąć, odebrać",
-    "display": "entnehmen",
+    "pl": "entnehmen",
+    "display": "wziąć, odebrać",
     "en": [
-      "entnehmen"
+      "wziąć",
+      "odebrać",
+      "wziąć, odebrać"
     ],
     "cat": "Przy bankomacie"
   },

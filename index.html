@@ -4,102 +4,112 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Quiz</title>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800;900&family=DM+Mono:wght@400;500&display=swap"
-    rel="stylesheet">
+  <title>Słówka</title>
+  <meta name="description" content="Quiz ze słówek: angielski, niemiecki i inne działy. Wpisujesz tłumaczenie, aplikacja sprawdza.">
+  <meta name="theme-color" content="#f3f4f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232c54d6'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='40' fill='%23fff'%3Es%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
   <div class="container">
 
-    <header>
-      <div class="logo" id="logoBtn">słówka<span>.</span></div>
+    <header class="topbar">
+      <button class="logo" id="logoBtn" aria-label="Wróć do działów">słówka<span>.</span></button>
       <div class="progress-wrap">
-        <div class="progress-bar">
+        <div class="progress-bar" aria-hidden="true">
           <div class="progress-fill" id="progressFill" style="width:0%"></div>
         </div>
         <span class="progress-label" id="progressLabel"></span>
       </div>
-      <div class="score-badge">✓ <b id="scoreDisplay">0</b></div>
+      <div class="score-badge" title="Poprawne odpowiedzi"><i class="ph ph-check"></i><b id="scoreDisplay">0</b></div>
     </header>
 
-    <!-- SCREEN 1: SUBJECT PICKER -->
-    <div id="screenSubject" class="screen active">
-      <p class="picker-title">Wybierz dział</p>
-      <p class="picker-subtitle">ładowanie słówek z pliku JSON</p>
-      <div class="subject-grid" id="subjectGrid">
-        <div class="loading">Ładowanie działów…</div>
-      </div>
-    </div>
-
-    <!-- SCREEN 2: CATEGORY PICKER -->
-    <div id="screenPicker" class="screen">
-      <button class="section-back" id="backToSubjects">← Działy</button>
-      <div class="picker-head-row">
-        <div class="picker-head-text">
-          <p class="picker-title" id="pickerTitle">Wybierz kategorię</p>
-          <p class="picker-subtitle" id="pickerSubtitle">lub zagraj wszystkie naraz</p>
+    <main>
+      <!-- SCREEN 1: SUBJECT PICKER -->
+      <section id="screenSubject" class="screen active">
+        <h1 class="picker-title">Co dziś powtarzasz?</h1>
+        <p class="picker-subtitle">Wybierz dział. Trudne słówka zapisują się w tej przeglądarce.</p>
+        <div class="subject-grid" id="subjectGrid">
+          <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+          <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
         </div>
-        <button class="multi-toggle" id="multiToggle">☑ Wybierz kilka</button>
-      </div>
-      <div class="cat-grid" id="catGrid"></div>
-      <button class="all-btn" id="allBtn">▶ Wszystkie słówka</button>
-      <button class="hard-btn" id="hardBtn">★ Trudne słówka (0)</button>
-      <button class="start-selected-btn" id="startSelectedBtn">▶ Graj wybrane (0)</button>
-    </div>
+      </section>
 
-    <!-- SCREEN 3: QUIZ -->
-    <div id="screenQuiz" class="screen">
-      <div class="card">
-        <div class="quiz-cat-header">
-          <span class="quiz-cat-label">Kategoria</span>
-          <div class="quiz-cat-right">
+      <!-- SCREEN 2: CATEGORY PICKER -->
+      <section id="screenPicker" class="screen">
+        <button class="section-back" id="backToSubjects"><i class="ph ph-arrow-left"></i>Działy</button>
+        <div class="picker-head-row">
+          <div class="picker-head-text">
+            <h1 class="picker-title" id="pickerTitle">Wybierz kategorię</h1>
+            <p class="picker-subtitle" id="pickerSubtitle">lub zagraj wszystkie naraz</p>
+          </div>
+          <button class="multi-toggle" id="multiToggle"></button>
+        </div>
+        <div class="cat-grid" id="catGrid"></div>
+        <div class="picker-actions">
+          <button class="all-btn" id="allBtn"><i class="ph-fill ph-play"></i>Wszystkie słówka</button>
+          <button class="hard-btn" id="hardBtn"></button>
+          <button class="start-selected-btn" id="startSelectedBtn"></button>
+        </div>
+      </section>
+
+      <!-- SCREEN 3: QUIZ -->
+      <section id="screenQuiz" class="screen">
+        <div class="card quiz-card">
+          <div class="quiz-cat-header">
             <span class="quiz-cat-name" id="quizCatName"></span>
-            <button class="star-btn" id="starBtn" title="Dodaj do trudnych słówek" aria-label="Dodaj do trudnych słówek">☆</button>
+            <button class="star-btn" id="starBtn" title="Dodaj do trudnych słówek" aria-label="Dodaj do trudnych słówek"><i class="ph ph-star"></i></button>
+          </div>
+          <div id="roundBadge" class="round-badge" style="display:none">Powtórka błędów</div>
+          <div class="card-hint" id="cardHint">Przetłumacz</div>
+          <div class="word-display" id="wordDisplay" aria-live="polite">-</div>
+          <div class="streaks" id="streaks" aria-hidden="true"></div>
+          <div class="input-row">
+            <label class="sr-only" for="answerInput">Twoja odpowiedź</label>
+            <input type="text" class="answer-input" id="answerInput" placeholder="wpisz odpowiedź" autocomplete="off"
+              autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
+            <button class="submit-btn" id="submitBtn">Sprawdź</button>
+          </div>
+          <!-- UMLAUT BAR -->
+          <div class="umlaut-bar" id="umlautBar">
+            <button class="umlaut-btn" data-char="ä">ä</button>
+            <button class="umlaut-btn" data-char="ö">ö</button>
+            <button class="umlaut-btn" data-char="ü">ü</button>
+            <button class="umlaut-btn" data-char="Ä">Ä</button>
+            <button class="umlaut-btn" data-char="Ö">Ö</button>
+            <button class="umlaut-btn" data-char="Ü">Ü</button>
+            <button class="umlaut-btn" data-char="ß">ß</button>
+          </div>
+          <div class="feedback" id="feedback" role="status"></div>
+          <div class="action-row">
+            <button class="next-btn" id="nextBtn">Dalej<i class="ph ph-arrow-right"></i></button>
+            <button class="back-btn" id="backBtn">Kategorie</button>
           </div>
         </div>
-        <div id="roundBadge" class="round-badge" style="display:none">Powtórka błędów</div>
-        <div class="card-hint" id="cardHint">Przetłumacz</div>
-        <div class="word-display" id="wordDisplay">-</div>
-        <div class="streaks" id="streaks"></div>
-        <div class="input-row">
-          <input type="text" class="answer-input" id="answerInput" placeholder="wpisz odpowiedź..." autocomplete="off"
-            autocorrect="off" autocapitalize="off" spellcheck="false">
-          <button class="submit-btn" id="submitBtn">OK</button>
-        </div>
-        <!-- UMLAUT BAR -->
-        <div class="umlaut-bar" id="umlautBar">
-          <button class="umlaut-btn" data-char="ä">ä</button>
-          <button class="umlaut-btn" data-char="ö">ö</button>
-          <button class="umlaut-btn" data-char="ü">ü</button>
-          <button class="umlaut-btn" data-char="Ä">Ä</button>
-          <button class="umlaut-btn" data-char="Ö">Ö</button>
-          <button class="umlaut-btn" data-char="Ü">Ü</button>
-          <button class="umlaut-btn" data-char="ß">ß</button>
-        </div>
-        <div class="feedback" id="feedback"></div>
-        <div class="action-row">
-          <button class="next-btn" id="nextBtn">Następne →</button>
-          <button class="back-btn" id="backBtn">↩ Kategorie</button>
-        </div>
-      </div>
-    </div>
+        <p class="kbd-hint">Enter sprawdza odpowiedź i przechodzi dalej.</p>
+      </section>
 
-    <!-- SCREEN 4: RESULTS -->
-    <div id="screenResults" class="screen">
-      <div class="card">
-        <div class="results-inner">
-          <div class="results-emoji" id="resultsEmoji">🎉</div>
-          <div class="results-title">Koniec!</div>
-          <div class="results-cat" id="resultsCat"></div>
-          <div class="results-score" id="finalScore"></div>
-          <div class="results-detail" id="resultsDetail"></div>
-          <div class="results-actions" id="resultsActions"></div>
+      <!-- SCREEN 4: RESULTS -->
+      <section id="screenResults" class="screen">
+        <div class="card">
+          <div class="results-inner">
+            <div class="results-title">Koniec rundy</div>
+            <div class="results-cat" id="resultsCat"></div>
+            <div class="results-score" id="finalScore"></div>
+            <div class="results-meter" aria-hidden="true"><div class="results-meter-fill" id="resultsMeter"></div></div>
+            <div class="results-detail" id="resultsDetail"></div>
+            <div class="results-actions" id="resultsActions"></div>
+          </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
 
   </div>
   <script src="script.js"></script>
