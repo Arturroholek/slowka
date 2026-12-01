@@ -83,10 +83,22 @@ Zasady dla `"en"`:
 - Opcjonalne fragmenty w nawiasach - wersja z nimi i bez nich:
   `"comply (with sth)"` -> `["comply", "comply with", "comply with sth", "comply with something"]`
 - `sb/sth` -> `["be a fan of", "be a fan of sb", "be a fan of sth", "be a fan of somebody", "be a fan of something"]`
-- Dopiski typu `(n, v)`, `(BrE)`, `(AmE)` usuń.
 - Czasowniki nieregularne: trzy formy po przecinku, każda kombinacja osobno (przykład „palić” wyżej).
 - Wielkość liter i przecinki nie mają znaczenia przy sprawdzaniu - nie dodawaj wersji różniących się tylko tym.
 - Dla niemieckiego rzeczowniki z rodzajnikiem: `["die Bäckerei"]`.
+
+**TYLKO SAMO SŁOWO DO WPISANIA - bez żadnych dopisków.**
+W `"en"` i w `"display"` ma być wyłącznie to, co użytkownik naprawdę wpisuje. Nawet jeśli
+na zdjęciu przy słówku są dodatkowe oznaczenia, NIE przepisuj ich. Usuń m.in.:
+- końcówki liczby mnogiej i odmiany: `-m`, `-n`, `-e`, `-en`, `-er`, `-s`, `¨-e`, `(-en)`,
+  np. `"die Bäckerei, -en"` -> `"die Bäckerei"`, `"der Stuhl, ¨-e"` -> `"der Stuhl"`;
+- oznaczenia części mowy: `(n)`, `(v)`, `(adj)`, `(adv)`, `(n, v)`, `n.`, `v.`;
+- oznaczenia odmiany i przypadków: `+ Dat.`, `+ Akk.`, `(jdm)`, `(jdn)`, `(Pl.)`, `(Sg.)`, `(pl)`;
+- oznaczenia odmiany języka i stylu: `(BrE)`, `(AmE)`, `(inf)`, `(formal)`;
+- numery, gwiazdki, przypisy, wymowę w nawiasach kwadratowych `[...]`.
+
+Przykład: na zdjęciu `"malfunction (n, v)"` -> `"display": "malfunction"`, `"en": ["malfunction"]`.
+Przykład: na zdjęciu `"das Geld, -er"` -> `"display": "das Geld"`, `"en": ["das Geld"]`.
 
 ## 2) Element do `data/subjects.json`
 
