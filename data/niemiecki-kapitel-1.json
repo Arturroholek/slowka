@@ -1,170 +1,194 @@
 [
   {
+    "pl": "zamiar",
+    "display": "die Absicht",
     "en": [
       "die Absicht"
     ],
-    "pl": "zamiar",
     "cat": "Lektion 1 Pläne"
   },
   {
+    "pl": "prawo jazdy",
+    "display": "der Führerschein",
     "en": [
       "der Führerschein"
     ],
-    "pl": "prawo jazdy",
     "cat": "Lektion 1 Pläne"
   },
   {
+    "pl": "korepetycje",
+    "display": "die Nachhilfe",
     "en": [
       "die Nachhilfe"
     ],
-    "pl": "korepetycje",
     "cat": "Lektion 1 Pläne"
   },
   {
+    "pl": "zgłaszać się",
+    "display": "sich anmelden",
     "en": [
       "sich anmelden"
     ],
-    "pl": "zgłaszać się",
     "cat": "Lektion 1 Pläne"
   },
   {
+    "pl": "mieć zamiar",
+    "display": "vorhaben",
     "en": [
       "vorhaben"
     ],
-    "pl": "mieć zamiar",
     "cat": "Lektion 1 Pläne"
   },
   {
+    "pl": "płacić samemu",
+    "display": "selbst bezahlen",
     "en": [
       "selbst bezahlen"
     ],
-    "pl": "płacić samemu",
     "cat": "Lektion 1 Pläne"
   },
   {
+    "pl": "zarabiać pieniądze",
+    "display": "Geld verdienen",
     "en": [
       "Geld verdienen"
     ],
-    "pl": "zarabiać pieniądze",
     "cat": "Lektion 1 Pläne"
   },
   {
+    "pl": "matura",
+    "display": "das Abitur",
     "en": [
       "das Abitur"
     ],
-    "pl": "matura",
     "cat": "Lektion 2 Schulprobleme"
   },
   {
+    "pl": "lekcja, zajęcia",
+    "display": "der Unterricht",
     "en": [
       "der Unterricht"
     ],
-    "pl": "lekcja, zajęcia",
     "cat": "Lektion 2 Schulprobleme"
   },
   {
+    "pl": "nareszcie",
+    "display": "endlich",
     "en": [
       "endlich"
     ],
-    "pl": "nareszcie",
     "cat": "Lektion 2 Schulprobleme"
   },
   {
+    "pl": "uważać",
+    "display": "aufpassen",
     "en": [
       "aufpassen"
     ],
-    "pl": "uważać",
     "cat": "Lektion 2 Schulprobleme"
   },
   {
+    "pl": "radzić sobie",
+    "display": "schaffen",
     "en": [
       "schaffen"
     ],
-    "pl": "radzić sobie",
     "cat": "Lektion 2 Schulprobleme"
   },
   {
+    "pl": "oferta",
+    "display": "das Angebot",
     "en": [
       "das Angebot"
     ],
-    "pl": "oferta",
     "cat": "Lektion 3 Deutschkurse"
   },
   {
+    "pl": "ogłoszenie",
+    "display": "die Anzeige",
     "en": [
       "die Anzeige"
     ],
-    "pl": "ogłoszenie",
     "cat": "Lektion 3 Deutschkurse"
   },
   {
+    "pl": "native speaker",
+    "display": "der Muttersprachler",
     "en": [
       "der Muttersprachler"
     ],
-    "pl": "native speaker",
     "cat": "Lektion 3 Deutschkurse"
   },
   {
+    "pl": "poziom (językowy)",
+    "display": "das Niveau",
     "en": [
       "das Niveau"
     ],
-    "pl": "poziom (językowy)",
     "cat": "Lektion 3 Deutschkurse"
   },
   {
+    "pl": "cena",
+    "display": "der Preis",
     "en": [
       "der Preis"
     ],
-    "pl": "cena",
     "cat": "Lektion 3 Deutschkurse"
   },
   {
+    "pl": "przeżywać",
+    "display": "erleben",
     "en": [
       "erleben"
     ],
-    "pl": "przeżywać",
     "cat": "Lektion 3 Deutschkurse"
   },
   {
+    "pl": "kara",
+    "display": "die Strafe",
     "en": [
       "die Strafe"
     ],
-    "pl": "kara",
     "cat": "Lektion 4 Schule früher und heute"
   },
   {
+    "pl": "razem, wspólnie",
+    "display": "gemeinsam",
     "en": [
       "gemeinsam"
     ],
-    "pl": "razem, wspólnie",
     "cat": "Lektion 4 Schule früher und heute"
   },
   {
+    "pl": "oddzielnie",
+    "display": "getrennt",
     "en": [
       "getrennt"
     ],
-    "pl": "oddzielnie",
     "cat": "Lektion 4 Schule früher und heute"
   },
   {
+    "pl": "publiczny",
+    "display": "öffentlich",
     "en": [
       "öffentlich"
     ],
-    "pl": "publiczny",
     "cat": "Lektion 4 Schule früher und heute"
   },
   {
+    "pl": "bogaty",
+    "display": "reich",
     "en": [
       "reich"
     ],
-    "pl": "bogaty",
     "cat": "Lektion 4 Schule früher und heute"
   },
   {
+    "pl": "surowy, wymagający",
+    "display": "streng",
     "en": [
       "streng"
     ],
-    "pl": "surowy, wymagający",
     "cat": "Lektion 4 Schule früher und heute"
   }
 ]

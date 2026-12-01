@@ -1,6 +1,7 @@
 [
   {
     "pl": "wołowina",
+    "display": "beef",
     "en": [
       "beef"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "kurczak",
+    "display": "chicken",
     "en": [
       "chicken"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "szynka",
+    "display": "ham",
     "en": [
       "ham"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "jagnięcina",
+    "display": "lamb",
     "en": [
       "lamb"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "wieprzowina",
+    "display": "pork",
     "en": [
       "pork"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "drób",
+    "display": "poultry",
     "en": [
       "poultry"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "kiełbasa",
+    "display": "sausage",
     "en": [
       "sausage"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "indyk",
+    "display": "turkey",
     "en": [
       "turkey"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "cielęcina",
+    "display": "veal",
     "en": [
       "veal"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "krab",
+    "display": "crab",
     "en": [
       "crab"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "krewetka",
+    "display": "prawn/shrimp",
     "en": [
       "prawn",
       "shrimp"
@@ -79,6 +90,7 @@
   },
   {
     "pl": "łosoś",
+    "display": "salmon",
     "en": [
       "salmon"
     ],
@@ -86,6 +98,7 @@
   },
   {
     "pl": "owoce morza",
+    "display": "seafood",
     "en": [
       "seafood"
     ],
@@ -93,6 +106,7 @@
   },
   {
     "pl": "pstrąg",
+    "display": "trout",
     "en": [
       "trout"
     ],
@@ -100,6 +114,7 @@
   },
   {
     "pl": "masło",
+    "display": "butter",
     "en": [
       "butter"
     ],
@@ -107,6 +122,7 @@
   },
   {
     "pl": "ser",
+    "display": "cheese",
     "en": [
       "cheese"
     ],
@@ -114,6 +130,7 @@
   },
   {
     "pl": "serek wiejski",
+    "display": "cottage cheese",
     "en": [
       "cottage cheese"
     ],
@@ -121,6 +138,7 @@
   },
   {
     "pl": "śmietana",
+    "display": "cream",
     "en": [
       "cream"
     ],
@@ -128,6 +146,7 @@
   },
   {
     "pl": "produkty mleczne",
+    "display": "dairy/dairy products",
     "en": [
       "dairy",
       "dairy products"
@@ -136,6 +155,7 @@
   },
   {
     "pl": "jajko",
+    "display": "egg",
     "en": [
       "egg"
     ],
@@ -143,6 +163,7 @@
   },
   {
     "pl": "serek homogenizowany",
+    "display": "fromage frais",
     "en": [
       "fromage frais"
     ],
@@ -150,6 +171,7 @@
   },
   {
     "pl": "mleko",
+    "display": "milk",
     "en": [
       "milk"
     ],
@@ -157,6 +179,7 @@
   },
   {
     "pl": "jogurt",
+    "display": "yoghurt",
     "en": [
       "yoghurt"
     ],
@@ -164,6 +187,7 @@
   },
   {
     "pl": "chleb",
+    "display": "bread",
     "en": [
       "bread"
     ],
@@ -171,6 +195,7 @@
   },
   {
     "pl": "chleb razowy",
+    "display": "wholemeal bread",
     "en": [
       "wholemeal bread"
     ],
@@ -178,6 +203,7 @@
   },
   {
     "pl": "zboże / płatki śniadaniowe",
+    "display": "cereal",
     "en": [
       "cereal"
     ],
@@ -185,13 +211,16 @@
   },
   {
     "pl": "makaron / kluski",
+    "display": "pasta/noodles",
     "en": [
-      "pasta/noodles"
+      "pasta",
+      "noodles"
     ],
     "cat": "Produkty zbożowe"
   },
   {
     "pl": "owsianka",
+    "display": "porridge",
     "en": [
       "porridge"
     ],
@@ -199,6 +228,7 @@
   },
   {
     "pl": "ryż",
+    "display": "rice",
     "en": [
       "rice"
     ],
@@ -206,6 +236,7 @@
   },
   {
     "pl": "bułka",
+    "display": "roll",
     "en": [
       "roll"
     ],
@@ -213,6 +244,7 @@
   },
   {
     "pl": "jabłko",
+    "display": "apple",
     "en": [
       "apple"
     ],
@@ -220,6 +252,7 @@
   },
   {
     "pl": "morela",
+    "display": "apricot",
     "en": [
       "apricot"
     ],
@@ -227,6 +260,7 @@
   },
   {
     "pl": "banan",
+    "display": "banana",
     "en": [
       "banana"
     ],
@@ -234,6 +268,7 @@
   },
   {
     "pl": "czarna porzeczka",
+    "display": "blackcurrant",
     "en": [
       "blackcurrant"
     ],
@@ -241,6 +276,7 @@
   },
   {
     "pl": "jagoda",
+    "display": "blueberry",
     "en": [
       "blueberry"
     ],
@@ -248,6 +284,7 @@
   },
   {
     "pl": "owoc",
+    "display": "fruit",
     "en": [
       "fruit"
     ],
@@ -255,6 +292,7 @@
   },
   {
     "pl": "winogrono",
+    "display": "grape",
     "en": [
       "grape"
     ],
@@ -262,6 +300,7 @@
   },
   {
     "pl": "cytryna",
+    "display": "lemon",
     "en": [
       "lemon"
     ],
@@ -269,6 +308,7 @@
   },
   {
     "pl": "orzech",
+    "display": "nut",
     "en": [
       "nut"
     ],
@@ -276,6 +316,7 @@
   },
   {
     "pl": "pomarańcza",
+    "display": "orange",
     "en": [
       "orange"
     ],
@@ -283,6 +324,7 @@
   },
   {
     "pl": "brzoskwinia",
+    "display": "peach",
     "en": [
       "peach"
     ],
@@ -290,6 +332,7 @@
   },
   {
     "pl": "gruszka",
+    "display": "pear",
     "en": [
       "pear"
     ],
@@ -297,6 +340,7 @@
   },
   {
     "pl": "ananas",
+    "display": "pineapple",
     "en": [
       "pineapple"
     ],
@@ -304,6 +348,7 @@
   },
   {
     "pl": "malina",
+    "display": "raspberry",
     "en": [
       "raspberry"
     ],
@@ -311,6 +356,7 @@
   },
   {
     "pl": "truskawka",
+    "display": "strawberry",
     "en": [
       "strawberry"
     ],
@@ -318,6 +364,7 @@
   },
   {
     "pl": "arbuz",
+    "display": "watermelon",
     "en": [
       "watermelon"
     ],
@@ -325,6 +372,7 @@
   },
   {
     "pl": "fasola",
+    "display": "bean",
     "en": [
       "bean"
     ],
@@ -332,6 +380,7 @@
   },
   {
     "pl": "brokuły",
+    "display": "broccoli",
     "en": [
       "broccoli"
     ],
@@ -339,6 +388,7 @@
   },
   {
     "pl": "kapusta",
+    "display": "cabbage",
     "en": [
       "cabbage"
     ],
@@ -346,6 +396,7 @@
   },
   {
     "pl": "marchew",
+    "display": "carrot",
     "en": [
       "carrot"
     ],
@@ -353,6 +404,7 @@
   },
   {
     "pl": "kalafior",
+    "display": "cauliflower",
     "en": [
       "cauliflower"
     ],
@@ -360,6 +412,7 @@
   },
   {
     "pl": "ogórek",
+    "display": "cucumber",
     "en": [
       "cucumber"
     ],
@@ -367,6 +420,7 @@
   },
   {
     "pl": "fasolka szparagowa",
+    "display": "French bean",
     "en": [
       "French bean"
     ],
@@ -374,6 +428,7 @@
   },
   {
     "pl": "czosnek",
+    "display": "garlic",
     "en": [
       "garlic"
     ],
@@ -381,6 +436,7 @@
   },
   {
     "pl": "czerwona fasola",
+    "display": "kidney bean",
     "en": [
       "kidney bean"
     ],
@@ -388,6 +444,7 @@
   },
   {
     "pl": "por",
+    "display": "leek",
     "en": [
       "leek"
     ],
@@ -395,6 +452,7 @@
   },
   {
     "pl": "sałata",
+    "display": "lettuce",
     "en": [
       "lettuce"
     ],
@@ -402,6 +460,7 @@
   },
   {
     "pl": "oliwka",
+    "display": "olive",
     "en": [
       "olive"
     ],
@@ -409,6 +468,7 @@
   },
   {
     "pl": "cebula",
+    "display": "onion",
     "en": [
       "onion"
     ],
@@ -416,6 +476,7 @@
   },
   {
     "pl": "groch",
+    "display": "pea",
     "en": [
       "pea"
     ],
@@ -423,6 +484,7 @@
   },
   {
     "pl": "papryka",
+    "display": "pepper",
     "en": [
       "pepper"
     ],
@@ -430,6 +492,7 @@
   },
   {
     "pl": "ziemniak",
+    "display": "potato",
     "en": [
       "potato"
     ],
@@ -437,6 +500,7 @@
   },
   {
     "pl": "pomidor",
+    "display": "tomato",
     "en": [
       "tomato"
     ],
@@ -444,6 +508,7 @@
   },
   {
     "pl": "warzywa",
+    "display": "vegetables/veg",
     "en": [
       "vegetables",
       "veg"
@@ -452,6 +517,7 @@
   },
   {
     "pl": "herbatnik",
+    "display": "biscuit",
     "en": [
       "biscuit"
     ],
@@ -459,6 +525,7 @@
   },
   {
     "pl": "ciasto",
+    "display": "cake",
     "en": [
       "cake"
     ],
@@ -466,6 +533,7 @@
   },
   {
     "pl": "czekolada",
+    "display": "chocolate",
     "en": [
       "chocolate"
     ],
@@ -473,6 +541,7 @@
   },
   {
     "pl": "słodycze",
+    "display": "sweets",
     "en": [
       "sweets"
     ],
@@ -480,6 +549,7 @@
   },
   {
     "pl": "kawa",
+    "display": "coffee",
     "en": [
       "coffee"
     ],
@@ -487,6 +557,7 @@
   },
   {
     "pl": "napój",
+    "display": "drink",
     "en": [
       "drink"
     ],
@@ -494,6 +565,7 @@
   },
   {
     "pl": "napój gazowany",
+    "display": "fizzy drink",
     "en": [
       "fizzy drink"
     ],
@@ -501,6 +573,7 @@
   },
   {
     "pl": "napój bezalkoholowy",
+    "display": "soft drink",
     "en": [
       "soft drink"
     ],
@@ -508,6 +581,7 @@
   },
   {
     "pl": "sok",
+    "display": "juice",
     "en": [
       "juice"
     ],
@@ -515,6 +589,7 @@
   },
   {
     "pl": "woda",
+    "display": "water",
     "en": [
       "water"
     ],
@@ -522,6 +597,7 @@
   },
   {
     "pl": "woda gazowana",
+    "display": "sparkling water",
     "en": [
       "sparkling water"
     ],
@@ -529,6 +605,7 @@
   },
   {
     "pl": "woda niegazowana",
+    "display": "still water",
     "en": [
       "still water"
     ],
@@ -536,6 +613,7 @@
   },
   {
     "pl": "frytki",
+    "display": "chips/French fries",
     "en": [
       "chips",
       "French fries"
@@ -544,6 +622,7 @@
   },
   {
     "pl": "olej",
+    "display": "oil",
     "en": [
       "oil"
     ],
@@ -551,6 +630,7 @@
   },
   {
     "pl": "oliwa",
+    "display": "olive oil",
     "en": [
       "olive oil"
     ],
@@ -558,6 +638,7 @@
   },
   {
     "pl": "pieprz",
+    "display": "pepper",
     "en": [
       "pepper"
     ],
@@ -565,6 +646,7 @@
   },
   {
     "pl": "sól",
+    "display": "salt",
     "en": [
       "salt"
     ],
@@ -572,6 +654,7 @@
   },
   {
     "pl": "cukier",
+    "display": "sugar",
     "en": [
       "sugar"
     ],
@@ -579,6 +662,7 @@
   },
   {
     "pl": "ocet",
+    "display": "vinegar",
     "en": [
       "vinegar"
     ],
@@ -586,6 +670,7 @@
   },
   {
     "pl": "sos",
+    "display": "sauce",
     "en": [
       "sauce"
     ],
@@ -593,6 +678,7 @@
   },
   {
     "pl": "sos do sałatek",
+    "display": "salad dressing",
     "en": [
       "salad dressing"
     ],
@@ -600,6 +686,7 @@
   },
   {
     "pl": "węglowodany",
+    "display": "carbohydrates",
     "en": [
       "carbohydrates"
     ],
@@ -607,6 +694,7 @@
   },
   {
     "pl": "wysokokaloryczny",
+    "display": "high in calories",
     "en": [
       "high in calories"
     ],
@@ -614,6 +702,7 @@
   },
   {
     "pl": "z niską zawartością witamin",
+    "display": "low in vitamins",
     "en": [
       "low in vitamins"
     ],
@@ -621,6 +710,7 @@
   },
   {
     "pl": "białko",
+    "display": "protein",
     "en": [
       "protein"
     ],
@@ -628,6 +718,7 @@
   },
   {
     "pl": "źródło białka",
+    "display": "a source of protein",
     "en": [
       "a source of protein"
     ],
@@ -635,6 +726,7 @@
   },
   {
     "pl": "żywność bogata w skrobię",
+    "display": "starchy foods",
     "en": [
       "starchy foods"
     ],
@@ -642,6 +734,7 @@
   },
   {
     "pl": "tabliczka czekolady",
+    "display": "bar of chocolate",
     "en": [
       "bar of chocolate"
     ],
@@ -649,6 +742,7 @@
   },
   {
     "pl": "butelka wody",
+    "display": "bottle of water",
     "en": [
       "bottle of water"
     ],
@@ -656,6 +750,7 @@
   },
   {
     "pl": "miska zupy",
+    "display": "bowl of soup",
     "en": [
       "bowl of soup"
     ],
@@ -663,6 +758,7 @@
   },
   {
     "pl": "pudełko płatków śniadaniowych",
+    "display": "box of cereal",
     "en": [
       "box of cereal"
     ],
@@ -670,6 +766,7 @@
   },
   {
     "pl": "filiżanka kawy",
+    "display": "cup of coffee",
     "en": [
       "cup of coffee"
     ],
@@ -677,6 +774,7 @@
   },
   {
     "pl": "szklanka wody",
+    "display": "glass of water",
     "en": [
       "glass of water"
     ],
@@ -684,6 +782,7 @@
   },
   {
     "pl": "bochenek chleba",
+    "display": "loaf of bread",
     "en": [
       "loaf of bread"
     ],
@@ -691,6 +790,7 @@
   },
   {
     "pl": "paczka chipsów",
+    "display": "packet of crisps",
     "en": [
       "packet of crisps"
     ],
@@ -698,6 +798,7 @@
   },
   {
     "pl": "owoc",
+    "display": "piece of fruit",
     "en": [
       "piece of fruit"
     ],
@@ -705,6 +806,7 @@
   },
   {
     "pl": "kromka chleba",
+    "display": "slice of bread",
     "en": [
       "slice of bread"
     ],
@@ -712,6 +814,7 @@
   },
   {
     "pl": "plasterek szynki",
+    "display": "slice of ham",
     "en": [
       "slice of ham"
     ],
@@ -719,6 +822,7 @@
   },
   {
     "pl": "łyżka cukru",
+    "display": "spoonful of sugar",
     "en": [
       "spoonful of sugar"
     ],
@@ -726,6 +830,7 @@
   },
   {
     "pl": "ubijać (np. jaja)",
+    "display": "beat/whisk",
     "en": [
       "beat",
       "whisk"
@@ -734,6 +839,7 @@
   },
   {
     "pl": "siekać (np. mięso)",
+    "display": "chop",
     "en": [
       "chop"
     ],
@@ -741,6 +847,7 @@
   },
   {
     "pl": "przykryć (np. garnek)",
+    "display": "cover",
     "en": [
       "cover"
     ],
@@ -748,6 +855,7 @@
   },
   {
     "pl": "miażdżyć (np. czosnek)",
+    "display": "crush",
     "en": [
       "crush"
     ],
@@ -755,6 +863,7 @@
   },
   {
     "pl": "kroić, ciąć",
+    "display": "cut",
     "en": [
       "cut"
     ],
@@ -762,6 +871,7 @@
   },
   {
     "pl": "widelec",
+    "display": "fork",
     "en": [
       "fork"
     ],
@@ -769,6 +879,7 @@
   },
   {
     "pl": "sałatka owocowa",
+    "display": "fruit salad",
     "en": [
       "fruit salad"
     ],
@@ -776,6 +887,7 @@
   },
   {
     "pl": "patelnia",
+    "display": "frying pan",
     "en": [
       "frying pan"
     ],
@@ -783,6 +895,7 @@
   },
   {
     "pl": "nóż",
+    "display": "knife",
     "en": [
       "knife"
     ],
@@ -790,6 +903,7 @@
   },
   {
     "pl": "topić (np. masło)",
+    "display": "melt",
     "en": [
       "melt"
     ],
@@ -797,6 +911,7 @@
   },
   {
     "pl": "naleśniki",
+    "display": "pancakes",
     "en": [
       "pancakes"
     ],
@@ -804,6 +919,7 @@
   },
   {
     "pl": "obierać (np. ziemniaki)",
+    "display": "peel",
     "en": [
       "peel"
     ],
@@ -811,6 +927,7 @@
   },
   {
     "pl": "kotlet wieprzowy",
+    "display": "pork chop",
     "en": [
       "pork chop"
     ],
@@ -818,6 +935,7 @@
   },
   {
     "pl": "garnek",
+    "display": "pot",
     "en": [
       "pot"
     ],
@@ -825,6 +943,7 @@
   },
   {
     "pl": "jajecznica",
+    "display": "scrambled eggs",
     "en": [
       "scrambled eggs"
     ],
@@ -832,6 +951,7 @@
   },
   {
     "pl": "doprawiać do smaku",
+    "display": "season",
     "en": [
       "season"
     ],
@@ -839,6 +959,7 @@
   },
   {
     "pl": "podawać (danie)",
+    "display": "serve",
     "en": [
       "serve"
     ],
@@ -846,6 +967,7 @@
   },
   {
     "pl": "gotować na małym ogniu",
+    "display": "simmer",
     "en": [
       "simmer"
     ],
@@ -853,6 +975,7 @@
   },
   {
     "pl": "kroić na kromki (chleb), plasterki",
+    "display": "slice",
     "en": [
       "slice"
     ],
@@ -860,6 +983,7 @@
   },
   {
     "pl": "zupa",
+    "display": "soup",
     "en": [
       "soup"
     ],
@@ -867,6 +991,7 @@
   },
   {
     "pl": "zupa pomidorowa",
+    "display": "tomato soup",
     "en": [
       "tomato soup"
     ],
@@ -874,6 +999,7 @@
   },
   {
     "pl": "łyżka",
+    "display": "spoon",
     "en": [
       "spoon"
     ],
@@ -881,13 +1007,16 @@
   },
   {
     "pl": "zmniejszać/zwiększać ogień",
+    "display": "turn the heat down/up",
     "en": [
-      "turn the heat down/up"
+      "turn the heat down",
+      "turn the heat up"
     ],
     "cat": "Potrawy i przygotowywanie posiłków"
   },
   {
     "pl": "gorzki",
+    "display": "bitter",
     "en": [
       "bitter"
     ],
@@ -895,6 +1024,7 @@
   },
   {
     "pl": "świeży",
+    "display": "fresh",
     "en": [
       "fresh"
     ],
@@ -902,6 +1032,7 @@
   },
   {
     "pl": "chude mięso",
+    "display": "lean meat",
     "en": [
       "lean meat"
     ],
@@ -909,6 +1040,7 @@
   },
   {
     "pl": "łagodny, nieostry",
+    "display": "mild",
     "en": [
       "mild"
     ],
@@ -916,6 +1048,7 @@
   },
   {
     "pl": "słony",
+    "display": "salty",
     "en": [
       "salty"
     ],
@@ -923,6 +1056,7 @@
   },
   {
     "pl": "kwaśny",
+    "display": "sour",
     "en": [
       "sour"
     ],
@@ -930,6 +1064,7 @@
   },
   {
     "pl": "ostry, pikantny",
+    "display": "spicy/hot",
     "en": [
       "spicy",
       "hot"
@@ -938,6 +1073,7 @@
   },
   {
     "pl": "stek",
+    "display": "steak",
     "en": [
       "steak"
     ],
@@ -945,6 +1081,7 @@
   },
   {
     "pl": "średnio wysmażony stek",
+    "display": "medium steak",
     "en": [
       "medium steak"
     ],
@@ -952,6 +1089,7 @@
   },
   {
     "pl": "krwisty stek",
+    "display": "rare steak",
     "en": [
       "rare steak"
     ],
@@ -959,6 +1097,7 @@
   },
   {
     "pl": "dobrze wysmażony stek",
+    "display": "well done steak",
     "en": [
       "well done steak"
     ],
@@ -966,15 +1105,20 @@
   },
   {
     "pl": "mocna/słaba (herbata/kawa)",
+    "display": "strong/weak (tea/coffee)",
     "en": [
-      "strong/weak",
-      "strong/weak tea/coffee",
-      "strong/weak (tea/coffee)"
+      "strong",
+      "strong tea",
+      "strong coffee",
+      "weak",
+      "weak tea",
+      "weak coffee"
     ],
     "cat": "Opisywanie potraw i smaków"
   },
   {
     "pl": "słodki",
+    "display": "sweet",
     "en": [
       "sweet"
     ],
@@ -982,6 +1126,7 @@
   },
   {
     "pl": "smak",
+    "display": "taste",
     "en": [
       "taste"
     ],
@@ -989,6 +1134,7 @@
   },
   {
     "pl": "grill",
+    "display": "barbecue",
     "en": [
       "barbecue"
     ],
@@ -996,6 +1142,7 @@
   },
   {
     "pl": "śniadanie",
+    "display": "breakfast",
     "en": [
       "breakfast"
     ],
@@ -1003,6 +1150,7 @@
   },
   {
     "pl": "obiad, kolacja",
+    "display": "dinner",
     "en": [
       "dinner"
     ],
@@ -1010,6 +1158,7 @@
   },
   {
     "pl": "lunch",
+    "display": "lunch",
     "en": [
       "lunch"
     ],
@@ -1017,6 +1166,7 @@
   },
   {
     "pl": "posiłek",
+    "display": "meal",
     "en": [
       "meal"
     ],
@@ -1024,6 +1174,7 @@
   },
   {
     "pl": "drugie śniadanie",
+    "display": "packed lunch",
     "en": [
       "packed lunch"
     ],
@@ -1031,6 +1182,7 @@
   },
   {
     "pl": "kanapka",
+    "display": "sandwich",
     "en": [
       "sandwich"
     ],
@@ -1038,6 +1190,7 @@
   },
   {
     "pl": "przekąska",
+    "display": "snack",
     "en": [
       "snack"
     ],
@@ -1045,6 +1198,7 @@
   },
   {
     "pl": "kolacja",
+    "display": "supper",
     "en": [
       "supper"
     ],
@@ -1052,6 +1206,7 @@
   },
   {
     "pl": "prosić o kartę dań",
+    "display": "ask for the menu",
     "en": [
       "ask for the menu"
     ],
@@ -1059,6 +1214,7 @@
   },
   {
     "pl": "rezerwować stolik",
+    "display": "book a table",
     "en": [
       "book a table"
     ],
@@ -1066,6 +1222,7 @@
   },
   {
     "pl": "deser",
+    "display": "dessert",
     "en": [
       "dessert"
     ],
@@ -1073,6 +1230,7 @@
   },
   {
     "pl": "zostawiać napiwek",
+    "display": "leave a tip",
     "en": [
       "leave a tip"
     ],
@@ -1080,6 +1238,7 @@
   },
   {
     "pl": "danie główne",
+    "display": "main course",
     "en": [
       "main course"
     ],
@@ -1087,6 +1246,7 @@
   },
   {
     "pl": "zamawiać posiłek",
+    "display": "order your meal",
     "en": [
       "order your meal"
     ],
@@ -1094,6 +1254,7 @@
   },
   {
     "pl": "płacić rachunek",
+    "display": "pay the bill",
     "en": [
       "pay the bill"
     ],
@@ -1101,6 +1262,7 @@
   },
   {
     "pl": "obsługa",
+    "display": "service",
     "en": [
       "service"
     ],
@@ -1108,6 +1270,7 @@
   },
   {
     "pl": "przystawka",
+    "display": "starter",
     "en": [
       "starter"
     ],
@@ -1115,6 +1278,7 @@
   },
   {
     "pl": "być najedzonym",
+    "display": "be full",
     "en": [
       "be full"
     ],
@@ -1122,6 +1286,7 @@
   },
   {
     "pl": "być głodnym",
+    "display": "be hungry",
     "en": [
       "be hungry"
     ],
@@ -1129,6 +1294,7 @@
   },
   {
     "pl": "być na diecie",
+    "display": "be on a diet",
     "en": [
       "be on a diet"
     ],
@@ -1136,6 +1302,7 @@
   },
   {
     "pl": "zawierać dużo czegoś, być bogatym w składniki",
+    "display": "be rich in sth",
     "en": [
       "be rich in sth"
     ],
@@ -1143,6 +1310,7 @@
   },
   {
     "pl": "ograniczać coś diety",
+    "display": "cut down on sth",
     "en": [
       "cut down on sth"
     ],
@@ -1150,6 +1318,7 @@
   },
   {
     "pl": "zbilansowana dieta",
+    "display": "balanced diet",
     "en": [
       "balanced diet"
     ],
@@ -1157,13 +1326,16 @@
   },
   {
     "pl": "zdrowa/niezdrowa dieta",
+    "display": "healthy/unhealthy diet",
     "en": [
-      "healthy/unhealthy diet"
+      "healthy diet",
+      "unhealthy diet"
     ],
     "cat": "Dieta"
   },
   {
     "pl": "eliminacyjna dieta",
+    "display": "restricted diet",
     "en": [
       "restricted diet"
     ],
@@ -1171,6 +1343,7 @@
   },
   {
     "pl": "nawyki żywieniowe",
+    "display": "eating habits",
     "en": [
       "eating habits"
     ],
@@ -1178,6 +1351,7 @@
   },
   {
     "pl": "karmić kogoś czymś",
+    "display": "feed sth to sb",
     "en": [
       "feed sth to sb"
     ],
@@ -1185,6 +1359,7 @@
   },
   {
     "pl": "przybierać na wadze",
+    "display": "gain weight",
     "en": [
       "gain weight"
     ],
@@ -1192,6 +1367,7 @@
   },
   {
     "pl": "przechodzić na dietę",
+    "display": "go on a diet",
     "en": [
       "go on a diet"
     ],
@@ -1199,6 +1375,7 @@
   },
   {
     "pl": "tracić na wadze",
+    "display": "lose weight",
     "en": [
       "lose weight"
     ],
@@ -1206,6 +1383,7 @@
   },
   {
     "pl": "otyły",
+    "display": "obese",
     "en": [
       "obese"
     ],
@@ -1213,6 +1391,7 @@
   },
   {
     "pl": "z nadwagą",
+    "display": "overweight",
     "en": [
       "overweight"
     ],
@@ -1220,6 +1399,7 @@
   },
   {
     "pl": "przestrzegać diety",
+    "display": "stick to a diet",
     "en": [
       "stick to a diet"
     ],
@@ -1227,6 +1407,7 @@
   },
   {
     "pl": "weganin, wegański",
+    "display": "vegan",
     "en": [
       "vegan"
     ],
@@ -1234,6 +1415,7 @@
   },
   {
     "pl": "wegetarianin, wegetariański",
+    "display": "vegetarian",
     "en": [
       "vegetarian"
     ],
@@ -1241,6 +1423,7 @@
   },
   {
     "pl": "szef kuchni",
+    "display": "chef",
     "en": [
       "chef"
     ],
@@ -1248,6 +1431,7 @@
   },
   {
     "pl": "kucharz",
+    "display": "cook",
     "en": [
       "cook"
     ],
@@ -1255,6 +1439,7 @@
   },
   {
     "pl": "książka kucharska",
+    "display": "cookery book",
     "en": [
       "cookery book"
     ],
@@ -1262,6 +1447,7 @@
   },
   {
     "pl": "szkoła gastronomiczna",
+    "display": "cookery school",
     "en": [
       "cookery school"
     ],
@@ -1269,6 +1455,7 @@
   },
   {
     "pl": "program kulinarny",
+    "display": "cookery show",
     "en": [
       "cookery show"
     ],
@@ -1276,6 +1463,7 @@
   },
   {
     "pl": "kuchnia (z danego regionu)",
+    "display": "cuisine",
     "en": [
       "cuisine"
     ],
@@ -1283,6 +1471,7 @@
   },
   {
     "pl": "potrawa",
+    "display": "dish",
     "en": [
       "dish"
     ],
@@ -1290,6 +1479,7 @@
   },
   {
     "pl": "przepis",
+    "display": "recipe",
     "en": [
       "recipe"
     ],
@@ -1297,6 +1487,7 @@
   },
   {
     "pl": "przeciętny, średni, typowy",
+    "display": "average",
     "en": [
       "average"
     ],
@@ -1304,6 +1495,7 @@
   },
   {
     "pl": "wyzwanie, zadanie",
+    "display": "challenge",
     "en": [
       "challenge"
     ],
@@ -1311,6 +1503,7 @@
   },
   {
     "pl": "kurs, danie, kierunek",
+    "display": "course",
     "en": [
       "course"
     ],
@@ -1318,6 +1511,7 @@
   },
   {
     "pl": "świetny, delikatny",
+    "display": "fine",
     "en": [
       "fine"
     ],
@@ -1325,6 +1519,7 @@
   },
   {
     "pl": "tajniki czegoś",
+    "display": "points of sth",
     "en": [
       "points of sth"
     ],
@@ -1332,6 +1527,7 @@
   },
   {
     "pl": "czuć się dobrze",
+    "display": "feel fine",
     "en": [
       "feel fine"
     ],
@@ -1339,6 +1535,7 @@
   },
   {
     "pl": "twardy, trudny, ciężki",
+    "display": "hard",
     "en": [
       "hard"
     ],
@@ -1346,6 +1543,7 @@
   },
   {
     "pl": "wysoki, wysoko, duży",
+    "display": "high",
     "en": [
       "high"
     ],
@@ -1353,6 +1551,7 @@
   },
   {
     "pl": "obracać",
+    "display": "turn",
     "en": [
       "turn"
     ],
@@ -1360,6 +1559,7 @@
   },
   {
     "pl": "odwracać się",
+    "display": "turn around",
     "en": [
       "turn around"
     ],
@@ -1367,6 +1567,7 @@
   },
   {
     "pl": "skręcić w uliczkę",
+    "display": "turn into",
     "en": [
       "turn into"
     ],
@@ -1374,6 +1575,7 @@
   },
   {
     "pl": "przekształcać w coś",
+    "display": "turn sth into sth",
     "en": [
       "turn sth into sth"
     ],
@@ -1381,43 +1583,56 @@
   },
   {
     "pl": "osiągać, osiągnięcie",
+    "display": "achieve/achievement",
     "en": [
-      "achieve/achievement"
+      "achieve",
+      "achievement"
     ],
     "cat": "Słowotwórstwo"
   },
   {
     "pl": "konkurować, konkurs, skłonny do rywalizacji",
+    "display": "compete/competition/competitive",
     "en": [
-      "compete/competition/competitive"
+      "compete",
+      "competition",
+      "competitive"
     ],
     "cat": "Słowotwórstwo"
   },
   {
     "pl": "możliwy",
+    "display": "possibility/possible",
     "en": [
-      "possible",
-      "possibility/possible"
+      "possibility",
+      "possible"
     ],
     "cat": "Słowotwórstwo"
   },
   {
     "pl": "zadowalać, zadowolenie, satysfakcjonujący",
+    "display": "satisfy/satisfaction/satisfying",
     "en": [
-      "satisfy/satisfaction/satisfying"
+      "satisfy",
+      "satisfaction",
+      "satisfying"
     ],
     "cat": "Słowotwórstwo"
   },
   {
     "pl": "współczuć, współczucie, pełen zrozumienia",
+    "display": "sympathise/sympathy/sympathetic",
     "en": [
-      "sympathise/sympathy/sympathetic",
-      "sympathize/sympathy/sympathetic"
+      "sympathise",
+      "sympathize",
+      "sympathy",
+      "sympathetic"
     ],
     "cat": "Słowotwórstwo"
   },
   {
     "pl": "konkurować, ubiegać się o coś",
+    "display": "compete for sth",
     "en": [
       "compete for sth"
     ],
@@ -1425,6 +1640,7 @@
   },
   {
     "pl": "koncentrować się na czymś",
+    "display": "focus on sth",
     "en": [
       "focus on sth"
     ],
@@ -1432,6 +1648,7 @@
   },
   {
     "pl": "prowadzić do czegoś",
+    "display": "lead to sth",
     "en": [
       "lead to sth"
     ],
@@ -1439,6 +1656,7 @@
   },
   {
     "pl": "usunąć coś z czegoś",
+    "display": "remove sth from sth",
     "en": [
       "remove sth from sth"
     ],
@@ -1446,6 +1664,7 @@
   },
   {
     "pl": "przychodzić do głowy",
+    "display": "think of sth",
     "en": [
       "think of sth"
     ],

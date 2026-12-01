@@ -1,6 +1,7 @@
 [
   {
     "pl": "być",
+    "display": "be, was/were, been",
     "en": [
       "be, was, been",
       "be, were, been"
@@ -9,6 +10,7 @@
   },
   {
     "pl": "zostać",
+    "display": "become, became, become",
     "en": [
       "become, became, become"
     ],
@@ -16,6 +18,7 @@
   },
   {
     "pl": "zaczynać",
+    "display": "begin, began, begun",
     "en": [
       "begin, began, begun"
     ],
@@ -23,6 +26,7 @@
   },
   {
     "pl": "zginać",
+    "display": "bend, bent, bent",
     "en": [
       "bend, bent, bent"
     ],
@@ -30,6 +34,7 @@
   },
   {
     "pl": "gryźć",
+    "display": "bite, bit, bitten",
     "en": [
       "bite, bit, bitten"
     ],
@@ -37,6 +42,7 @@
   },
   {
     "pl": "dmuchać",
+    "display": "blow, blew, blown",
     "en": [
       "blow, blew, blown"
     ],
@@ -44,6 +50,7 @@
   },
   {
     "pl": "łamać",
+    "display": "break, broke, broken",
     "en": [
       "break, broke, broken"
     ],
@@ -51,6 +58,7 @@
   },
   {
     "pl": "przynosić",
+    "display": "bring, brought, brought",
     "en": [
       "bring, brought, brought"
     ],
@@ -58,6 +66,7 @@
   },
   {
     "pl": "budować",
+    "display": "build, built, built",
     "en": [
       "build, built, built"
     ],
@@ -65,6 +74,7 @@
   },
   {
     "pl": "palić",
+    "display": "burn, burned/burnt, burned/burnt",
     "en": [
       "burn, burned, burned",
       "burn, burned, burnt",
@@ -75,6 +85,7 @@
   },
   {
     "pl": "kupować",
+    "display": "buy, bought, bought",
     "en": [
       "buy, bought, bought"
     ],
@@ -82,6 +93,7 @@
   },
   {
     "pl": "móc",
+    "display": "can, could, been able to",
     "en": [
       "can, could, been able to"
     ],
@@ -89,6 +101,7 @@
   },
   {
     "pl": "łapać",
+    "display": "catch, caught, caught",
     "en": [
       "catch, caught, caught"
     ],
@@ -96,6 +109,7 @@
   },
   {
     "pl": "wybierać",
+    "display": "choose, chose, chosen",
     "en": [
       "choose, chose, chosen"
     ],
@@ -103,6 +117,7 @@
   },
   {
     "pl": "przychodzić",
+    "display": "come, came, come",
     "en": [
       "come, came, come"
     ],
@@ -110,6 +125,7 @@
   },
   {
     "pl": "kosztować",
+    "display": "cost, cost, cost",
     "en": [
       "cost, cost, cost"
     ],
@@ -117,6 +133,7 @@
   },
   {
     "pl": "ciąć",
+    "display": "cut, cut, cut",
     "en": [
       "cut, cut, cut"
     ],
@@ -124,6 +141,7 @@
   },
   {
     "pl": "robić",
+    "display": "do, did, done",
     "en": [
       "do, did, done"
     ],
@@ -131,6 +149,7 @@
   },
   {
     "pl": "rysować",
+    "display": "draw, drew, drawn",
     "en": [
       "draw, drew, drawn"
     ],
@@ -138,6 +157,7 @@
   },
   {
     "pl": "pić",
+    "display": "drink, drank, drunk",
     "en": [
       "drink, drank, drunk"
     ],
@@ -145,6 +165,7 @@
   },
   {
     "pl": "jeździć",
+    "display": "drive, drove, driven",
     "en": [
       "drive, drove, driven"
     ],
@@ -152,6 +173,7 @@
   },
   {
     "pl": "jeść",
+    "display": "eat, ate, eaten",
     "en": [
       "eat, ate, eaten"
     ],
@@ -159,6 +181,7 @@
   },
   {
     "pl": "upadać",
+    "display": "fall, fell, fallen",
     "en": [
       "fall, fell, fallen"
     ],
@@ -166,6 +189,7 @@
   },
   {
     "pl": "czuć",
+    "display": "feel, felt, felt",
     "en": [
       "feel, felt, felt"
     ],
@@ -173,6 +197,7 @@
   },
   {
     "pl": "walczyć",
+    "display": "fight, fought, fought",
     "en": [
       "fight, fought, fought"
     ],
@@ -180,6 +205,7 @@
   },
   {
     "pl": "znajdować",
+    "display": "find, found, found",
     "en": [
       "find, found, found"
     ],
@@ -187,6 +213,7 @@
   },
   {
     "pl": "latać",
+    "display": "fly, flew, flown",
     "en": [
       "fly, flew, flown"
     ],
@@ -194,6 +221,7 @@
   },
   {
     "pl": "zapominać",
+    "display": "forget, forgot, forgotten",
     "en": [
       "forget, forgot, forgotten"
     ],
@@ -201,6 +229,7 @@
   },
   {
     "pl": "dostawać",
+    "display": "get, got, got",
     "en": [
       "get, got, got"
     ],
@@ -208,6 +237,7 @@
   },
   {
     "pl": "dawać",
+    "display": "give, gave, given",
     "en": [
       "give, gave, given"
     ],
@@ -215,6 +245,7 @@
   },
   {
     "pl": "iść",
+    "display": "go, went, gone",
     "en": [
       "go, went, gone"
     ],
@@ -222,6 +253,7 @@
   },
   {
     "pl": "rosnąć",
+    "display": "grow, grew, grown",
     "en": [
       "grow, grew, grown"
     ],
@@ -229,6 +261,7 @@
   },
   {
     "pl": "wieszać",
+    "display": "hang, hung, hung",
     "en": [
       "hang, hung, hung"
     ],
@@ -236,6 +269,7 @@
   },
   {
     "pl": "mieć",
+    "display": "have, had, had",
     "en": [
       "have, had, had"
     ],
@@ -243,6 +277,7 @@
   },
   {
     "pl": "słyszeć",
+    "display": "hear, heard, heard",
     "en": [
       "hear, heard, heard"
     ],
@@ -250,6 +285,7 @@
   },
   {
     "pl": "chować",
+    "display": "hide, hid, hidden",
     "en": [
       "hide, hid, hidden"
     ],
@@ -257,6 +293,7 @@
   },
   {
     "pl": "uderzać",
+    "display": "hit, hit, hit",
     "en": [
       "hit, hit, hit"
     ],
@@ -264,6 +301,7 @@
   },
   {
     "pl": "trzymać",
+    "display": "keep, kept, kept",
     "en": [
       "keep, kept, kept"
     ],
@@ -271,6 +309,7 @@
   },
   {
     "pl": "wiedzieć/znać",
+    "display": "know, knew, known",
     "en": [
       "know, knew, known"
     ],
@@ -278,6 +317,7 @@
   },
   {
     "pl": "kłaść",
+    "display": "lay, laid, laid",
     "en": [
       "lay, laid, laid"
     ],
@@ -285,6 +325,7 @@
   },
   {
     "pl": "prowadzić",
+    "display": "lead, led, led",
     "en": [
       "lead, led, led"
     ],
@@ -292,6 +333,7 @@
   },
   {
     "pl": "uczyć się",
+    "display": "learn, learned/learnt, learned/learnt",
     "en": [
       "learn, learned, learned",
       "learn, learned, learnt",
@@ -302,6 +344,7 @@
   },
   {
     "pl": "zostawiać",
+    "display": "leave, left, left",
     "en": [
       "leave, left, left"
     ],
@@ -309,6 +352,7 @@
   },
   {
     "pl": "pożyczać (komuś)",
+    "display": "lend, lent, lent",
     "en": [
       "lend, lent, lent"
     ],
@@ -316,6 +360,7 @@
   },
   {
     "pl": "tracić",
+    "display": "lose, lost, lost",
     "en": [
       "lose, lost, lost"
     ],
@@ -323,6 +368,7 @@
   },
   {
     "pl": "robić/tworzyć",
+    "display": "make, made, made",
     "en": [
       "make, made, made"
     ],
@@ -330,6 +376,7 @@
   },
   {
     "pl": "znaczyć",
+    "display": "mean, meant, meant",
     "en": [
       "mean, meant, meant"
     ],
@@ -337,6 +384,7 @@
   },
   {
     "pl": "spotykać",
+    "display": "meet, met, met",
     "en": [
       "meet, met, met"
     ],
@@ -344,6 +392,7 @@
   },
   {
     "pl": "przezwyciężyć",
+    "display": "overcome, overcame, overcome",
     "en": [
       "overcome, overcame, overcome"
     ],
@@ -351,6 +400,7 @@
   },
   {
     "pl": "płacić",
+    "display": "pay, paid, paid",
     "en": [
       "pay, paid, paid"
     ],
@@ -358,6 +408,7 @@
   },
   {
     "pl": "kłaść/stawiać",
+    "display": "put, put, put",
     "en": [
       "put, put, put"
     ],
@@ -365,6 +416,7 @@
   },
   {
     "pl": "czytać",
+    "display": "read, read, read",
     "en": [
       "read, read, read"
     ],
@@ -372,6 +424,7 @@
   },
   {
     "pl": "jeździć (konno/rowerem)",
+    "display": "ride, rode, ridden",
     "en": [
       "ride, rode, ridden"
     ],
@@ -379,6 +432,7 @@
   },
   {
     "pl": "dzwonić",
+    "display": "ring, rang, rung",
     "en": [
       "ring, rang, rung"
     ],
@@ -386,6 +440,7 @@
   },
   {
     "pl": "biegać",
+    "display": "run, ran, run",
     "en": [
       "run, ran, run"
     ],
@@ -393,6 +448,7 @@
   },
   {
     "pl": "mówić",
+    "display": "say, said, said",
     "en": [
       "say, said, said"
     ],
@@ -400,6 +456,7 @@
   },
   {
     "pl": "widzieć",
+    "display": "see, saw, seen",
     "en": [
       "see, saw, seen"
     ],
@@ -407,6 +464,7 @@
   },
   {
     "pl": "sprzedawać",
+    "display": "sell, sold, sold",
     "en": [
       "sell, sold, sold"
     ],
@@ -414,6 +472,7 @@
   },
   {
     "pl": "wysyłać",
+    "display": "send, sent, sent",
     "en": [
       "send, sent, sent"
     ],
@@ -421,6 +480,7 @@
   },
   {
     "pl": "ustawiać",
+    "display": "set, set, set",
     "en": [
       "set, set, set"
     ],
@@ -428,6 +488,7 @@
   },
   {
     "pl": "trząść",
+    "display": "shake, shook, shaken",
     "en": [
       "shake, shook, shaken"
     ],
@@ -435,6 +496,7 @@
   },
   {
     "pl": "świecić",
+    "display": "shine, shone, shone",
     "en": [
       "shine, shone, shone"
     ],
@@ -442,6 +504,7 @@
   },
   {
     "pl": "strzelać",
+    "display": "shoot, shot, shot",
     "en": [
       "shoot, shot, shot"
     ],
@@ -449,6 +512,7 @@
   },
   {
     "pl": "pokazywać",
+    "display": "show, showed, showed/shown",
     "en": [
       "show, showed, showed",
       "show, showed, shown"
@@ -457,6 +521,7 @@
   },
   {
     "pl": "zamykać",
+    "display": "shut, shut, shut",
     "en": [
       "shut, shut, shut"
     ],
@@ -464,6 +529,7 @@
   },
   {
     "pl": "śpiewać",
+    "display": "sing, sang, sung",
     "en": [
       "sing, sang, sung"
     ],
@@ -471,6 +537,7 @@
   },
   {
     "pl": "tonąć",
+    "display": "sink, sank, sunk",
     "en": [
       "sink, sank, sunk"
     ],
@@ -478,6 +545,7 @@
   },
   {
     "pl": "siedzieć",
+    "display": "sit, sat, sat",
     "en": [
       "sit, sat, sat"
     ],
@@ -485,6 +553,7 @@
   },
   {
     "pl": "spać",
+    "display": "sleep, slept, slept",
     "en": [
       "sleep, slept, slept"
     ],
@@ -492,6 +561,7 @@
   },
   {
     "pl": "wąchać",
+    "display": "smell, smelled/smelt, smelled/smelt",
     "en": [
       "smell, smelled, smelled",
       "smell, smelled, smelt",
@@ -502,6 +572,7 @@
   },
   {
     "pl": "mówić",
+    "display": "speak, spoke, spoken",
     "en": [
       "speak, spoke, spoken"
     ],
@@ -509,6 +580,7 @@
   },
   {
     "pl": "literować",
+    "display": "spell, spelled/spelt, spelled/spelt",
     "en": [
       "spell, spelled, spelled",
       "spell, spelled, spelt",
@@ -519,6 +591,7 @@
   },
   {
     "pl": "wydawać",
+    "display": "spend, spent, spent",
     "en": [
       "spend, spent, spent"
     ],
@@ -526,6 +599,7 @@
   },
   {
     "pl": "rozlewać",
+    "display": "spill, spilled/spilt, spilled/spilt",
     "en": [
       "spill, spilled, spilled",
       "spill, spilled, spilt",
@@ -536,6 +610,7 @@
   },
   {
     "pl": "stać",
+    "display": "stand, stood, stood",
     "en": [
       "stand, stood, stood"
     ],
@@ -543,6 +618,7 @@
   },
   {
     "pl": "kraść",
+    "display": "steal, stole, stolen",
     "en": [
       "steal, stole, stolen"
     ],
@@ -550,6 +626,7 @@
   },
   {
     "pl": "pływać",
+    "display": "swim, swam, swum",
     "en": [
       "swim, swam, swum"
     ],
@@ -557,6 +634,7 @@
   },
   {
     "pl": "brać",
+    "display": "take, took, taken",
     "en": [
       "take, took, taken"
     ],
@@ -564,6 +642,7 @@
   },
   {
     "pl": "uczyć",
+    "display": "teach, taught, taught",
     "en": [
       "teach, taught, taught"
     ],
@@ -571,6 +650,7 @@
   },
   {
     "pl": "mówić/opowiadać",
+    "display": "tell, told, told",
     "en": [
       "tell, told, told"
     ],
@@ -578,6 +658,7 @@
   },
   {
     "pl": "myśleć",
+    "display": "think, thought, thought",
     "en": [
       "think, thought, thought"
     ],
@@ -585,6 +666,7 @@
   },
   {
     "pl": "rzucać",
+    "display": "throw, threw, thrown",
     "en": [
       "throw, threw, thrown"
     ],
@@ -592,6 +674,7 @@
   },
   {
     "pl": "rozumieć",
+    "display": "understand, understood, understood",
     "en": [
       "understand, understood, understood"
     ],
@@ -599,6 +682,7 @@
   },
   {
     "pl": "budzić się",
+    "display": "wake, woke, woken",
     "en": [
       "wake, woke, woken"
     ],
@@ -606,6 +690,7 @@
   },
   {
     "pl": "nosić/ubierać",
+    "display": "wear, wore, worn",
     "en": [
       "wear, wore, worn"
     ],
@@ -613,6 +698,7 @@
   },
   {
     "pl": "wygrywać",
+    "display": "win, won, won",
     "en": [
       "win, won, won"
     ],
@@ -620,6 +706,7 @@
   },
   {
     "pl": "pisać",
+    "display": "write, wrote, written",
     "en": [
       "write, wrote, written"
     ],

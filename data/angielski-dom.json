@@ -1,6 +1,7 @@
 [
   {
     "pl": "blok mieszkalny",
+    "display": "block of flats",
     "en": [
       "block of flats"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "dom parterowy",
+    "display": "bungalow",
     "en": [
       "bungalow"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "chata, domek",
+    "display": "cabin",
     "en": [
       "cabin"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "domek wiejski",
+    "display": "cottage",
     "en": [
       "cottage"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "wolnostojący dom jednorodzinny",
+    "display": "detached house",
     "en": [
       "detached house"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "dom rodzinny",
+    "display": "family home",
     "en": [
       "family home"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "dom w gospodarstwie rolnym",
+    "display": "farmhouse",
     "en": [
       "farmhouse"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "osiedle mieszkaniowe",
+    "display": "housing estate",
     "en": [
       "housing estate"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "pałac, rezydencja",
+    "display": "mansion",
     "en": [
       "mansion"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "dom spokojnej starości",
+    "display": "nursing home",
     "en": [
       "nursing home"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "bliźniak",
+    "display": "semi-detached house",
     "en": [
       "semi-detached house"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "wieżowiec",
+    "display": "skyscraper / tower block",
     "en": [
       "skyscraper",
       "tower block"
@@ -86,6 +98,7 @@
   },
   {
     "pl": "kawalerka",
+    "display": "studio flat",
     "en": [
       "studio flat"
     ],
@@ -93,6 +106,7 @@
   },
   {
     "pl": "dom szeregowy, segment",
+    "display": "terraced house",
     "en": [
       "terraced house"
     ],
@@ -100,6 +114,7 @@
   },
   {
     "pl": "po drugiej stronie ulicy",
+    "display": "across the road from",
     "en": [
       "across the road from"
     ],
@@ -107,6 +122,7 @@
   },
   {
     "pl": "centralne położenie",
+    "display": "central location",
     "en": [
       "central location"
     ],
@@ -114,6 +130,7 @@
   },
   {
     "pl": "dojeżdżać (do pracy lub do szkoły)",
+    "display": "commute",
     "en": [
       "commute"
     ],
@@ -121,6 +138,7 @@
   },
   {
     "pl": "dzielnica",
+    "display": "district",
     "en": [
       "district"
     ],
@@ -128,6 +146,7 @@
   },
   {
     "pl": "w wiejskiej okolicy",
+    "display": "in a rural area",
     "en": [
       "in a rural area"
     ],
@@ -135,6 +154,7 @@
   },
   {
     "pl": "na wsi",
+    "display": "in the countryside",
     "en": [
       "in the countryside"
     ],
@@ -142,6 +162,7 @@
   },
   {
     "pl": "na odludziu, w szczerym polu",
+    "display": "in the middle of nowhere",
     "en": [
       "in the middle of nowhere"
     ],
@@ -149,6 +170,7 @@
   },
   {
     "pl": "na przedmieściach",
+    "display": "in the suburbs",
     "en": [
       "in the suburbs"
     ],
@@ -156,6 +178,7 @@
   },
   {
     "pl": "mieszkaniec/mieszkanka",
+    "display": "inhabitant",
     "en": [
       "inhabitant"
     ],
@@ -163,6 +186,7 @@
   },
   {
     "pl": "położony",
+    "display": "located",
     "en": [
       "located"
     ],
@@ -170,6 +194,7 @@
   },
   {
     "pl": "sąsiad/sąsiadka",
+    "display": "neighbour",
     "en": [
       "neighbour"
     ],
@@ -177,6 +202,7 @@
   },
   {
     "pl": "sąsiedztwo, okolica",
+    "display": "neighbourhood",
     "en": [
       "neighbourhood"
     ],
@@ -184,6 +210,7 @@
   },
   {
     "pl": "Stare Miasto",
+    "display": "Old Town",
     "en": [
       "Old Town"
     ],
@@ -191,6 +218,7 @@
   },
   {
     "pl": "na skraju (czegoś)",
+    "display": "on the edge of",
     "en": [
       "on the edge of"
     ],
@@ -198,6 +226,7 @@
   },
   {
     "pl": "wychodzić na, mieć widok na",
+    "display": "overlook",
     "en": [
       "overlook"
     ],
@@ -205,6 +234,7 @@
   },
   {
     "pl": "transport publiczny",
+    "display": "public transport",
     "en": [
       "public transport"
     ],
@@ -212,6 +242,7 @@
   },
   {
     "pl": "mieszkańcy",
+    "display": "residents",
     "en": [
       "residents"
     ],
@@ -219,6 +250,7 @@
   },
   {
     "pl": "wioska",
+    "display": "village",
     "en": [
       "village"
     ],
@@ -226,6 +258,7 @@
   },
   {
     "pl": "strych, poddasze",
+    "display": "attic / loft",
     "en": [
       "attic",
       "loft"
@@ -234,6 +267,7 @@
   },
   {
     "pl": "piwnica",
+    "display": "basement / cellar",
     "en": [
       "basement",
       "cellar"
@@ -242,6 +276,7 @@
   },
   {
     "pl": "wiata na samochód",
+    "display": "carport",
     "en": [
       "carport"
     ],
@@ -249,6 +284,7 @@
   },
   {
     "pl": "sufit",
+    "display": "ceiling",
     "en": [
       "ceiling"
     ],
@@ -256,6 +292,7 @@
   },
   {
     "pl": "komin",
+    "display": "chimney",
     "en": [
       "chimney"
     ],
@@ -263,6 +300,7 @@
   },
   {
     "pl": "na dole, na parterze",
+    "display": "downstairs",
     "en": [
       "downstairs"
     ],
@@ -270,6 +308,7 @@
   },
   {
     "pl": "podjazd",
+    "display": "drive",
     "en": [
       "drive"
     ],
@@ -277,6 +316,7 @@
   },
   {
     "pl": "ogrodzenie, płot",
+    "display": "fence",
     "en": [
       "fence"
     ],
@@ -284,6 +324,7 @@
   },
   {
     "pl": "kominek",
+    "display": "fireplace",
     "en": [
       "fireplace"
     ],
@@ -291,13 +332,16 @@
   },
   {
     "pl": "drzwi frontowe/tylne",
+    "display": "front / back door",
     "en": [
-      "front/back door"
+      "front door",
+      "back door"
     ],
     "cat": "Pomieszczenia i części domu"
   },
   {
     "pl": "brama",
+    "display": "gate",
     "en": [
       "gate"
     ],
@@ -305,6 +349,7 @@
   },
   {
     "pl": "żywopłot",
+    "display": "hedge",
     "en": [
       "hedge"
     ],
@@ -312,6 +357,7 @@
   },
   {
     "pl": "parter",
+    "display": "ground floor",
     "en": [
       "ground floor"
     ],
@@ -319,6 +365,7 @@
   },
   {
     "pl": "domowa pralnia",
+    "display": "laundry room",
     "en": [
       "laundry room"
     ],
@@ -326,6 +373,7 @@
   },
   {
     "pl": "trawnik",
+    "display": "lawn",
     "en": [
       "lawn"
     ],
@@ -333,6 +381,7 @@
   },
   {
     "pl": "winda",
+    "display": "lift",
     "en": [
       "lift"
     ],
@@ -340,6 +389,7 @@
   },
   {
     "pl": "salon",
+    "display": "living room / lounge",
     "en": [
       "living room",
       "lounge"
@@ -348,6 +398,7 @@
   },
   {
     "pl": "ganek",
+    "display": "porch",
     "en": [
       "porch"
     ],
@@ -355,6 +406,7 @@
   },
   {
     "pl": "dach",
+    "display": "roof",
     "en": [
       "roof"
     ],
@@ -362,6 +414,7 @@
   },
   {
     "pl": "szopa",
+    "display": "shed",
     "en": [
       "shed"
     ],
@@ -369,6 +422,7 @@
   },
   {
     "pl": "klatka schodowa",
+    "display": "staircase",
     "en": [
       "staircase"
     ],
@@ -376,6 +430,7 @@
   },
   {
     "pl": "schodki",
+    "display": "steps",
     "en": [
       "steps"
     ],
@@ -383,6 +438,7 @@
   },
   {
     "pl": "gabinet",
+    "display": "study",
     "en": [
       "study"
     ],
@@ -390,6 +446,7 @@
   },
   {
     "pl": "na górze, na piętrze",
+    "display": "upstairs",
     "en": [
       "upstairs"
     ],
@@ -397,6 +454,7 @@
   },
   {
     "pl": "dziedziniec, podwórze",
+    "display": "yard",
     "en": [
       "yard"
     ],
@@ -404,6 +462,7 @@
   },
   {
     "pl": "przestronny",
+    "display": "airy / spacious",
     "en": [
       "airy",
       "spacious"
@@ -412,6 +471,7 @@
   },
   {
     "pl": "źle wykończony",
+    "display": "badly-decorated",
     "en": [
       "badly-decorated"
     ],
@@ -419,6 +479,7 @@
   },
   {
     "pl": "jasny",
+    "display": "bright",
     "en": [
       "bright"
     ],
@@ -426,6 +487,7 @@
   },
   {
     "pl": "zagracony",
+    "display": "cluttered",
     "en": [
       "cluttered"
     ],
@@ -433,6 +495,7 @@
   },
   {
     "pl": "przerobić, przekształcić",
+    "display": "convert",
     "en": [
       "convert"
     ],
@@ -440,6 +503,7 @@
   },
   {
     "pl": "przytulny",
+    "display": "cosy / homely",
     "en": [
       "cosy",
       "homely"
@@ -448,6 +512,7 @@
   },
   {
     "pl": "zakurzony",
+    "display": "dusty",
     "en": [
       "dusty"
     ],
@@ -455,6 +520,7 @@
   },
   {
     "pl": "przyjazny dla środowiska",
+    "display": "eco-friendly",
     "en": [
       "eco-friendly"
     ],
@@ -462,13 +528,16 @@
   },
   {
     "pl": "umeblowany/nieumeblowany",
+    "display": "furnished / unfurnished",
     "en": [
-      "furnished/unfurnished"
+      "furnished",
+      "unfurnished"
     ],
     "cat": "Opis domu i pomieszczeń"
   },
   {
     "pl": "luksusowy",
+    "display": "luxurious",
     "en": [
       "luxurious"
     ],
@@ -476,6 +545,7 @@
   },
   {
     "pl": "utrzymywać, konserwować",
+    "display": "maintain",
     "en": [
       "maintain"
     ],
@@ -483,6 +553,7 @@
   },
   {
     "pl": "błoto",
+    "display": "mud",
     "en": [
       "mud"
     ],
@@ -490,6 +561,7 @@
   },
   {
     "pl": "staromodny",
+    "display": "old-fashioned",
     "en": [
       "old-fashioned"
     ],
@@ -497,6 +569,7 @@
   },
   {
     "pl": "bez ścian działowych",
+    "display": "open-plan",
     "en": [
       "open-plan"
     ],
@@ -504,6 +577,7 @@
   },
   {
     "pl": "używany, z drugiej ręki",
+    "display": "second-hand",
     "en": [
       "second-hand"
     ],
@@ -511,6 +585,7 @@
   },
   {
     "pl": "stalowy",
+    "display": "steel",
     "en": [
       "steel"
     ],
@@ -518,6 +593,7 @@
   },
   {
     "pl": "kamienny",
+    "display": "stone",
     "en": [
       "stone"
     ],
@@ -525,13 +601,16 @@
   },
   {
     "pl": "posprzątany/nieposprzątany",
+    "display": "tidy / untidy",
     "en": [
-      "tidy/untidy"
+      "tidy",
+      "untidy"
     ],
     "cat": "Opis domu i pomieszczeń"
   },
   {
     "pl": "drewniany",
+    "display": "wooden",
     "en": [
       "wooden"
     ],
@@ -539,6 +618,7 @@
   },
   {
     "pl": "klimatyzacja",
+    "display": "air conditioning",
     "en": [
       "air conditioning"
     ],
@@ -546,6 +626,7 @@
   },
   {
     "pl": "budzik",
+    "display": "alarm clock",
     "en": [
       "alarm clock"
     ],
@@ -553,6 +634,7 @@
   },
   {
     "pl": "dywanik łazienkowy",
+    "display": "bath mat",
     "en": [
       "bath mat"
     ],
@@ -560,6 +642,7 @@
   },
   {
     "pl": "stolik nocny",
+    "display": "bedside table",
     "en": [
       "bedside table"
     ],
@@ -567,6 +650,7 @@
   },
   {
     "pl": "koc",
+    "display": "blanket",
     "en": [
       "blanket"
     ],
@@ -574,6 +658,7 @@
   },
   {
     "pl": "rolety",
+    "display": "blinds",
     "en": [
       "blinds"
     ],
@@ -581,6 +666,7 @@
   },
   {
     "pl": "dywan",
+    "display": "carpet",
     "en": [
       "carpet"
     ],
@@ -588,6 +674,7 @@
   },
   {
     "pl": "centralne ogrzewanie",
+    "display": "central heating",
     "en": [
       "central heating"
     ],
@@ -595,6 +682,7 @@
   },
   {
     "pl": "komoda",
+    "display": "chest of drawers",
     "en": [
       "chest of drawers"
     ],
@@ -602,6 +690,7 @@
   },
   {
     "pl": "ekspres do kawy",
+    "display": "coffee maker",
     "en": [
       "coffee maker"
     ],
@@ -609,6 +698,7 @@
   },
   {
     "pl": "kuchenka",
+    "display": "cooker",
     "en": [
       "cooker"
     ],
@@ -616,6 +706,7 @@
   },
   {
     "pl": "szafka kuchenna",
+    "display": "cupboard",
     "en": [
       "cupboard"
     ],
@@ -623,13 +714,16 @@
   },
   {
     "pl": "zasłony/firanki",
+    "display": "curtains / net curtains",
     "en": [
-      "curtains/net curtains"
+      "curtains",
+      "net curtains"
     ],
     "cat": "Wyposażenie domu"
   },
   {
     "pl": "poduszka (dekoracyjna)",
+    "display": "cushion",
     "en": [
       "cushion"
     ],
@@ -637,6 +731,7 @@
   },
   {
     "pl": "zmywarka",
+    "display": "dishwasher",
     "en": [
       "dishwasher"
     ],
@@ -644,6 +739,7 @@
   },
   {
     "pl": "wycieraczka",
+    "display": "doormat",
     "en": [
       "doormat"
     ],
@@ -651,6 +747,7 @@
   },
   {
     "pl": "podwójne łóżko",
+    "display": "double bed",
     "en": [
       "double bed"
     ],
@@ -658,6 +755,7 @@
   },
   {
     "pl": "kołdra",
+    "display": "duvet",
     "en": [
       "duvet"
     ],
@@ -665,6 +763,7 @@
   },
   {
     "pl": "czajnik elektryczny",
+    "display": "electric kettle",
     "en": [
       "electric kettle"
     ],
@@ -672,6 +771,7 @@
   },
   {
     "pl": "wyspa kuchenna",
+    "display": "kitchen island",
     "en": [
       "kitchen island"
     ],
@@ -679,6 +779,7 @@
   },
   {
     "pl": "urządzenia kuchenne",
+    "display": "kitchen appliances",
     "en": [
       "kitchen appliances"
     ],
@@ -686,6 +787,7 @@
   },
   {
     "pl": "oświetlenie",
+    "display": "lighting",
     "en": [
       "lighting"
     ],
@@ -693,6 +795,7 @@
   },
   {
     "pl": "kuchenka mikrofalowa",
+    "display": "microwave",
     "en": [
       "microwave"
     ],
@@ -700,6 +803,7 @@
   },
   {
     "pl": "piekarnik",
+    "display": "oven",
     "en": [
       "oven"
     ],
@@ -707,6 +811,7 @@
   },
   {
     "pl": "poduszka",
+    "display": "pillow",
     "en": [
       "pillow"
     ],
@@ -714,6 +819,7 @@
   },
   {
     "pl": "roślina doniczkowa",
+    "display": "potted plant",
     "en": [
       "potted plant"
     ],
@@ -721,6 +827,7 @@
   },
   {
     "pl": "dywanik",
+    "display": "rug",
     "en": [
       "rug"
     ],
@@ -728,6 +835,7 @@
   },
   {
     "pl": "prześcieradło",
+    "display": "sheet",
     "en": [
       "sheet"
     ],
@@ -735,6 +843,7 @@
   },
   {
     "pl": "półka",
+    "display": "shelf",
     "en": [
       "shelf"
     ],
@@ -742,6 +851,7 @@
   },
   {
     "pl": "pojedyncze łóżko",
+    "display": "single bed",
     "en": [
       "single bed"
     ],
@@ -749,6 +859,7 @@
   },
   {
     "pl": "toster",
+    "display": "toaster",
     "en": [
       "toaster"
     ],
@@ -756,6 +867,7 @@
   },
   {
     "pl": "toaleta, sedes",
+    "display": "toilet",
     "en": [
       "toilet"
     ],
@@ -763,6 +875,7 @@
   },
   {
     "pl": "wieszak na ręczniki",
+    "display": "towel rail",
     "en": [
       "towel rail"
     ],
@@ -770,6 +883,7 @@
   },
   {
     "pl": "telewizor",
+    "display": "TV set",
     "en": [
       "TV set"
     ],
@@ -777,6 +891,7 @@
   },
   {
     "pl": "tapeta",
+    "display": "wallpaper",
     "en": [
       "wallpaper"
     ],
@@ -784,6 +899,7 @@
   },
   {
     "pl": "umywalka",
+    "display": "washbasin",
     "en": [
       "washbasin"
     ],
@@ -791,6 +907,7 @@
   },
   {
     "pl": "pralka",
+    "display": "washing machine",
     "en": [
       "washing machine"
     ],
@@ -798,6 +915,7 @@
   },
   {
     "pl": "szczotka",
+    "display": "brush",
     "en": [
       "brush"
     ],
@@ -805,6 +923,7 @@
   },
   {
     "pl": "zmieniać pościel",
+    "display": "change the sheets",
     "en": [
       "change the sheets"
     ],
@@ -812,6 +931,7 @@
   },
   {
     "pl": "szufelka",
+    "display": "dustpan",
     "en": [
       "dustpan"
     ],
@@ -819,6 +939,7 @@
   },
   {
     "pl": "pracować w ogrodzie",
+    "display": "do the gardening",
     "en": [
       "do the gardening"
     ],
@@ -826,6 +947,7 @@
   },
   {
     "pl": "robić zakupy spożywcze",
+    "display": "do the grocery shopping",
     "en": [
       "do the grocery shopping"
     ],
@@ -833,6 +955,7 @@
   },
   {
     "pl": "robić pranie",
+    "display": "do the laundry",
     "en": [
       "do the laundry"
     ],
@@ -840,6 +963,7 @@
   },
   {
     "pl": "zajmować się domem",
+    "display": "do the housework",
     "en": [
       "do the housework"
     ],
@@ -847,6 +971,7 @@
   },
   {
     "pl": "wycierać kurz z mebli",
+    "display": "dust the furniture",
     "en": [
       "dust the furniture"
     ],
@@ -854,6 +979,7 @@
   },
   {
     "pl": "opróżniać zmywarkę",
+    "display": "empty the dishwasher",
     "en": [
       "empty the dishwasher"
     ],
@@ -861,6 +987,7 @@
   },
   {
     "pl": "opróżniać kosz na śmieci",
+    "display": "empty the rubbish bin",
     "en": [
       "empty the rubbish bin"
     ],
@@ -868,6 +995,7 @@
   },
   {
     "pl": "pozbywać się niepotrzebnych, nieużywanych rzeczy",
+    "display": "have a clear-out",
     "en": [
       "have a clear-out"
     ],
@@ -875,6 +1003,7 @@
   },
   {
     "pl": "mieć dobrą rękę do roślin",
+    "display": "have green fingers",
     "en": [
       "have green fingers"
     ],
@@ -882,6 +1011,7 @@
   },
   {
     "pl": "odkurzać dywan",
+    "display": "hoover the carpet",
     "en": [
       "hoover the carpet"
     ],
@@ -889,6 +1019,7 @@
   },
   {
     "pl": "prasować ubrania",
+    "display": "iron the clothes",
     "en": [
       "iron the clothes"
     ],
@@ -896,6 +1027,7 @@
   },
   {
     "pl": "utrzymywać coś w nienagannym porządku",
+    "display": "keep sth neat and tidy",
     "en": [
       "keep sth neat and tidy"
     ],
@@ -903,6 +1035,7 @@
   },
   {
     "pl": "wprowadzać ulepszenia",
+    "display": "make improvements",
     "en": [
       "make improvements"
     ],
@@ -910,6 +1043,7 @@
   },
   {
     "pl": "ścielić łóżko",
+    "display": "make the bed",
     "en": [
       "make the bed"
     ],
@@ -917,6 +1051,7 @@
   },
   {
     "pl": "wycierać podłogę mopem",
+    "display": "mop the floor",
     "en": [
       "mop the floor"
     ],
@@ -924,6 +1059,7 @@
   },
   {
     "pl": "kosić trawnik",
+    "display": "mow the lawn",
     "en": [
       "mow the lawn"
     ],
@@ -931,6 +1067,7 @@
   },
   {
     "pl": "odnowić korytarz",
+    "display": "renovate a corridor",
     "en": [
       "renovate a corridor"
     ],
@@ -938,6 +1075,7 @@
   },
   {
     "pl": "gumowe rękawiczki",
+    "display": "rubber gloves",
     "en": [
       "rubber gloves"
     ],
@@ -945,6 +1083,7 @@
   },
   {
     "pl": "torba na zakupy",
+    "display": "shopping bag",
     "en": [
       "shopping bag"
     ],
@@ -952,6 +1091,7 @@
   },
   {
     "pl": "gąbka",
+    "display": "sponge",
     "en": [
       "sponge"
     ],
@@ -959,6 +1099,7 @@
   },
   {
     "pl": "zamiatać podłogę",
+    "display": "sweep the floor",
     "en": [
       "sweep the floor"
     ],
@@ -966,6 +1107,7 @@
   },
   {
     "pl": "ścierka",
+    "display": "tea towel",
     "en": [
       "tea towel"
     ],
@@ -973,6 +1115,7 @@
   },
   {
     "pl": "zakwaterowanie",
+    "display": "accommodation",
     "en": [
       "accommodation"
     ],
@@ -980,6 +1123,7 @@
   },
   {
     "pl": "ogłoszenie, reklama",
+    "display": "ad / advert",
     "en": [
       "ad",
       "advert"
@@ -988,6 +1132,7 @@
   },
   {
     "pl": "aukcja, licytacja",
+    "display": "auction",
     "en": [
       "auction"
     ],
@@ -995,6 +1140,7 @@
   },
   {
     "pl": "rachunek",
+    "display": "bill",
     "en": [
       "bill"
     ],
@@ -1002,6 +1148,7 @@
   },
   {
     "pl": "budżet",
+    "display": "budget",
     "en": [
       "budget"
     ],
@@ -1009,6 +1156,7 @@
   },
   {
     "pl": "kaucja, zaliczka",
+    "display": "deposit",
     "en": [
       "deposit"
     ],
@@ -1016,6 +1164,7 @@
   },
   {
     "pl": "agent/agentka nieruchomości",
+    "display": "estate agent",
     "en": [
       "estate agent"
     ],
@@ -1023,6 +1172,7 @@
   },
   {
     "pl": "współlokator/współlokatorka",
+    "display": "flatmate / housemate / roommate",
     "en": [
       "flatmate",
       "housemate",
@@ -1032,13 +1182,16 @@
   },
   {
     "pl": "właściciel/właścicielka (mieszkania lub domu)",
+    "display": "landlord / landlady",
     "en": [
-      "landlord/landlady"
+      "landlord",
+      "landlady"
     ],
     "cat": "Wynajem, kupno i sprzedaż nieruchomości"
   },
   {
     "pl": "mieszkać samemu",
+    "display": "live on one's own",
     "en": [
       "live on one's own"
     ],
@@ -1046,6 +1199,7 @@
   },
   {
     "pl": "przeprowadzić się",
+    "display": "move house",
     "en": [
       "move house"
     ],
@@ -1053,14 +1207,16 @@
   },
   {
     "pl": "wprowadzić się/wyprowadzić się",
+    "display": "move in / move out",
     "en": [
-      "move in/move out",
-      "move in/out"
+      "move in",
+      "move out"
     ],
     "cat": "Wynajem, kupno i sprzedaż nieruchomości"
   },
   {
     "pl": "wypowiedzenie",
+    "display": "notice",
     "en": [
       "notice"
     ],
@@ -1068,6 +1224,7 @@
   },
   {
     "pl": "zapłacić z góry",
+    "display": "pay in advance",
     "en": [
       "pay in advance"
     ],
@@ -1075,6 +1232,7 @@
   },
   {
     "pl": "płatność",
+    "display": "payment",
     "en": [
       "payment"
     ],
@@ -1082,6 +1240,7 @@
   },
   {
     "pl": "samochód służący do przewożenia mebli",
+    "display": "removal van",
     "en": [
       "removal van"
     ],
@@ -1089,6 +1248,7 @@
   },
   {
     "pl": "wynająć; czynsz",
+    "display": "rent",
     "en": [
       "rent"
     ],
@@ -1096,13 +1256,17 @@
   },
   {
     "pl": "dzielić z kimś pokój/mieszkanie/dom",
+    "display": "share a room / flat / house",
     "en": [
-      "share a room/flat/house"
+      "share a room",
+      "share a flat",
+      "share a house"
     ],
     "cat": "Wynajem, kupno i sprzedaż nieruchomości"
   },
   {
     "pl": "do wynajęcia",
+    "display": "to let",
     "en": [
       "to let"
     ],
@@ -1110,6 +1274,7 @@
   },
   {
     "pl": "obowiązek, rodzaj nielubianej pracy domowej",
+    "display": "chore",
     "en": [
       "chore"
     ],
@@ -1117,6 +1282,7 @@
   },
   {
     "pl": "czystość",
+    "display": "cleanliness",
     "en": [
       "cleanliness"
     ],
@@ -1124,6 +1290,7 @@
   },
   {
     "pl": "pozbyć się czegoś",
+    "display": "get rid of sth",
     "en": [
       "get rid of sth"
     ],
@@ -1131,6 +1298,7 @@
   },
   {
     "pl": "odkładać pieniądze, oszczędzać",
+    "display": "put money aside",
     "en": [
       "put money aside"
     ],
@@ -1138,6 +1306,7 @@
   },
   {
     "pl": "odkładać coś (na swoje miejsce)",
+    "display": "put sth away",
     "en": [
       "put sth away"
     ],
@@ -1145,6 +1314,7 @@
   },
   {
     "pl": "odkładać coś (na później)",
+    "display": "put sth off",
     "en": [
       "put sth off"
     ],
@@ -1152,6 +1322,7 @@
   },
   {
     "pl": "zagotować wodę (na herbatę)",
+    "display": "put the kettle on",
     "en": [
       "put the kettle on"
     ],
@@ -1159,6 +1330,7 @@
   },
   {
     "pl": "znosić coś, tolerować",
+    "display": "put up with sth",
     "en": [
       "put up with sth"
     ],
@@ -1166,6 +1338,7 @@
   },
   {
     "pl": "nieskazitelnie czysty",
+    "display": "spotless",
     "en": [
       "spotless"
     ],
@@ -1173,6 +1346,7 @@
   },
   {
     "pl": "wyrzucić coś",
+    "display": "throw sth away",
     "en": [
       "throw sth away"
     ],
@@ -1180,6 +1354,7 @@
   },
   {
     "pl": "chromowane klamki do drzwi",
+    "display": "chrome door handle",
     "en": [
       "chrome door handle"
     ],
@@ -1187,6 +1362,7 @@
   },
   {
     "pl": "skrzypiące schody",
+    "display": "creaky stairs",
     "en": [
       "creaky stairs"
     ],
@@ -1194,6 +1370,7 @@
   },
   {
     "pl": "zarośnięty ogród",
+    "display": "overgrown garden",
     "en": [
       "overgrown garden"
     ],
@@ -1201,6 +1378,7 @@
   },
   {
     "pl": "górne oświetlenie",
+    "display": "overhead lighting",
     "en": [
       "overhead lighting"
     ],
@@ -1208,6 +1386,7 @@
   },
   {
     "pl": "ogrzewanie podłogowe",
+    "display": "underfloor heating",
     "en": [
       "underfloor heating"
     ],

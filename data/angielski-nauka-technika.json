@@ -1,6 +1,7 @@
 [
   {
     "pl": "sporządzać statystyki",
+    "display": "compile statistics",
     "en": [
       "compile statistics"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "dostosować się do czegoś",
+    "display": "comply (with sth)",
     "en": [
       "comply",
       "comply with",
@@ -18,34 +20,46 @@
   },
   {
     "pl": "potwierdzać wyniki/hipotezy",
+    "display": "confirm findings/hypotheses",
     "en": [
-      "confirm findings/hypotheses"
+      "confirm findings",
+      "confirm hypotheses"
     ],
     "cat": "Badania naukowe"
   },
   {
     "pl": "oceniać/fałszować wyniki",
+    "display": "evaluate/falsify results",
     "en": [
-      "evaluate/falsify results"
+      "evaluate results",
+      "falsify results"
     ],
     "cat": "Badania naukowe"
   },
   {
     "pl": "sformułować/przedstawić/uściślić/odrzucić hipotezę",
+    "display": "formulate/put forward/refine/reject a hypothesis",
     "en": [
-      "formulate/put forward/refine/reject a hypothesis"
+      "formulate a hypothesis",
+      "put forward a hypothesis",
+      "refine a hypothesis",
+      "reject a hypothesis"
     ],
     "cat": "Badania naukowe"
   },
   {
     "pl": "pospieszna/nieuchronna/oczywista konkluzja",
+    "display": "hasty/inescapable/inevitable conclusion",
     "en": [
-      "hasty/inescapable/inevitable conclusion"
+      "hasty conclusion",
+      "inescapable conclusion",
+      "inevitable conclusion"
     ],
     "cat": "Badania naukowe"
   },
   {
     "pl": "wyciągać pochopne wnioski",
+    "display": "jump/leap to conclusions",
     "en": [
       "jump to conclusions",
       "leap to conclusions"
@@ -54,6 +68,7 @@
   },
   {
     "pl": "prowadzić zapis czegoś",
+    "display": "keep a record of sth",
     "en": [
       "keep a record of sth"
     ],
@@ -61,6 +76,7 @@
   },
   {
     "pl": "dokonać znaczącego przełomu",
+    "display": "make a major/significant breakthrough",
     "en": [
       "make a major breakthrough",
       "make a significant breakthrough"
@@ -69,6 +85,7 @@
   },
   {
     "pl": "zdobyć dowody na poparcie czegoś",
+    "display": "obtain evidence to support sth",
     "en": [
       "obtain evidence to support sth"
     ],
@@ -76,6 +93,7 @@
   },
   {
     "pl": "stawiać pytania",
+    "display": "pose questions",
     "en": [
       "pose questions"
     ],
@@ -83,6 +101,7 @@
   },
   {
     "pl": "przeprowadzać badania",
+    "display": "set up/carry out trials",
     "en": [
       "set up trials",
       "carry out trials"
@@ -91,6 +110,7 @@
   },
   {
     "pl": "uzyskać patent",
+    "display": "take out a patent",
     "en": [
       "take out a patent"
     ],
@@ -98,6 +118,7 @@
   },
   {
     "pl": "bomba atomowa",
+    "display": "atomic bomb",
     "en": [
       "atomic bomb"
     ],
@@ -105,6 +126,7 @@
   },
   {
     "pl": "długopis",
+    "display": "ballpoint pen",
     "en": [
       "ballpoint pen"
     ],
@@ -112,6 +134,7 @@
   },
   {
     "pl": "korektor w płynie",
+    "display": "correction fluid",
     "en": [
       "correction fluid"
     ],
@@ -119,6 +142,7 @@
   },
   {
     "pl": "proces konserwowania żywności",
+    "display": "food canning process",
     "en": [
       "food canning process"
     ],
@@ -126,6 +150,7 @@
   },
   {
     "pl": "proch strzelniczy",
+    "display": "gunpowder",
     "en": [
       "gunpowder"
     ],
@@ -133,6 +158,7 @@
   },
   {
     "pl": "silnik spalinowy",
+    "display": "internal combustion engine",
     "en": [
       "internal combustion engine"
     ],
@@ -140,6 +166,7 @@
   },
   {
     "pl": "alfabet Morse'a",
+    "display": "Morse code",
     "en": [
       "Morse code"
     ],
@@ -147,6 +174,7 @@
   },
   {
     "pl": "lampa naftowa",
+    "display": "paraffin lamp (BrE)/kerosene lamp (AmE)",
     "en": [
       "paraffin lamp",
       "kerosene lamp"
@@ -155,6 +183,7 @@
   },
   {
     "pl": "prasa drukarska",
+    "display": "printing press",
     "en": [
       "printing press"
     ],
@@ -162,6 +191,7 @@
   },
   {
     "pl": "agrafka",
+    "display": "safety pin",
     "en": [
       "safety pin"
     ],
@@ -169,6 +199,7 @@
   },
   {
     "pl": "maszyna do szycia",
+    "display": "sewing machine",
     "en": [
       "sewing machine"
     ],
@@ -176,6 +207,7 @@
   },
   {
     "pl": "stal nierdzewna",
+    "display": "stainless steel",
     "en": [
       "stainless steel"
     ],
@@ -183,6 +215,7 @@
   },
   {
     "pl": "parowóz",
+    "display": "steam engine/locomotive",
     "en": [
       "steam engine",
       "steam locomotive"
@@ -191,6 +224,7 @@
   },
   {
     "pl": "kamera monitorująca",
+    "display": "surveillance camera",
     "en": [
       "surveillance camera"
     ],
@@ -198,6 +232,7 @@
   },
   {
     "pl": "włókno syntetyczne",
+    "display": "synthetic fibre",
     "en": [
       "synthetic fibre"
     ],
@@ -205,6 +240,7 @@
   },
   {
     "pl": "pompa próżniowa",
+    "display": "vacuum pump",
     "en": [
       "vacuum pump"
     ],
@@ -212,6 +248,7 @@
   },
   {
     "pl": "walizka na kółkach",
+    "display": "wheelie luggage",
     "en": [
       "wheelie luggage"
     ],
@@ -219,6 +256,7 @@
   },
   {
     "pl": "przejściówka",
+    "display": "adapter/adaptor",
     "en": [
       "adapter",
       "adaptor"
@@ -227,6 +265,7 @@
   },
   {
     "pl": "regulować",
+    "display": "adjust",
     "en": [
       "adjust"
     ],
@@ -234,6 +273,7 @@
   },
   {
     "pl": "zmontować",
+    "display": "assemble",
     "en": [
       "assemble"
     ],
@@ -241,6 +281,7 @@
   },
   {
     "pl": "uziemienie; uziemić",
+    "display": "earth (BrE)/ground (AmE) (n, v)",
     "en": [
       "earth",
       "ground"
@@ -249,6 +290,7 @@
   },
   {
     "pl": "przedłużacz",
+    "display": "extension lead (BrE)/cord (AmE)",
     "en": [
       "extension lead",
       "extension cord"
@@ -257,8 +299,11 @@
   },
   {
     "pl": "postępować zgodnie z instrukcją bezpieczeństwa/montażu/konfiguracji",
+    "display": "follow safety/assembly/setup instructions",
     "en": [
-      "follow safety/assembly/setup instructions"
+      "follow safety instructions",
+      "follow assembly instructions",
+      "follow setup instructions"
     ],
     "cat": "Obsługa urządzeń technicznych"
   }

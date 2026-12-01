@@ -1,6 +1,7 @@
 [
   {
     "pl": "lekkoatletyka",
+    "display": "athletics",
     "en": [
       "athletics"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "koszykówka",
+    "display": "basketball",
     "en": [
       "basketball"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "boks",
+    "display": "boxing",
     "en": [
       "boxing"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "nurkowanie",
+    "display": "diving",
     "en": [
       "diving"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "szermierka",
+    "display": "fencing",
     "en": [
       "fencing"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "piłka nożna",
+    "display": "football/soccer",
     "en": [
       "football",
       "soccer"
@@ -44,6 +50,7 @@
   },
   {
     "pl": "golf",
+    "display": "golf",
     "en": [
       "golf"
     ],
@@ -51,6 +58,7 @@
   },
   {
     "pl": "skok wzwyż",
+    "display": "high jump",
     "en": [
       "high jump"
     ],
@@ -58,6 +66,7 @@
   },
   {
     "pl": "hokej",
+    "display": "hockey",
     "en": [
       "hockey"
     ],
@@ -65,6 +74,7 @@
   },
   {
     "pl": "wyścigi konne",
+    "display": "horse racing",
     "en": [
       "horse racing"
     ],
@@ -72,6 +82,7 @@
   },
   {
     "pl": "kajakarstwo",
+    "display": "kayaking",
     "en": [
       "kayaking"
     ],
@@ -79,6 +90,7 @@
   },
   {
     "pl": "skok w dal",
+    "display": "long jump",
     "en": [
       "long jump"
     ],
@@ -86,6 +98,7 @@
   },
   {
     "pl": "wyścigi motocyklowe",
+    "display": "motor racing",
     "en": [
       "motor racing"
     ],
@@ -93,6 +106,7 @@
   },
   {
     "pl": "jazda na wrotkach",
+    "display": "roller skating",
     "en": [
       "roller skating"
     ],
@@ -100,6 +114,7 @@
   },
   {
     "pl": "żeglarstwo",
+    "display": "sailing",
     "en": [
       "sailing"
     ],
@@ -107,6 +122,7 @@
   },
   {
     "pl": "jazda na deskorolce",
+    "display": "skateboarding",
     "en": [
       "skateboarding"
     ],
@@ -114,6 +130,7 @@
   },
   {
     "pl": "skoki narciarskie",
+    "display": "ski jumping",
     "en": [
       "ski jumping"
     ],
@@ -121,6 +138,7 @@
   },
   {
     "pl": "narciarstwo",
+    "display": "skiing",
     "en": [
       "skiing"
     ],
@@ -128,6 +146,7 @@
   },
   {
     "pl": "jazda na snowboardzie",
+    "display": "snowboarding",
     "en": [
       "snowboarding"
     ],
@@ -135,6 +154,7 @@
   },
   {
     "pl": "sprint",
+    "display": "sprint",
     "en": [
       "sprint"
     ],
@@ -142,6 +162,7 @@
   },
   {
     "pl": "pływanie",
+    "display": "swimming",
     "en": [
       "swimming"
     ],
@@ -149,6 +170,7 @@
   },
   {
     "pl": "tenis stołowy",
+    "display": "table tennis",
     "en": [
       "table tennis"
     ],
@@ -156,6 +178,7 @@
   },
   {
     "pl": "tenis",
+    "display": "tennis",
     "en": [
       "tennis"
     ],
@@ -163,6 +186,7 @@
   },
   {
     "pl": "siatkówka",
+    "display": "volleyball",
     "en": [
       "volleyball"
     ],
@@ -170,6 +194,7 @@
   },
   {
     "pl": "windsurfing",
+    "display": "windsurfing",
     "en": [
       "windsurfing"
     ],
@@ -177,6 +202,7 @@
   },
   {
     "pl": "łyżwiarstwo figurowe",
+    "display": "figure skating",
     "en": [
       "figure skating"
     ],
@@ -184,6 +210,7 @@
   },
   {
     "pl": "łyżwiarstwo szybkie",
+    "display": "speed skating",
     "en": [
       "speed skating"
     ],
@@ -191,6 +218,7 @@
   },
   {
     "pl": "uprawiać aerobik",
+    "display": "do aerobics",
     "en": [
       "do aerobics"
     ],
@@ -198,6 +226,7 @@
   },
   {
     "pl": "uprawiać lekkoatletykę",
+    "display": "do athletics",
     "en": [
       "do athletics"
     ],
@@ -205,13 +234,17 @@
   },
   {
     "pl": "uprawiać boks/dżudo/karate",
+    "display": "do boxing/judo/karate",
     "en": [
-      "do boxing/judo/karate"
+      "do boxing",
+      "do judo",
+      "do karate"
     ],
     "cat": "Uprawianie sportu"
   },
   {
     "pl": "wykonywać ćwiczenia",
+    "display": "do exercise",
     "en": [
       "do exercise"
     ],
@@ -219,13 +252,16 @@
   },
   {
     "pl": "trenować skok wzwyż/w dal",
+    "display": "do high jump/long jump",
     "en": [
-      "do high jump/long jump"
+      "do high jump",
+      "do long jump"
     ],
     "cat": "Uprawianie sportu"
   },
   {
     "pl": "uprawiać jogę",
+    "display": "do yoga",
     "en": [
       "do yoga"
     ],
@@ -233,6 +269,7 @@
   },
   {
     "pl": "jechać na rowerze",
+    "display": "go cycling",
     "en": [
       "go cycling"
     ],
@@ -240,6 +277,7 @@
   },
   {
     "pl": "nurkować",
+    "display": "go diving",
     "en": [
       "go diving"
     ],
@@ -247,6 +285,7 @@
   },
   {
     "pl": "pływać kajakiem",
+    "display": "go kayaking",
     "en": [
       "go kayaking"
     ],
@@ -254,6 +293,7 @@
   },
   {
     "pl": "jeździć na wrotkach",
+    "display": "go roller skating",
     "en": [
       "go roller skating"
     ],
@@ -261,6 +301,7 @@
   },
   {
     "pl": "jeździć na deskorolce",
+    "display": "go skateboarding",
     "en": [
       "go skateboarding"
     ],
@@ -268,21 +309,25 @@
   },
   {
     "pl": "jeździć na nartach",
+    "display": "go skiing/snowboarding",
     "en": [
       "go skiing",
-      "go skiing/snowboarding"
+      "go snowboarding"
     ],
     "cat": "Uprawianie sportu"
   },
   {
     "pl": "uprawiać surfing/windsurfing",
+    "display": "go surfing/windsurfing",
     "en": [
-      "go surfing/windsurfing"
+      "go surfing",
+      "go windsurfing"
     ],
     "cat": "Uprawianie sportu"
   },
   {
     "pl": "lekkoatleta/lekkoatletka",
+    "display": "athlete",
     "en": [
       "athlete"
     ],
@@ -290,6 +335,7 @@
   },
   {
     "pl": "bokser/bokserka",
+    "display": "boxer",
     "en": [
       "boxer"
     ],
@@ -297,6 +343,7 @@
   },
   {
     "pl": "piłkarz/piłkarka",
+    "display": "football player",
     "en": [
       "football player"
     ],
@@ -304,6 +351,7 @@
   },
   {
     "pl": "bramkarz/bramkarka",
+    "display": "goalkeeper",
     "en": [
       "goalkeeper"
     ],
@@ -311,6 +359,7 @@
   },
   {
     "pl": "golfista/golfistka",
+    "display": "golfer",
     "en": [
       "golfer"
     ],
@@ -318,6 +367,7 @@
   },
   {
     "pl": "hokeista/hokeistka",
+    "display": "hockey player",
     "en": [
       "hockey player"
     ],
@@ -325,6 +375,7 @@
   },
   {
     "pl": "dżokej",
+    "display": "jockey",
     "en": [
       "jockey"
     ],
@@ -332,6 +383,7 @@
   },
   {
     "pl": "kierowca rajdowy",
+    "display": "racing driver",
     "en": [
       "racing driver"
     ],
@@ -339,6 +391,7 @@
   },
   {
     "pl": "biegacz/biegaczka",
+    "display": "runner",
     "en": [
       "runner"
     ],
@@ -346,6 +399,7 @@
   },
   {
     "pl": "łyżwiarz/łyżwiarka",
+    "display": "skater",
     "en": [
       "skater"
     ],
@@ -353,6 +407,7 @@
   },
   {
     "pl": "narciarz/narciarka",
+    "display": "skier",
     "en": [
       "skier"
     ],
@@ -360,6 +415,7 @@
   },
   {
     "pl": "skoczek narciarski",
+    "display": "ski jumper",
     "en": [
       "ski jumper"
     ],
@@ -367,6 +423,7 @@
   },
   {
     "pl": "pływak/pływaczka",
+    "display": "swimmer",
     "en": [
       "swimmer"
     ],
@@ -374,6 +431,7 @@
   },
   {
     "pl": "tenisista/tenisistka",
+    "display": "tennis player",
     "en": [
       "tennis player"
     ],
@@ -381,6 +439,7 @@
   },
   {
     "pl": "kręgielnia",
+    "display": "bowling alley",
     "en": [
       "bowling alley"
     ],
@@ -388,6 +447,7 @@
   },
   {
     "pl": "tor wyścigowy konny",
+    "display": "course",
     "en": [
       "course"
     ],
@@ -395,6 +455,7 @@
   },
   {
     "pl": "kort tenisowy",
+    "display": "court",
     "en": [
       "court"
     ],
@@ -402,6 +463,7 @@
   },
   {
     "pl": "boisko do piłki nożnej",
+    "display": "football pitch",
     "en": [
       "football pitch"
     ],
@@ -409,6 +471,7 @@
   },
   {
     "pl": "pole golfowe",
+    "display": "golf course",
     "en": [
       "golf course"
     ],
@@ -416,6 +479,7 @@
   },
   {
     "pl": "lodowisko",
+    "display": "ice rink",
     "en": [
       "ice rink"
     ],
@@ -423,6 +487,7 @@
   },
   {
     "pl": "basen",
+    "display": "pool",
     "en": [
       "pool"
     ],
@@ -430,6 +495,7 @@
   },
   {
     "pl": "ring bokserski",
+    "display": "ring",
     "en": [
       "ring"
     ],
@@ -437,6 +503,7 @@
   },
   {
     "pl": "stok narciarski",
+    "display": "slope",
     "en": [
       "slope"
     ],
@@ -444,6 +511,7 @@
   },
   {
     "pl": "stadion",
+    "display": "stadium",
     "en": [
       "stadium"
     ],
@@ -451,21 +519,25 @@
   },
   {
     "pl": "bieżnia/tor wyścigowy",
+    "display": "track/racetrack",
     "en": [
-      "track/racetrack"
+      "track",
+      "racetrack"
     ],
     "cat": "Miejsca sportowe"
   },
   {
     "pl": "rakieta do tenisa",
+    "display": "bat/racket",
     "en": [
-      "racket",
-      "bat"
+      "bat",
+      "racket"
     ],
     "cat": "Sprzęt sportowy"
   },
   {
     "pl": "strój kąpielowy",
+    "display": "costume",
     "en": [
       "costume"
     ],
@@ -473,6 +545,7 @@
   },
   {
     "pl": "sprzęt",
+    "display": "equipment",
     "en": [
       "equipment"
     ],
@@ -480,6 +553,7 @@
   },
   {
     "pl": "słupki bramki",
+    "display": "goalposts",
     "en": [
       "goalposts"
     ],
@@ -487,6 +561,7 @@
   },
   {
     "pl": "okulary pływackie",
+    "display": "goggles",
     "en": [
       "goggles"
     ],
@@ -494,6 +569,7 @@
   },
   {
     "pl": "kask",
+    "display": "helmet",
     "en": [
       "helmet"
     ],
@@ -501,6 +577,7 @@
   },
   {
     "pl": "łyżwy",
+    "display": "ice skates",
     "en": [
       "ice skates"
     ],
@@ -508,6 +585,7 @@
   },
   {
     "pl": "maska",
+    "display": "mask",
     "en": [
       "mask"
     ],
@@ -515,6 +593,7 @@
   },
   {
     "pl": "siatka",
+    "display": "net",
     "en": [
       "net"
     ],
@@ -522,6 +601,7 @@
   },
   {
     "pl": "rolki",
+    "display": "rollerblades",
     "en": [
       "rollerblades"
     ],
@@ -529,6 +609,7 @@
   },
   {
     "pl": "dres",
+    "display": "tracksuit",
     "en": [
       "tracksuit"
     ],
@@ -536,6 +617,7 @@
   },
   {
     "pl": "skoki na bungee",
+    "display": "bungee jumping",
     "en": [
       "bungee jumping"
     ],
@@ -543,6 +625,7 @@
   },
   {
     "pl": "chodzenie po jaskiniach",
+    "display": "caving",
     "en": [
       "caving"
     ],
@@ -550,6 +633,7 @@
   },
   {
     "pl": "sport ekstremalny",
+    "display": "extreme sport",
     "en": [
       "extreme sport"
     ],
@@ -557,6 +641,7 @@
   },
   {
     "pl": "paralotniarstwo",
+    "display": "paragliding",
     "en": [
       "paragliding"
     ],
@@ -564,6 +649,7 @@
   },
   {
     "pl": "wspinaczka skałkowa",
+    "display": "rock climbing",
     "en": [
       "rock climbing"
     ],
@@ -571,6 +657,7 @@
   },
   {
     "pl": "spadochroniarstwo",
+    "display": "skydiving",
     "en": [
       "skydiving"
     ],
@@ -578,6 +665,7 @@
   },
   {
     "pl": "spływ górski",
+    "display": "white-water rafting",
     "en": [
       "white-water rafting"
     ],
@@ -585,6 +673,7 @@
   },
   {
     "pl": "mistrz/mistrzyni",
+    "display": "champion",
     "en": [
       "champion"
     ],
@@ -592,6 +681,7 @@
   },
   {
     "pl": "mistrzostwa",
+    "display": "championships",
     "en": [
       "championships"
     ],
@@ -599,6 +689,7 @@
   },
   {
     "pl": "mistrzostwa świata",
+    "display": "world championships",
     "en": [
       "world championships"
     ],
@@ -606,6 +697,7 @@
   },
   {
     "pl": "trener/trenerka",
+    "display": "coach",
     "en": [
       "coach"
     ],
@@ -613,6 +705,7 @@
   },
   {
     "pl": "komentować zawody",
+    "display": "commentate",
     "en": [
       "commentate"
     ],
@@ -620,6 +713,7 @@
   },
   {
     "pl": "rywalizować o coś",
+    "display": "compete for sth",
     "en": [
       "compete for sth"
     ],
@@ -627,6 +721,7 @@
   },
   {
     "pl": "zawody/konkurs",
+    "display": "competition",
     "en": [
       "competition"
     ],
@@ -634,6 +729,7 @@
   },
   {
     "pl": "zawodnik/zawodniczka",
+    "display": "contestant/competitor",
     "en": [
       "contestant",
       "competitor"
@@ -642,6 +738,7 @@
   },
   {
     "pl": "puchar/nagroda",
+    "display": "cup",
     "en": [
       "cup"
     ],
@@ -649,6 +746,7 @@
   },
   {
     "pl": "finał",
+    "display": "final",
     "en": [
       "final"
     ],
@@ -656,6 +754,7 @@
   },
   {
     "pl": "gra",
+    "display": "game",
     "en": [
       "game"
     ],
@@ -663,6 +762,7 @@
   },
   {
     "pl": "mecz",
+    "display": "match",
     "en": [
       "match"
     ],
@@ -670,6 +770,7 @@
   },
   {
     "pl": "medal",
+    "display": "medal",
     "en": [
       "medal"
     ],
@@ -677,6 +778,7 @@
   },
   {
     "pl": "złoty medal",
+    "display": "gold medal",
     "en": [
       "gold medal"
     ],
@@ -684,6 +786,7 @@
   },
   {
     "pl": "srebrny medal",
+    "display": "silver medal",
     "en": [
       "silver medal"
     ],
@@ -691,6 +794,7 @@
   },
   {
     "pl": "brązowy medal",
+    "display": "bronze medal",
     "en": [
       "bronze medal"
     ],
@@ -698,6 +802,7 @@
   },
   {
     "pl": "olimpiada",
+    "display": "Olympic Games",
     "en": [
       "Olympic Games"
     ],
@@ -705,6 +810,7 @@
   },
   {
     "pl": "gracz/zawodnik",
+    "display": "player",
     "en": [
       "player"
     ],
@@ -712,6 +818,7 @@
   },
   {
     "pl": "wyścig",
+    "display": "race",
     "en": [
       "race"
     ],
@@ -719,6 +826,7 @@
   },
   {
     "pl": "sędzia sportowy",
+    "display": "referee",
     "en": [
       "referee"
     ],
@@ -726,6 +834,7 @@
   },
   {
     "pl": "półfinał",
+    "display": "semi-final",
     "en": [
       "semi-final"
     ],
@@ -733,6 +842,7 @@
   },
   {
     "pl": "widz",
+    "display": "spectator",
     "en": [
       "spectator"
     ],
@@ -740,6 +850,7 @@
   },
   {
     "pl": "wydarzenie sportowe",
+    "display": "sporting event",
     "en": [
       "sporting event"
     ],
@@ -747,6 +858,7 @@
   },
   {
     "pl": "kibic",
+    "display": "supporter/fan",
     "en": [
       "supporter",
       "fan"
@@ -755,6 +867,7 @@
   },
   {
     "pl": "uczestniczyć w",
+    "display": "take part in",
     "en": [
       "take part in"
     ],
@@ -762,6 +875,7 @@
   },
   {
     "pl": "odbywać się",
+    "display": "take place",
     "en": [
       "take place"
     ],
@@ -769,6 +883,7 @@
   },
   {
     "pl": "turniej",
+    "display": "tournament",
     "en": [
       "tournament"
     ],
@@ -776,6 +891,7 @@
   },
   {
     "pl": "trofeum",
+    "display": "trophy",
     "en": [
       "trophy"
     ],
@@ -783,6 +899,7 @@
   },
   {
     "pl": "łapać piłkę",
+    "display": "catch a ball",
     "en": [
       "catch a ball"
     ],
@@ -790,6 +907,7 @@
   },
   {
     "pl": "kopać piłkę",
+    "display": "kick a ball",
     "en": [
       "kick a ball"
     ],
@@ -797,6 +915,7 @@
   },
   {
     "pl": "rzucać piłkę do kosza",
+    "display": "throw a ball into the basket",
     "en": [
       "throw a ball into the basket"
     ],
@@ -804,6 +923,7 @@
   },
   {
     "pl": "pokonać przeciwną drużynę",
+    "display": "beat the other team",
     "en": [
       "beat the other team"
     ],
@@ -811,6 +931,7 @@
   },
   {
     "pl": "pokonać przeciwnika",
+    "display": "beat the opponent",
     "en": [
       "beat the opponent"
     ],
@@ -818,6 +939,7 @@
   },
   {
     "pl": "remis",
+    "display": "draw",
     "en": [
       "draw"
     ],
@@ -825,6 +947,7 @@
   },
   {
     "pl": "doznawać kontuzji",
+    "display": "get injured",
     "en": [
       "get injured"
     ],
@@ -832,6 +955,7 @@
   },
   {
     "pl": "zranić się",
+    "display": "hurt yourself",
     "en": [
       "hurt yourself"
     ],
@@ -839,6 +963,7 @@
   },
   {
     "pl": "zakwalifikować się do drużyny",
+    "display": "qualify for the team",
     "en": [
       "qualify for the team"
     ],
@@ -846,6 +971,7 @@
   },
   {
     "pl": "zająć drugie miejsce",
+    "display": "be runner-up",
     "en": [
       "be runner-up"
     ],
@@ -853,6 +979,7 @@
   },
   {
     "pl": "obronić gola",
+    "display": "save a goal",
     "en": [
       "save a goal"
     ],
@@ -860,6 +987,7 @@
   },
   {
     "pl": "wynik/rezultat",
+    "display": "score",
     "en": [
       "score"
     ],
@@ -867,14 +995,16 @@
   },
   {
     "pl": "zdobyć bramkę/punkt",
+    "display": "score a goal/a point",
     "en": [
-      "score a goal/a point",
-      "score a goal/point"
+      "score a goal",
+      "score a point"
     ],
     "cat": "Działania w sporcie"
   },
   {
     "pl": "strzelać",
+    "display": "shoot",
     "en": [
       "shoot"
     ],
@@ -882,6 +1012,7 @@
   },
   {
     "pl": "odnieść sukces",
+    "display": "succeed",
     "en": [
       "succeed"
     ],
@@ -889,6 +1020,7 @@
   },
   {
     "pl": "telewidz",
+    "display": "viewer",
     "en": [
       "viewer"
     ],
@@ -896,6 +1028,7 @@
   },
   {
     "pl": "zwyciężać",
+    "display": "win",
     "en": [
       "win"
     ],
@@ -903,6 +1036,7 @@
   },
   {
     "pl": "zwycięzca/zwycięzczyni",
+    "display": "winner",
     "en": [
       "winner"
     ],
@@ -910,6 +1044,7 @@
   },
   {
     "pl": "osiągać dobre wyniki",
+    "display": "achieve good results",
     "en": [
       "achieve good results"
     ],
@@ -917,6 +1052,7 @@
   },
   {
     "pl": "amatorski",
+    "display": "amateur",
     "en": [
       "amateur"
     ],
@@ -924,6 +1060,7 @@
   },
   {
     "pl": "podejście",
+    "display": "approach",
     "en": [
       "approach"
     ],
@@ -931,6 +1068,7 @@
   },
   {
     "pl": "być pod presją",
+    "display": "be under pressure",
     "en": [
       "be under pressure"
     ],
@@ -938,6 +1076,7 @@
   },
   {
     "pl": "sport wyczynowy",
+    "display": "competitive sport",
     "en": [
       "competitive sport"
     ],
@@ -945,6 +1084,7 @@
   },
   {
     "pl": "spełniać czyjeś marzenia",
+    "display": "fulfil one's dreams",
     "en": [
       "fulfil one's dreams"
     ],
@@ -952,6 +1092,7 @@
   },
   {
     "pl": "przechodzić na specjalną dietę",
+    "display": "go on a special diet",
     "en": [
       "go on a special diet"
     ],
@@ -959,6 +1100,7 @@
   },
   {
     "pl": "zdrowy tryb życia",
+    "display": "healthy lifestyle",
     "en": [
       "healthy lifestyle"
     ],
@@ -966,6 +1108,7 @@
   },
   {
     "pl": "poprawiać wyniki",
+    "display": "improve performance",
     "en": [
       "improve performance"
     ],
@@ -973,6 +1116,7 @@
   },
   {
     "pl": "dołączać do drużyny",
+    "display": "join a team",
     "en": [
       "join a team"
     ],
@@ -980,6 +1124,7 @@
   },
   {
     "pl": "sport rekreacyjny",
+    "display": "non-competitive sport",
     "en": [
       "non-competitive sport"
     ],
@@ -987,6 +1132,7 @@
   },
   {
     "pl": "przeciwnik/przeciwniczka",
+    "display": "opponent",
     "en": [
       "opponent"
     ],
@@ -994,6 +1140,7 @@
   },
   {
     "pl": "zawodowy",
+    "display": "professional",
     "en": [
       "professional"
     ],
@@ -1001,6 +1148,7 @@
   },
   {
     "pl": "przejść na zawodowstwo",
+    "display": "turn professional",
     "en": [
       "turn professional"
     ],
@@ -1008,6 +1156,7 @@
   },
   {
     "pl": "brać doping",
+    "display": "take drugs",
     "en": [
       "take drugs"
     ],
@@ -1015,6 +1164,7 @@
   },
   {
     "pl": "trenować",
+    "display": "train",
     "en": [
       "train"
     ],
@@ -1022,6 +1172,7 @@
   },
   {
     "pl": "trening",
+    "display": "training/practice",
     "en": [
       "training",
       "practice"
@@ -1030,6 +1181,7 @@
   },
   {
     "pl": "program treningowy",
+    "display": "training schedule",
     "en": [
       "training schedule"
     ],
@@ -1037,6 +1189,7 @@
   },
   {
     "pl": "eliminacje do zawodów",
+    "display": "trials",
     "en": [
       "trials"
     ],
@@ -1044,6 +1197,7 @@
   },
   {
     "pl": "odkładać/oszczędzać",
+    "display": "set aside",
     "en": [
       "set aside"
     ],
@@ -1051,6 +1205,7 @@
   },
   {
     "pl": "odznaczać",
+    "display": "set back",
     "en": [
       "set back"
     ],
@@ -1058,6 +1213,7 @@
   },
   {
     "pl": "wyruszać",
+    "display": "set off/set out",
     "en": [
       "set off",
       "set out"
@@ -1066,6 +1222,7 @@
   },
   {
     "pl": "zakładać/otwierać/rozpoczynać",
+    "display": "set up",
     "en": [
       "set up"
     ],

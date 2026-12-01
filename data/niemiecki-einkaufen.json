@@ -1,6 +1,7 @@
 [
   {
     "pl": "piekarnia",
+    "display": "die Bäckerei",
     "en": [
       "die Bäckerei"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "sklep",
+    "display": "das Geschäft",
     "en": [
       "das Geschäft"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "sklep internetowy",
+    "display": "das Internetgeschäft",
     "en": [
       "das Internetgeschäft"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "cukiernia",
+    "display": "die Konditorei",
     "en": [
       "die Konditorei"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "sklep (mały)",
+    "display": "der Laden",
     "en": [
       "der Laden"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "ulubiony sklep",
+    "display": "das Lieblingsgeschäft",
     "en": [
       "das Lieblingsgeschäft"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "targ",
+    "display": "der Markt",
     "en": [
       "der Markt"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "supermarket",
+    "display": "der Supermarkt",
     "en": [
       "der Supermarkt"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "w piekarni",
+    "display": "in der Bäckerei",
     "en": [
       "in der Bäckerei"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "na targu",
+    "display": "auf dem Markt",
     "en": [
       "auf dem Markt"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "w supermarkecie",
+    "display": "im Supermarkt",
     "en": [
       "im Supermarkt"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "kilka minut na piechotę",
+    "display": "einige Gehminuten",
     "en": [
       "einige Gehminuten"
     ],
@@ -85,6 +97,7 @@
   },
   {
     "pl": "odbywać się",
+    "display": "stattfinden",
     "en": [
       "stattfinden"
     ],
@@ -92,6 +105,7 @@
   },
   {
     "pl": "wybór",
+    "display": "die Auswahl",
     "en": [
       "die Auswahl"
     ],
@@ -99,6 +113,7 @@
   },
   {
     "pl": "kasa",
+    "display": "die Kasse",
     "en": [
       "die Kasse"
     ],
@@ -106,6 +121,7 @@
   },
   {
     "pl": "wyprzedaż letnia",
+    "display": "der Sommerschlussverkauf",
     "en": [
       "der Sommerschlussverkauf"
     ],
@@ -113,6 +129,7 @@
   },
   {
     "pl": "oferta specjalna",
+    "display": "das Sonderangebot",
     "en": [
       "das Sonderangebot"
     ],
@@ -120,6 +137,7 @@
   },
   {
     "pl": "przeszkadzać",
+    "display": "stören",
     "en": [
       "stören"
     ],
@@ -127,6 +145,7 @@
   },
   {
     "pl": "sprzedawczyni",
+    "display": "die Verkäuferin",
     "en": [
       "die Verkäuferin"
     ],
@@ -134,6 +153,7 @@
   },
   {
     "pl": "wyprzedaż zimowa",
+    "display": "der Winterschlussverkauf",
     "en": [
       "der Winterschlussverkauf"
     ],
@@ -141,6 +161,7 @@
   },
   {
     "pl": "czekać przy kasie",
+    "display": "an der Kasse warten",
     "en": [
       "an der Kasse warten"
     ],
@@ -148,6 +169,7 @@
   },
   {
     "pl": "do 70% taniej",
+    "display": "bis zu 70% billiger",
     "en": [
       "bis zu 70% billiger"
     ],
@@ -155,6 +177,7 @@
   },
   {
     "pl": "długie kolejki",
+    "display": "lange Schlangen",
     "en": [
       "lange Schlangen"
     ],
@@ -162,6 +185,7 @@
   },
   {
     "pl": "chleb",
+    "display": "das Brot",
     "en": [
       "das Brot"
     ],
@@ -169,6 +193,7 @@
   },
   {
     "pl": "bułka",
+    "display": "das Brötchen",
     "en": [
       "das Brötchen"
     ],
@@ -176,6 +201,7 @@
   },
   {
     "pl": "masło",
+    "display": "die Butter",
     "en": [
       "die Butter"
     ],
@@ -183,6 +209,7 @@
   },
   {
     "pl": "jajko",
+    "display": "das Ei",
     "en": [
       "das Ei"
     ],
@@ -190,6 +217,7 @@
   },
   {
     "pl": "mięso",
+    "display": "das Fleisch",
     "en": [
       "das Fleisch"
     ],
@@ -197,6 +225,7 @@
   },
   {
     "pl": "warzywa",
+    "display": "das Gemüse",
     "en": [
       "das Gemüse"
     ],
@@ -204,6 +233,7 @@
   },
   {
     "pl": "ogórek",
+    "display": "die Gurke",
     "en": [
       "die Gurke"
     ],
@@ -211,6 +241,7 @@
   },
   {
     "pl": "ser",
+    "display": "der Käse",
     "en": [
       "der Käse"
     ],
@@ -218,6 +249,7 @@
   },
   {
     "pl": "mleko",
+    "display": "die Milch",
     "en": [
       "die Milch"
     ],
@@ -225,6 +257,7 @@
   },
   {
     "pl": "musli",
+    "display": "das Müsli",
     "en": [
       "das Müsli"
     ],
@@ -232,6 +265,7 @@
   },
   {
     "pl": "makaron",
+    "display": "die Nudeln",
     "en": [
       "die Nudeln"
     ],
@@ -239,6 +273,7 @@
   },
   {
     "pl": "owoce",
+    "display": "das Obst",
     "en": [
       "das Obst"
     ],
@@ -246,6 +281,7 @@
   },
   {
     "pl": "puszka",
+    "display": "die Dose",
     "en": [
       "die Dose"
     ],
@@ -253,6 +289,7 @@
   },
   {
     "pl": "butelka",
+    "display": "die Flasche",
     "en": [
       "die Flasche"
     ],
@@ -260,6 +297,7 @@
   },
   {
     "pl": "karton",
+    "display": "der Karton",
     "en": [
       "der Karton"
     ],
@@ -267,6 +305,7 @@
   },
   {
     "pl": "paczka",
+    "display": "die Packung",
     "en": [
       "die Packung"
     ],
@@ -274,6 +313,7 @@
   },
   {
     "pl": "kilogram",
+    "display": "das Kilo",
     "en": [
       "das Kilo"
     ],
@@ -281,6 +321,7 @@
   },
   {
     "pl": "funt",
+    "display": "das Pfund",
     "en": [
       "das Pfund"
     ],
@@ -288,6 +329,7 @@
   },
   {
     "pl": "porcja",
+    "display": "die Portion",
     "en": [
       "die Portion"
     ],
@@ -295,6 +337,7 @@
   },
   {
     "pl": "kawałek/kostka",
+    "display": "das Stück",
     "en": [
       "das Stück"
     ],
@@ -302,6 +345,7 @@
   },
   {
     "pl": "załatwiać",
+    "display": "besorgen",
     "en": [
       "besorgen"
     ],
@@ -309,6 +353,7 @@
   },
   {
     "pl": "koniecznie",
+    "display": "dringend",
     "en": [
       "dringend"
     ],
@@ -316,6 +361,7 @@
   },
   {
     "pl": "przynosić",
+    "display": "holen",
     "en": [
       "holen"
     ],
@@ -323,6 +369,7 @@
   },
   {
     "pl": "nieoczekiwanie",
+    "display": "unerwartet",
     "en": [
       "unerwartet"
     ],
@@ -330,6 +377,7 @@
   },
   {
     "pl": "wegetarianin",
+    "display": "der Vegetarier",
     "en": [
       "der Vegetarier"
     ],
@@ -337,6 +385,7 @@
   },
   {
     "pl": "wegetariański",
+    "display": "vegetarisch",
     "en": [
       "vegetarisch"
     ],
@@ -344,6 +393,7 @@
   },
   {
     "pl": "przyjść w gości na kolację",
+    "display": "zu Besuch kommen zum Abendbrot",
     "en": [
       "zu Besuch kommen zum Abendbrot"
     ],
@@ -351,6 +401,7 @@
   },
   {
     "pl": "na śniadanie",
+    "display": "zum Frühstück",
     "en": [
       "zum Frühstück"
     ],
@@ -358,6 +409,7 @@
   },
   {
     "pl": "robić zakupy",
+    "display": "Einkäufe machen",
     "en": [
       "Einkäufe machen"
     ],
@@ -365,6 +417,7 @@
   },
   {
     "pl": "kurtka",
+    "display": "die Jacke",
     "en": [
       "die Jacke"
     ],
@@ -372,6 +425,7 @@
   },
   {
     "pl": "czapka",
+    "display": "die Mütze",
     "en": [
       "die Mütze"
     ],
@@ -379,6 +433,7 @@
   },
   {
     "pl": "sweter",
+    "display": "der Pullover",
     "en": [
       "der Pullover"
     ],
@@ -386,6 +441,7 @@
   },
   {
     "pl": "szalik",
+    "display": "der Schal",
     "en": [
       "der Schal"
     ],
@@ -393,6 +449,7 @@
   },
   {
     "pl": "strój narciarski",
+    "display": "die Skibekleidung",
     "en": [
       "die Skibekleidung"
     ],
@@ -400,6 +457,7 @@
   },
   {
     "pl": "rękawica narciarska",
+    "display": "der Skihandschuh",
     "en": [
       "der Skihandschuh"
     ],
@@ -407,6 +465,7 @@
   },
   {
     "pl": "spodnie ocieplane",
+    "display": "die Thermohose",
     "en": [
       "die Thermohose"
     ],
@@ -414,6 +473,7 @@
   },
   {
     "pl": "skarpeta",
+    "display": "die Socke",
     "en": [
       "die Socke"
     ],
@@ -421,6 +481,7 @@
   },
   {
     "pl": "bluza",
+    "display": "das Sweatshirt",
     "en": [
       "das Sweatshirt"
     ],
@@ -428,6 +489,7 @@
   },
   {
     "pl": "kolor",
+    "display": "die Farbe",
     "en": [
       "die Farbe"
     ],
@@ -435,6 +497,7 @@
   },
   {
     "pl": "przymierzać",
+    "display": "anprobieren",
     "en": [
       "anprobieren"
     ],
@@ -442,6 +505,7 @@
   },
   {
     "pl": "wyglądać",
+    "display": "aussehen",
     "en": [
       "aussehen"
     ],
@@ -449,6 +513,7 @@
   },
   {
     "pl": "podobać się",
+    "display": "gefallen",
     "en": [
       "gefallen"
     ],
@@ -456,6 +521,7 @@
   },
   {
     "pl": "pasować (rozmiar)",
+    "display": "passen",
     "en": [
       "passen"
     ],
@@ -463,6 +529,7 @@
   },
   {
     "pl": "pasować (tu: pasować do)",
+    "display": "stehen",
     "en": [
       "stehen"
     ],
@@ -470,6 +537,7 @@
   },
   {
     "pl": "balerinki",
+    "display": "die Ballerinas",
     "en": [
       "die Ballerinas"
     ],
@@ -477,6 +545,7 @@
   },
   {
     "pl": "półbuty",
+    "display": "die Halbschuhe",
     "en": [
       "die Halbschuhe"
     ],
@@ -484,6 +553,7 @@
   },
   {
     "pl": "czółenka",
+    "display": "die Pumps",
     "en": [
       "die Pumps"
     ],
@@ -491,6 +561,7 @@
   },
   {
     "pl": "półtrampki",
+    "display": "die Sneakers",
     "en": [
       "die Sneakers"
     ],
@@ -498,6 +569,7 @@
   },
   {
     "pl": "kozaki",
+    "display": "die Stiefel",
     "en": [
       "die Stiefel"
     ],
@@ -505,6 +577,7 @@
   },
   {
     "pl": "buty turystyczne",
+    "display": "die Wanderschuhe",
     "en": [
       "die Wanderschuhe"
     ],
@@ -512,6 +585,7 @@
   },
   {
     "pl": "zamawiać",
+    "display": "bestellen",
     "en": [
       "bestellen"
     ],
@@ -519,6 +593,7 @@
   },
   {
     "pl": "polecać",
+    "display": "empfehlen",
     "en": [
       "empfehlen"
     ],
@@ -526,6 +601,7 @@
   },
   {
     "pl": "odsyłać",
+    "display": "zurückschicken",
     "en": [
       "zurückschicken"
     ],
@@ -533,6 +609,7 @@
   },
   {
     "pl": "wygodny",
+    "display": "bequem",
     "en": [
       "bequem"
     ],
@@ -540,6 +617,7 @@
   },
   {
     "pl": "wąski",
+    "display": "eng",
     "en": [
       "eng"
     ],
@@ -547,6 +625,7 @@
   },
   {
     "pl": "obniżony",
+    "display": "reduziert",
     "en": [
       "reduziert"
     ],
@@ -554,6 +633,7 @@
   },
   {
     "pl": "stylowy",
+    "display": "stylish",
     "en": [
       "stylish"
     ],
@@ -561,6 +641,7 @@
   },
   {
     "pl": "rozmiar",
+    "display": "die Größe",
     "en": [
       "die Größe"
     ],
@@ -568,6 +649,7 @@
   },
   {
     "pl": "marka",
+    "display": "die Marke",
     "en": [
       "die Marke"
     ],
@@ -575,6 +657,7 @@
   },
   {
     "pl": "numer",
+    "display": "die Nummer",
     "en": [
       "die Nummer"
     ],
@@ -582,6 +665,7 @@
   },
   {
     "pl": "cena",
+    "display": "der Preis",
     "en": [
       "der Preis"
     ],
@@ -589,6 +673,7 @@
   },
   {
     "pl": "pół numeru większy",
+    "display": "eine halbe Nummer größer",
     "en": [
       "eine halbe Nummer größer"
     ],

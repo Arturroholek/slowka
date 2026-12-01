@@ -1,6 +1,7 @@
 [
   {
     "pl": "iść naprzód",
+    "display": "go after",
     "en": [
       "go after"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "mieć coś na myśli",
+    "display": "have sth in mind",
     "en": [
       "have sth in mind"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "nie wypaść z wprawy",
+    "display": "keep your hands in",
     "en": [
       "keep your hands in"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "brać pod uwagę",
+    "display": "take sth into account",
     "en": [
       "take sth into account"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "zatrudnić",
+    "display": "take sb on",
     "en": [
       "take sb on"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "nie mieć się do czego przyczepić",
+    "display": "what's not to like",
     "en": [
       "what's not to like"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "perspektywy kariery",
+    "display": "career prospects",
     "en": [
       "career prospects"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "przewaga nad konkurencją",
+    "display": "competitive edge",
     "en": [
       "competitive edge"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "osiągnąć swój potencjał",
+    "display": "fulfil your potential",
     "en": [
       "fulfil your potential"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "doświadczenie praktyczne",
+    "display": "hands-on experience",
     "en": [
       "hands-on experience"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "staż",
+    "display": "internship",
     "en": [
       "internship"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "uczyć się w pracy",
+    "display": "learn on the job",
     "en": [
       "learn on the job"
     ],
@@ -85,6 +97,7 @@
   },
   {
     "pl": "zrobić udaną prezentację",
+    "display": "make a successful pitch",
     "en": [
       "make a successful pitch"
     ],
@@ -92,6 +105,7 @@
   },
   {
     "pl": "sieć",
+    "display": "networking",
     "en": [
       "networking"
     ],
@@ -99,6 +113,7 @@
   },
   {
     "pl": "ustalać hierarchię ważności",
+    "display": "prioritise",
     "en": [
       "prioritise"
     ],
@@ -106,6 +121,7 @@
   },
   {
     "pl": "przekraczać granice",
+    "display": "push the boundaries",
     "en": [
       "push the boundaries"
     ],
@@ -113,6 +129,7 @@
   },
   {
     "pl": "wykazywać gotowość",
+    "display": "show a willingness",
     "en": [
       "show a willingness"
     ],
@@ -120,6 +137,7 @@
   },
   {
     "pl": "myśleć nieszablonowo",
+    "display": "think outside the box",
     "en": [
       "think outside the box"
     ],
@@ -127,6 +145,7 @@
   },
   {
     "pl": "atrybut, cecha",
+    "display": "attribute",
     "en": [
       "attribute"
     ],
@@ -134,6 +153,7 @@
   },
   {
     "pl": "być konsekwentnym",
+    "display": "be consistent",
     "en": [
       "be consistent"
     ],
@@ -141,6 +161,7 @@
   },
   {
     "pl": "budować swoją wiarygodność",
+    "display": "build your credibility",
     "en": [
       "build your credibility"
     ],
@@ -148,6 +169,7 @@
   },
   {
     "pl": "tworzyć niszę",
+    "display": "carve a niche",
     "en": [
       "carve a niche"
     ],
@@ -155,6 +177,7 @@
   },
   {
     "pl": "tworzyć treść",
+    "display": "create content",
     "en": [
       "create content"
     ],
@@ -162,6 +185,7 @@
   },
   {
     "pl": "określać swoich odbiorców",
+    "display": "define your audience",
     "en": [
       "define your audience"
     ],
@@ -169,6 +193,7 @@
   },
   {
     "pl": "zaangażowanie",
+    "display": "engagement",
     "en": [
       "engagement"
     ],
@@ -176,6 +201,7 @@
   },
   {
     "pl": "ugruntowaać swoją renomę",
+    "display": "establish your reputation",
     "en": [
       "establish your reputation"
     ],
@@ -183,6 +209,7 @@
   },
   {
     "pl": "zachować wysoki profil",
+    "display": "keep a high profile",
     "en": [
       "keep a high profile"
     ],
@@ -190,6 +217,7 @@
   },
   {
     "pl": "zaplanować szczegółowo",
+    "display": "map out",
     "en": [
       "map out"
     ],
@@ -197,6 +225,7 @@
   },
   {
     "pl": "obecność w sieci",
+    "display": "online presence",
     "en": [
       "online presence"
     ],
@@ -204,6 +233,7 @@
   },
   {
     "pl": "wyróżniać się z tłumu",
+    "display": "stand out from the crowd",
     "en": [
       "stand out from the crowd"
     ],
@@ -211,6 +241,7 @@
   },
   {
     "pl": "docelowa grupa demograficzna",
+    "display": "target demographic",
     "en": [
       "target demographic"
     ],
@@ -218,6 +249,7 @@
   },
   {
     "pl": "szeptany; poczta pantoflowa",
+    "display": "word-of-mouth",
     "en": [
       "word-of-mouth"
     ],
@@ -225,6 +257,7 @@
   },
   {
     "pl": "oszust, naciągacz",
+    "display": "con artist",
     "en": [
       "con artist"
     ],
@@ -232,6 +265,7 @@
   },
   {
     "pl": "fałszywy",
+    "display": "fraudulent",
     "en": [
       "fraudulent"
     ],
@@ -239,6 +273,7 @@
   },
   {
     "pl": "obchodzić, unikać",
+    "display": "get around",
     "en": [
       "get around"
     ],
@@ -246,6 +281,7 @@
   },
   {
     "pl": "prać pieniądze",
+    "display": "launder",
     "en": [
       "launder"
     ],
@@ -253,6 +289,7 @@
   },
   {
     "pl": "słup (osoba wykorzystywana do przekazywania nielegalnych finansów)",
+    "display": "money mule",
     "en": [
       "money mule"
     ],
@@ -260,6 +297,7 @@
   },
   {
     "pl": "przejrzeć na wylot",
+    "display": "see through",
     "en": [
       "see through"
     ],
@@ -267,6 +305,7 @@
   },
   {
     "pl": "najwyższej klasy",
+    "display": "top of the range",
     "en": [
       "top of the range"
     ],
@@ -274,6 +313,7 @@
   },
   {
     "pl": "osiągnięcie, umiejętność",
+    "display": "accomplishment",
     "en": [
       "accomplishment"
     ],
@@ -281,6 +321,7 @@
   },
   {
     "pl": "rekomendacja",
+    "display": "endorsement",
     "en": [
       "endorsement"
     ],
@@ -288,6 +329,7 @@
   },
   {
     "pl": "zasoby ludzkie",
+    "display": "human resources",
     "en": [
       "human resources"
     ],
@@ -295,6 +337,7 @@
   },
   {
     "pl": "słowo kluczowe",
+    "display": "keyword",
     "en": [
       "keyword"
     ],
@@ -302,6 +345,7 @@
   },
   {
     "pl": "rekruter",
+    "display": "recruiter",
     "en": [
       "recruiter"
     ],
@@ -309,6 +353,7 @@
   },
   {
     "pl": "opis dotychczasowych osiągnięć",
+    "display": "track record",
     "en": [
       "track record"
     ],
@@ -316,6 +361,7 @@
   },
   {
     "pl": "amator",
+    "display": "amateur",
     "en": [
       "amateur"
     ],
@@ -323,6 +369,7 @@
   },
   {
     "pl": "administracyjny",
+    "display": "administrative",
     "en": [
       "administrative"
     ],
@@ -330,6 +377,7 @@
   },
   {
     "pl": "zagorzały",
+    "display": "avid",
     "en": [
       "avid"
     ],
@@ -337,6 +385,7 @@
   },
   {
     "pl": "odbijać kartę zegarową po przyjściu do pracy",
+    "display": "clock in",
     "en": [
       "clock in"
     ],
@@ -344,6 +393,7 @@
   },
   {
     "pl": "odbijać kartę zegarową po skończeniu pracy",
+    "display": "clock off",
     "en": [
       "clock off"
     ],
@@ -351,6 +401,7 @@
   },
   {
     "pl": "współpracować przy projekcie",
+    "display": "collaborate on a project",
     "en": [
       "collaborate on a project"
     ],
@@ -358,6 +409,7 @@
   },
   {
     "pl": "obsługiwać klientów bezpośrednio",
+    "display": "customer-facing",
     "en": [
       "customer-facing"
     ],
@@ -365,6 +417,7 @@
   },
   {
     "pl": "(praca) bez perspektyw",
+    "display": "dead-end",
     "en": [
       "dead-end"
     ],
@@ -372,6 +425,7 @@
   },
   {
     "pl": "miłośnik filmów",
+    "display": "film buff",
     "en": [
       "film buff"
     ],
@@ -379,6 +433,7 @@
   },
   {
     "pl": "maniak fitnessu",
+    "display": "fitness freak",
     "en": [
       "fitness freak"
     ],
@@ -386,6 +441,7 @@
   },
   {
     "pl": "prestiżowy",
+    "display": "glamorous",
     "en": [
       "glamorous"
     ],
@@ -393,6 +449,7 @@
   },
   {
     "pl": "przytłaczający pracą",
+    "display": "high workload",
     "en": [
       "high workload"
     ],
@@ -400,6 +457,7 @@
   },
   {
     "pl": "wpływowy",
+    "display": "high-powered",
     "en": [
       "high-powered"
     ],
@@ -407,6 +465,7 @@
   },
   {
     "pl": "lukratywny",
+    "display": "lucrative",
     "en": [
       "lucrative"
     ],
@@ -414,6 +473,7 @@
   },
   {
     "pl": "menedżerski, kierowniczy",
+    "display": "managerial",
     "en": [
       "managerial"
     ],
@@ -421,6 +481,7 @@
   },
   {
     "pl": "manualny",
+    "display": "manual",
     "en": [
       "manual"
     ],
@@ -428,6 +489,7 @@
   },
   {
     "pl": "mało ważny",
+    "display": "menial",
     "en": [
       "menial"
     ],
@@ -435,6 +497,7 @@
   },
   {
     "pl": "nadzorować personel",
+    "display": "oversee staff",
     "en": [
       "oversee staff"
     ],
@@ -442,6 +505,7 @@
   },
   {
     "pl": "raportować komuś",
+    "display": "report to someone",
     "en": [
       "report to someone"
     ],
@@ -449,6 +513,7 @@
   },
   {
     "pl": "wprowadzać kogoś w temat",
+    "display": "show someone the ropes",
     "en": [
       "show someone the ropes"
     ],
@@ -456,6 +521,7 @@
   },
   {
     "pl": "wyczerpujący",
+    "display": "taxing",
     "en": [
       "taxing"
     ],
@@ -463,6 +529,7 @@
   },
   {
     "pl": "nużący, monotonny",
+    "display": "tedious",
     "en": [
       "tedious"
     ],
@@ -470,6 +537,7 @@
   },
   {
     "pl": "bakcyl podróżowania",
+    "display": "travel bug",
     "en": [
       "travel bug"
     ],
@@ -477,6 +545,7 @@
   },
   {
     "pl": "gotówka",
+    "display": "cash in hand",
     "en": [
       "cash in hand"
     ],
@@ -484,6 +553,7 @@
   },
   {
     "pl": "wynajmowana przestrzeń do wspólnej pracy",
+    "display": "coworking space",
     "en": [
       "coworking space"
     ],
@@ -491,6 +561,7 @@
   },
   {
     "pl": "przedsiębiorstwo",
+    "display": "establishment",
     "en": [
       "establishment"
     ],
@@ -498,6 +569,7 @@
   },
   {
     "pl": "wyzyskiwać pracowników",
+    "display": "exploit workers",
     "en": [
       "exploit workers"
     ],
@@ -505,6 +577,7 @@
   },
   {
     "pl": "piętro produkcyjne",
+    "display": "factory floor",
     "en": [
       "factory floor"
     ],
@@ -512,6 +585,7 @@
   },
   {
     "pl": "flagowy sklep",
+    "display": "flagship store",
     "en": [
       "flagship store"
     ],
@@ -519,6 +593,7 @@
   },
   {
     "pl": "prawo do urlopu",
+    "display": "holiday entitlement",
     "en": [
       "holiday entitlement"
     ],
@@ -526,6 +601,7 @@
   },
   {
     "pl": "park przemysłowy",
+    "display": "industrial park",
     "en": [
       "industrial park"
     ],
@@ -533,6 +609,7 @@
   },
   {
     "pl": "płaca minimalna",
+    "display": "living wage",
     "en": [
       "living wage"
     ],
@@ -540,6 +617,7 @@
   },
   {
     "pl": "wiązać koniec z końcem",
+    "display": "make ends meet",
     "en": [
       "make ends meet"
     ],
@@ -547,6 +625,7 @@
   },
   {
     "pl": "zwolnić (z pracy)",
+    "display": "make redundant",
     "en": [
       "make redundant"
     ],
@@ -554,6 +633,7 @@
   },
   {
     "pl": "korporacja międzynarodowa",
+    "display": "multinational corporation",
     "en": [
       "multinational corporation"
     ],
@@ -561,6 +641,7 @@
   },
   {
     "pl": "ryzyko zawodowe",
+    "display": "occupational hazard",
     "en": [
       "occupational hazard"
     ],
@@ -568,6 +649,7 @@
   },
   {
     "pl": "na wezwanie",
+    "display": "on call",
     "en": [
       "on call"
     ],
@@ -575,6 +657,7 @@
   },
   {
     "pl": "na zasiłku",
+    "display": "on the dole",
     "en": [
       "on the dole"
     ],
@@ -582,6 +665,7 @@
   },
   {
     "pl": "wynagrodzenie za pracę",
+    "display": "remuneration",
     "en": [
       "remuneration"
     ],
@@ -589,6 +673,7 @@
   },
   {
     "pl": "zapewnić lepsze warunki",
+    "display": "secure better conditions",
     "en": [
       "secure better conditions"
     ],
@@ -596,6 +681,7 @@
   },
   {
     "pl": "uboczna działalność gospodarcza",
+    "display": "side hustle",
     "en": [
       "side hustle"
     ],
@@ -603,6 +689,7 @@
   },
   {
     "pl": "utknąć w rutynie",
+    "display": "stuck in a rut",
     "en": [
       "stuck in a rut"
     ],
@@ -610,6 +697,7 @@
   },
   {
     "pl": "wschodząca branża",
+    "display": "sunrise industry",
     "en": [
       "sunrise industry"
     ],
@@ -617,6 +705,7 @@
   },
   {
     "pl": "firma wyzyskująca pracowników",
+    "display": "sweatshop",
     "en": [
       "sweatshop"
     ],
@@ -624,6 +713,7 @@
   },
   {
     "pl": "tymczasowy pracownik",
+    "display": "temp",
     "en": [
       "temp"
     ],
@@ -631,6 +721,7 @@
   },
   {
     "pl": "tymczasowe pozwolenie na pracę",
+    "display": "temporary work permit",
     "en": [
       "temporary work permit"
     ],

@@ -1,6 +1,7 @@
 [
   {
     "pl": "stołówka, bufet",
+    "display": "canteen",
     "en": [
       "canteen"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "świetlica",
+    "display": "common room",
     "en": [
       "common room"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "gabinet dyrektora/dyrektorki szkoły",
+    "display": "headteacher's office",
     "en": [
       "headteacher's office"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "pracownia (fizyczna lub chemiczna)",
+    "display": "laboratory",
     "en": [
       "laboratory"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "aula",
+    "display": "lecture hall",
     "en": [
       "lecture hall"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "szatnia",
+    "display": "locker room",
     "en": [
       "locker room"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "boisko, plac zabaw",
+    "display": "playground",
     "en": [
       "playground"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "sekretariat",
+    "display": "secretary's office",
     "en": [
       "secretary's office"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "boisko",
+    "display": "sports field",
     "en": [
       "sports field"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "pokój nauczycielski",
+    "display": "staffroom",
     "en": [
       "staffroom"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "archeologia",
+    "display": "archaeology",
     "en": [
       "archaeology"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "architektura",
+    "display": "architecture",
     "en": [
       "architecture"
     ],
@@ -85,6 +97,7 @@
   },
   {
     "pl": "przedmioty artystyczne",
+    "display": "arts subjects",
     "en": [
       "arts subjects"
     ],
@@ -92,6 +105,7 @@
   },
   {
     "pl": "bankowość i finanse",
+    "display": "banking and finance",
     "en": [
       "banking and finance"
     ],
@@ -99,6 +113,7 @@
   },
   {
     "pl": "chemia",
+    "display": "chemistry",
     "en": [
       "chemistry"
     ],
@@ -106,6 +121,7 @@
   },
   {
     "pl": "inżynieria",
+    "display": "engineering",
     "en": [
       "engineering"
     ],
@@ -113,6 +129,7 @@
   },
   {
     "pl": "języki obce",
+    "display": "foreign languages",
     "en": [
       "foreign languages"
     ],
@@ -120,6 +137,7 @@
   },
   {
     "pl": "nauki humanistyczne",
+    "display": "humanities",
     "en": [
       "humanities"
     ],
@@ -127,6 +145,7 @@
   },
   {
     "pl": "informatyka",
+    "display": "IT / information technology",
     "en": [
       "IT",
       "information technology"
@@ -135,6 +154,7 @@
   },
   {
     "pl": "dziennikarstwo",
+    "display": "journalism",
     "en": [
       "journalism"
     ],
@@ -142,6 +162,7 @@
   },
   {
     "pl": "prawo",
+    "display": "law",
     "en": [
       "law"
     ],
@@ -149,6 +170,7 @@
   },
   {
     "pl": "marketing i zarządzanie",
+    "display": "marketing and management",
     "en": [
       "marketing and management"
     ],
@@ -156,6 +178,7 @@
   },
   {
     "pl": "medycyna",
+    "display": "medicine",
     "en": [
       "medicine"
     ],
@@ -163,6 +186,7 @@
   },
   {
     "pl": "WF, wychowanie fizyczne",
+    "display": "PE / physical education",
     "en": [
       "PE",
       "physical education"
@@ -171,6 +195,7 @@
   },
   {
     "pl": "fizyka",
+    "display": "physics",
     "en": [
       "physics"
     ],
@@ -178,6 +203,7 @@
   },
   {
     "pl": "psychologia",
+    "display": "psychology",
     "en": [
       "psychology"
     ],
@@ -185,6 +211,7 @@
   },
   {
     "pl": "przedmioty ścisłe",
+    "display": "science subjects",
     "en": [
       "science subjects"
     ],
@@ -192,6 +219,7 @@
   },
   {
     "pl": "nauki społeczne",
+    "display": "social sciences",
     "en": [
       "social sciences"
     ],
@@ -199,6 +227,7 @@
   },
   {
     "pl": "socjologia",
+    "display": "sociology",
     "en": [
       "sociology"
     ],
@@ -206,6 +235,7 @@
   },
   {
     "pl": "wszechstronny rozwój",
+    "display": "all-round development",
     "en": [
       "all-round development"
     ],
@@ -213,6 +243,7 @@
   },
   {
     "pl": "uczęszczać na kurs",
+    "display": "attend a course",
     "en": [
       "attend a course"
     ],
@@ -220,6 +251,7 @@
   },
   {
     "pl": "być ciekawym",
+    "display": "be curious",
     "en": [
       "be curious"
     ],
@@ -227,6 +259,7 @@
   },
   {
     "pl": "omawiać różne pomysły, przeprowadzać burzę mózgów",
+    "display": "brainstorm ideas",
     "en": [
       "brainstorm ideas"
     ],
@@ -234,6 +267,7 @@
   },
   {
     "pl": "skupić się na czymś",
+    "display": "concentrate on sth",
     "en": [
       "concentrate on sth"
     ],
@@ -241,6 +275,7 @@
   },
   {
     "pl": "myślenie krytyczne",
+    "display": "critical thinking",
     "en": [
       "critical thinking"
     ],
@@ -248,13 +283,16 @@
   },
   {
     "pl": "motywować; motywujący",
+    "display": "motivate / motivating",
     "en": [
-      "motivate/motivating"
+      "motivate",
+      "motivating"
     ],
     "cat": "Uczenie się przez całe życie"
   },
   {
     "pl": "rozwój osobisty",
+    "display": "personal development",
     "en": [
       "personal development"
     ],
@@ -262,6 +300,7 @@
   },
   {
     "pl": "wprowadzić plan w życie",
+    "display": "put a plan into action",
     "en": [
       "put a plan into action"
     ],
@@ -269,6 +308,7 @@
   },
   {
     "pl": "powtarzać do czegoś",
+    "display": "revise for sth",
     "en": [
       "revise for sth"
     ],
@@ -276,6 +316,7 @@
   },
   {
     "pl": "zarządzanie sobą",
+    "display": "self-management",
     "en": [
       "self-management"
     ],
@@ -283,6 +324,7 @@
   },
   {
     "pl": "wewnętrzna motywacja",
+    "display": "self-motivation",
     "en": [
       "self-motivation"
     ],
@@ -290,6 +332,7 @@
   },
   {
     "pl": "wyznaczać sobie cele",
+    "display": "set goals",
     "en": [
       "set goals"
     ],
@@ -297,6 +340,7 @@
   },
   {
     "pl": "zmagać się z czymś",
+    "display": "struggle with sth",
     "en": [
       "struggle with sth"
     ],
@@ -304,6 +348,7 @@
   },
   {
     "pl": "robić notatki",
+    "display": "take notes",
     "en": [
       "take notes"
     ],
@@ -311,6 +356,7 @@
   },
   {
     "pl": "kreda",
+    "display": "chalk",
     "en": [
       "chalk"
     ],
@@ -318,6 +364,7 @@
   },
   {
     "pl": "cyrkiel",
+    "display": "compasses",
     "en": [
       "compasses"
     ],
@@ -325,6 +372,7 @@
   },
   {
     "pl": "teczka",
+    "display": "folder",
     "en": [
       "folder"
     ],
@@ -332,6 +380,7 @@
   },
   {
     "pl": "mazak fluorescencyjny",
+    "display": "highlighter",
     "en": [
       "highlighter"
     ],
@@ -339,6 +388,7 @@
   },
   {
     "pl": "dziurkacz",
+    "display": "hole punch",
     "en": [
       "hole punch"
     ],
@@ -346,6 +396,7 @@
   },
   {
     "pl": "kątomierz",
+    "display": "protractor",
     "en": [
       "protractor"
     ],
@@ -353,6 +404,7 @@
   },
   {
     "pl": "ekierka",
+    "display": "set square",
     "en": [
       "set square"
     ],
@@ -360,6 +412,7 @@
   },
   {
     "pl": "zszywacz",
+    "display": "stapler",
     "en": [
       "stapler"
     ],
@@ -367,6 +420,7 @@
   },
   {
     "pl": "nagroda; nagrodzić",
+    "display": "award",
     "en": [
       "award"
     ],
@@ -374,6 +428,7 @@
   },
   {
     "pl": "świadectwo",
+    "display": "certificate",
     "en": [
       "certificate"
     ],
@@ -381,6 +436,7 @@
   },
   {
     "pl": "oszukiwać, ściągać",
+    "display": "cheat",
     "en": [
       "cheat"
     ],
@@ -388,13 +444,16 @@
   },
   {
     "pl": "egzamin semestralny / na koniec roku",
+    "display": "end-of-term / end-of-year exam",
     "en": [
-      "end-of-term/end-of-year exam"
+      "end-of-term exam",
+      "end-of-year exam"
     ],
     "cat": "Oceny szkolne i wymagania"
   },
   {
     "pl": "egzamin wstępny",
+    "display": "entrance exam",
     "en": [
       "entrance exam"
     ],
@@ -402,6 +461,7 @@
   },
   {
     "pl": "arkusz egzaminacyjny",
+    "display": "exam paper",
     "en": [
       "exam paper"
     ],
@@ -409,6 +469,7 @@
   },
   {
     "pl": "dodatkowe lekcje",
+    "display": "extra lessons",
     "en": [
       "extra lessons"
     ],
@@ -416,6 +477,7 @@
   },
   {
     "pl": "otrzymać stopień naukowy",
+    "display": "get a degree",
     "en": [
       "get a degree"
     ],
@@ -423,6 +485,7 @@
   },
   {
     "pl": "zostać złapanym",
+    "display": "get caught",
     "en": [
       "get caught"
     ],
@@ -430,6 +493,7 @@
   },
   {
     "pl": "otrzymać wyniki",
+    "display": "get results",
     "en": [
       "get results"
     ],
@@ -437,6 +501,7 @@
   },
   {
     "pl": "wystawiać oceny",
+    "display": "give marks",
     "en": [
       "give marks"
     ],
@@ -444,6 +509,7 @@
   },
   {
     "pl": "składać się na coś",
+    "display": "go towards sth",
     "en": [
       "go towards sth"
     ],
@@ -451,6 +517,7 @@
   },
   {
     "pl": "ocena",
+    "display": "grade / mark",
     "en": [
       "grade",
       "mark"
@@ -459,6 +526,7 @@
   },
   {
     "pl": "absolwent/absolwentka studiów",
+    "display": "graduate",
     "en": [
       "graduate"
     ],
@@ -466,6 +534,7 @@
   },
   {
     "pl": "ukończyć (studia wyższe)",
+    "display": "graduate from",
     "en": [
       "graduate from"
     ],
@@ -473,6 +542,7 @@
   },
   {
     "pl": "uczyć się na pamięć",
+    "display": "memorise",
     "en": [
       "memorise"
     ],
@@ -480,6 +550,7 @@
   },
   {
     "pl": "egzamin próbny",
+    "display": "mock / practice exam",
     "en": [
       "mock exam",
       "practice exam"
@@ -488,13 +559,16 @@
   },
   {
     "pl": "egzamin ustny/pisemny",
+    "display": "oral / written exam",
     "en": [
-      "oral/written exam"
+      "oral exam",
+      "written exam"
     ],
     "cat": "Oceny szkolne i wymagania"
   },
   {
     "pl": "arkusz egzaminacyjny z poprzednich lat",
+    "display": "past paper",
     "en": [
       "past paper"
     ],
@@ -502,6 +576,7 @@
   },
   {
     "pl": "zdawać ponownie",
+    "display": "retake",
     "en": [
       "retake"
     ],
@@ -509,6 +584,7 @@
   },
   {
     "pl": "egzamin kończący naukę w szkole",
+    "display": "school-leaving exam",
     "en": [
       "school-leaving exam"
     ],
@@ -516,6 +592,7 @@
   },
   {
     "pl": "wysyłać",
+    "display": "send out",
     "en": [
       "send out"
     ],
@@ -523,20 +600,25 @@
   },
   {
     "pl": "podejść do testu/egzaminu",
+    "display": "take a test / an exam",
     "en": [
-      "take a test/an exam"
+      "take a test",
+      "take an exam"
     ],
     "cat": "Oceny szkolne i wymagania"
   },
   {
     "pl": "korepetytor; korepetycje",
+    "display": "tutor / tutoring",
     "en": [
-      "tutor/tutoring"
+      "tutor",
+      "tutoring"
     ],
     "cat": "Oceny szkolne i wymagania"
   },
   {
     "pl": "nieobecny/nieobecna",
+    "display": "absent",
     "en": [
       "absent"
     ],
@@ -544,6 +626,7 @@
   },
   {
     "pl": "osoba nieobecna",
+    "display": "absentee",
     "en": [
       "absentee"
     ],
@@ -551,6 +634,7 @@
   },
   {
     "pl": "ocena",
+    "display": "assessment",
     "en": [
       "assessment"
     ],
@@ -558,6 +642,7 @@
   },
   {
     "pl": "obecność na zajęciach, frekwencja",
+    "display": "attendance",
     "en": [
       "attendance"
     ],
@@ -565,6 +650,7 @@
   },
   {
     "pl": "dzwonek",
+    "display": "bell",
     "en": [
       "bell"
     ],
@@ -572,6 +658,7 @@
   },
   {
     "pl": "dręczyć, prześladować",
+    "display": "bully",
     "en": [
       "bully"
     ],
@@ -579,6 +666,7 @@
   },
   {
     "pl": "sprawdzić (swoją) pracę",
+    "display": "check your work",
     "en": [
       "check your work"
     ],
@@ -586,6 +674,7 @@
   },
   {
     "pl": "obowiązkowy",
+    "display": "compulsory / obligatory",
     "en": [
       "compulsory",
       "obligatory"
@@ -594,6 +683,7 @@
   },
   {
     "pl": "podręcznik",
+    "display": "coursebook",
     "en": [
       "coursebook"
     ],
@@ -601,6 +691,7 @@
   },
   {
     "pl": "praca okresowa",
+    "display": "coursework",
     "en": [
       "coursework"
     ],
@@ -608,6 +699,7 @@
   },
   {
     "pl": "program nauczania",
+    "display": "curriculum",
     "en": [
       "curriculum"
     ],
@@ -615,6 +707,7 @@
   },
   {
     "pl": "termin wykonania pracy",
+    "display": "deadline",
     "en": [
       "deadline"
     ],
@@ -622,6 +715,7 @@
   },
   {
     "pl": "dyktando",
+    "display": "dictation",
     "en": [
       "dictation"
     ],
@@ -629,6 +723,7 @@
   },
   {
     "pl": "wykonać/napisać zadaną pracę",
+    "display": "do / write an assignment",
     "en": [
       "do an assignment",
       "write an assignment"
@@ -637,6 +732,7 @@
   },
   {
     "pl": "poszukiwać informacji, prowadzić badania",
+    "display": "do research",
     "en": [
       "do research"
     ],
@@ -644,6 +740,7 @@
   },
   {
     "pl": "uzyskać słabe wyniki",
+    "display": "get poor results",
     "en": [
       "get poor results"
     ],
@@ -651,6 +748,7 @@
   },
   {
     "pl": "zostać zawieszonym",
+    "display": "get suspended",
     "en": [
       "get suspended"
     ],
@@ -658,6 +756,7 @@
   },
   {
     "pl": "przedstawić prezentację",
+    "display": "give a presentation",
     "en": [
       "give a presentation"
     ],
@@ -665,6 +764,7 @@
   },
   {
     "pl": "wygłosić referat na temat",
+    "display": "give a talk on",
     "en": [
       "give a talk on"
     ],
@@ -672,6 +772,7 @@
   },
   {
     "pl": "średnia ocen",
+    "display": "grade point average",
     "en": [
       "grade point average"
     ],
@@ -679,6 +780,7 @@
   },
   {
     "pl": "oddać pracę domową",
+    "display": "hand in homework",
     "en": [
       "hand in homework"
     ],
@@ -686,6 +788,7 @@
   },
   {
     "pl": "opuszczać lekcje",
+    "display": "miss lessons",
     "en": [
       "miss lessons"
     ],
@@ -693,6 +796,7 @@
   },
   {
     "pl": "opcjonalny, dobrowolny",
+    "display": "optional",
     "en": [
       "optional"
     ],
@@ -700,6 +804,7 @@
   },
   {
     "pl": "drugie śniadanie",
+    "display": "packed lunch",
     "en": [
       "packed lunch"
     ],
@@ -707,6 +812,7 @@
   },
   {
     "pl": "strój sportowy",
+    "display": "PE kit",
     "en": [
       "PE kit"
     ],
@@ -714,6 +820,7 @@
   },
   {
     "pl": "wagarować",
+    "display": "play truant",
     "en": [
       "play truant"
     ],
@@ -721,6 +828,7 @@
   },
   {
     "pl": "praca projektowa",
+    "display": "project work",
     "en": [
       "project work"
     ],
@@ -728,6 +836,7 @@
   },
   {
     "pl": "punktualność",
+    "display": "punctuality",
     "en": [
       "punctuality"
     ],
@@ -735,6 +844,7 @@
   },
   {
     "pl": "zgłosić kogoś, donieść na kogoś",
+    "display": "report someone",
     "en": [
       "report someone"
     ],
@@ -742,6 +852,7 @@
   },
   {
     "pl": "zadawać pracę domową",
+    "display": "set homework",
     "en": [
       "set homework"
     ],
@@ -749,6 +860,7 @@
   },
   {
     "pl": "zwolnienie (np. z WF-u) z powodu choroby",
+    "display": "sick note",
     "en": [
       "sick note"
     ],
@@ -756,6 +868,7 @@
   },
   {
     "pl": "zrobić sobie rok przerwy między szkołą średnią a studiami",
+    "display": "take a gap year",
     "en": [
       "take a gap year"
     ],
@@ -763,6 +876,7 @@
   },
   {
     "pl": "pracować w parach",
+    "display": "work in pairs",
     "en": [
       "work in pairs"
     ],
@@ -770,6 +884,7 @@
   },
   {
     "pl": "pracować nad projektem",
+    "display": "work on a project",
     "en": [
       "work on a project"
     ],
@@ -777,6 +892,7 @@
   },
   {
     "pl": "napisać wypracowanie, esej",
+    "display": "write an essay",
     "en": [
       "write an essay"
     ],
@@ -784,6 +900,7 @@
   },
   {
     "pl": "kolega/koleżanka z klasy",
+    "display": "classmate",
     "en": [
       "classmate"
     ],
@@ -791,6 +908,7 @@
   },
   {
     "pl": "asystent/asystentka nauczyciela",
+    "display": "classroom assistant",
     "en": [
       "classroom assistant"
     ],
@@ -798,6 +916,7 @@
   },
   {
     "pl": "wychowawca/wychowawczyni",
+    "display": "form tutor",
     "en": [
       "form tutor"
     ],
@@ -805,6 +924,7 @@
   },
   {
     "pl": "dyrektor/dyrektorka szkoły",
+    "display": "headteacher",
     "en": [
       "headteacher"
     ],
@@ -812,13 +932,16 @@
   },
   {
     "pl": "dyrektor/dyrektorka szkoły",
+    "display": "headmaster / headmistress",
     "en": [
-      "headmaster/headmistress"
+      "headmaster",
+      "headmistress"
     ],
     "cat": "Ludzie"
   },
   {
     "pl": "uczeń/uczennica",
+    "display": "pupil",
     "en": [
       "pupil"
     ],
@@ -826,6 +949,7 @@
   },
   {
     "pl": "grono pedagogiczne",
+    "display": "staff",
     "en": [
       "staff"
     ],
@@ -833,6 +957,7 @@
   },
   {
     "pl": "należeć do",
+    "display": "belong to",
     "en": [
       "belong to"
     ],
@@ -840,6 +965,7 @@
   },
   {
     "pl": "impreza charytatywna",
+    "display": "charity event",
     "en": [
       "charity event"
     ],
@@ -847,6 +973,7 @@
   },
   {
     "pl": "wycieczka w ramach wymiany międzyszkolnej",
+    "display": "exchange trip",
     "en": [
       "exchange trip"
     ],
@@ -854,6 +981,7 @@
   },
   {
     "pl": "wydarzenie zorganizowane w celu zbierania funduszy",
+    "display": "fundraising event",
     "en": [
       "fundraising event"
     ],
@@ -861,14 +989,16 @@
   },
   {
     "pl": "wstąpić do klubu/stowarzyszenia",
+    "display": "join a club / a society",
     "en": [
-      "join a club/a society",
-      "join a club/society"
+      "join a club",
+      "join a society"
     ],
     "cat": "Zajęcia pozalekcyjne"
   },
   {
     "pl": "członek/członkini",
+    "display": "member",
     "en": [
       "member"
     ],
@@ -876,6 +1006,7 @@
   },
   {
     "pl": "uważać",
+    "display": "pay attention",
     "en": [
       "pay attention"
     ],
@@ -883,6 +1014,7 @@
   },
   {
     "pl": "wycieczka szkolna",
+    "display": "school trip",
     "en": [
       "school trip"
     ],
@@ -890,6 +1022,7 @@
   },
   {
     "pl": "obóz letni",
+    "display": "summer camp",
     "en": [
       "summer camp"
     ],
@@ -897,6 +1030,7 @@
   },
   {
     "pl": "brać udział w czymś",
+    "display": "take part in sth",
     "en": [
       "take part in sth"
     ],
@@ -904,6 +1038,7 @@
   },
   {
     "pl": "szkolenie",
+    "display": "training",
     "en": [
       "training"
     ],
@@ -911,6 +1046,7 @@
   },
   {
     "pl": "wolontariat",
+    "display": "voluntary work",
     "en": [
       "voluntary work"
     ],
@@ -918,6 +1054,7 @@
   },
   {
     "pl": "warsztat",
+    "display": "workshop",
     "en": [
       "workshop"
     ],
@@ -925,6 +1062,7 @@
   },
   {
     "pl": "uczelnia",
+    "display": "academy",
     "en": [
       "academy"
     ],
@@ -932,6 +1070,7 @@
   },
   {
     "pl": "szkoła z internatem",
+    "display": "boarding school",
     "en": [
       "boarding school"
     ],
@@ -939,6 +1078,7 @@
   },
   {
     "pl": "szkoła koedukacyjna",
+    "display": "coeducational school",
     "en": [
       "coeducational school"
     ],
@@ -946,6 +1086,7 @@
   },
   {
     "pl": "kolegium, szkoła pomaturalna",
+    "display": "college",
     "en": [
       "college"
     ],
@@ -953,6 +1094,7 @@
   },
   {
     "pl": "uczyć się zawodu",
+    "display": "do vocational training",
     "en": [
       "do vocational training"
     ],
@@ -960,6 +1102,7 @@
   },
   {
     "pl": "szkoła podstawowa",
+    "display": "elementary school / primary school",
     "en": [
       "elementary school",
       "primary school"
@@ -968,6 +1111,7 @@
   },
   {
     "pl": "szkoła średnia",
+    "display": "high school / secondary school",
     "en": [
       "high school",
       "secondary school"
@@ -976,6 +1120,7 @@
   },
   {
     "pl": "szkoła prywatna",
+    "display": "independent school",
     "en": [
       "independent school"
     ],
@@ -983,6 +1128,7 @@
   },
   {
     "pl": "w USA szkoła średnia dla uczniów 13–15 lat",
+    "display": "junior high school",
     "en": [
       "junior high school"
     ],
@@ -990,6 +1136,7 @@
   },
   {
     "pl": "przedszkole",
+    "display": "kindergarten",
     "en": [
       "kindergarten"
     ],
@@ -997,6 +1144,7 @@
   },
   {
     "pl": "żłobek",
+    "display": "nursery",
     "en": [
       "nursery"
     ],
@@ -1004,6 +1152,7 @@
   },
   {
     "pl": "czesne",
+    "display": "school fees",
     "en": [
       "school fees"
     ],
@@ -1011,6 +1160,7 @@
   },
   {
     "pl": "szkoła żeńska/męska",
+    "display": "single-sex school",
     "en": [
       "single-sex school"
     ],
@@ -1018,6 +1168,7 @@
   },
   {
     "pl": "szkoła państwowa",
+    "display": "state school",
     "en": [
       "state school"
     ],
@@ -1025,6 +1176,7 @@
   },
   {
     "pl": "uniwersytet",
+    "display": "university",
     "en": [
       "university"
     ],
@@ -1032,6 +1184,7 @@
   },
   {
     "pl": "szkoła zawodowa",
+    "display": "vocational school",
     "en": [
       "vocational school"
     ],
@@ -1039,6 +1192,7 @@
   },
   {
     "pl": "liczydło",
+    "display": "abacus",
     "en": [
       "abacus"
     ],
@@ -1046,6 +1200,7 @@
   },
   {
     "pl": "być kwestią czasu",
+    "display": "be a matter of time",
     "en": [
       "be a matter of time"
     ],
@@ -1053,6 +1208,7 @@
   },
   {
     "pl": "być trudnym do wyobrażenia, niewiarygodnym",
+    "display": "be hard to imagine",
     "en": [
       "be hard to imagine"
     ],
@@ -1060,6 +1216,7 @@
   },
   {
     "pl": "kalkulator",
+    "display": "calculator",
     "en": [
       "calculator"
     ],
@@ -1067,6 +1224,7 @@
   },
   {
     "pl": "platforma oparta na chmurze",
+    "display": "cloud-based platform",
     "en": [
       "cloud-based platform"
     ],
@@ -1074,6 +1232,7 @@
   },
   {
     "pl": "tablica interaktywna",
+    "display": "digital whiteboard",
     "en": [
       "digital whiteboard"
     ],
@@ -1081,6 +1240,7 @@
   },
   {
     "pl": "globus",
+    "display": "globe",
     "en": [
       "globe"
     ],
@@ -1088,6 +1248,7 @@
   },
   {
     "pl": "poręczny",
+    "display": "handy",
     "en": [
       "handy"
     ],
@@ -1095,6 +1256,7 @@
   },
   {
     "pl": "mieć pojęcie o czymś",
+    "display": "have a clue about sth",
     "en": [
       "have a clue about sth"
     ],
@@ -1102,6 +1264,7 @@
   },
   {
     "pl": "pióro wieczne",
+    "display": "ink pen",
     "en": [
       "ink pen"
     ],
@@ -1109,6 +1272,7 @@
   },
   {
     "pl": "rzutnik",
+    "display": "overhead projector",
     "en": [
       "overhead projector"
     ],
@@ -1116,6 +1280,7 @@
   },
   {
     "pl": "naukowe pomoce wizualne",
+    "display": "visual aids",
     "en": [
       "visual aids"
     ],
@@ -1123,6 +1288,7 @@
   },
   {
     "pl": "wraz z nadejściem czegoś",
+    "display": "with the advent of sth",
     "en": [
       "with the advent of sth"
     ],
@@ -1130,6 +1296,7 @@
   },
   {
     "pl": "usiąść do książek",
+    "display": "hit the books",
     "en": [
       "hit the books"
     ],
@@ -1137,6 +1304,7 @@
   },
   {
     "pl": "wpakować w coś; napakować",
+    "display": "pack sth into",
     "en": [
       "pack sth into"
     ],
@@ -1144,6 +1312,7 @@
   },
   {
     "pl": "zbierać informacje",
+    "display": "pick up information",
     "en": [
       "pick up information"
     ],
@@ -1151,6 +1320,7 @@
   },
   {
     "pl": "wznowić pracę",
+    "display": "resume one's work",
     "en": [
       "resume one's work"
     ],
@@ -1158,6 +1328,7 @@
   },
   {
     "pl": "rozłożyć w czasie",
+    "display": "space out",
     "en": [
       "space out"
     ],

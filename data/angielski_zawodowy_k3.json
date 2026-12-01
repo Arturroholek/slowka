@@ -1,24 +1,31 @@
 [
   {
     "pl": "włożyć/wymienić/wyrzucić baterię/pojemnik z tuszem",
+    "display": "insert/replace/dispose of batteries/the ink cartridge",
     "en": [
-      "insert/replace/dispose of batteries/the ink cartridge"
+      "insert batteries",
+      "insert the ink cartridge",
+      "replace batteries",
+      "replace the ink cartridge",
+      "dispose of batteries",
+      "dispose of the ink cartridge"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "instrukcja obsługi",
+    "display": "instruction/reference/user manual/guide",
     "en": [
       "instruction manual",
       "reference manual",
       "user manual",
-      "user guide",
-      "instruction/reference/user manual/guide"
+      "user guide"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "wtyczka",
+    "display": "plug",
     "en": [
       "plug"
     ],
@@ -26,17 +33,19 @@
   },
   {
     "pl": "przywrócić czemuś ustawienia fabryczne",
+    "display": "return/restore sth to factory settings",
     "en": [
-      "restore sth to factory settings",
+      "return to factory settings",
       "return sth to factory settings",
       "restore to factory settings",
-      "return to factory settings",
+      "restore sth to factory settings",
       "restore factory settings"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "skonfigurować",
+    "display": "set up",
     "en": [
       "set up"
     ],
@@ -44,6 +53,7 @@
   },
   {
     "pl": "gniazdko elektryczne",
+    "display": "socket/power point/outlet",
     "en": [
       "socket",
       "power point",
@@ -53,6 +63,7 @@
   },
   {
     "pl": "zapisać kopię zapasową czegoś w chmurze",
+    "display": "back sth up to the cloud",
     "en": [
       "back sth up to the cloud"
     ],
@@ -60,6 +71,7 @@
   },
   {
     "pl": "dodać stronę do zakładek",
+    "display": "bookmark a site",
     "en": [
       "bookmark a site"
     ],
@@ -67,14 +79,17 @@
   },
   {
     "pl": "uruchomić/zrestartować komputer",
+    "display": "boot (up)/reboot a PC",
     "en": [
-      "boot/reboot a PC",
-      "boot up/reboot a PC"
+      "boot a PC",
+      "boot up a PC",
+      "reboot a PC"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "znak (np. litera, cyfra)",
+    "display": "character",
     "en": [
       "character"
     ],
@@ -82,6 +97,7 @@
   },
   {
     "pl": "zredagować wiadomość",
+    "display": "compose a message",
     "en": [
       "compose a message"
     ],
@@ -89,6 +105,7 @@
   },
   {
     "pl": "potwierdzić hasło",
+    "display": "confirm your password",
     "en": [
       "confirm your password"
     ],
@@ -96,6 +113,7 @@
   },
   {
     "pl": "dostosować pasek narzędzi",
+    "display": "customise your toolbar",
     "en": [
       "customise your toolbar"
     ],
@@ -103,6 +121,7 @@
   },
   {
     "pl": "zużycie danych",
+    "display": "data usage",
     "en": [
       "data usage"
     ],
@@ -110,6 +129,7 @@
   },
   {
     "pl": "okno dialogowe",
+    "display": "dialogue box",
     "en": [
       "dialogue box"
     ],
@@ -117,6 +137,7 @@
   },
   {
     "pl": "włączyć uwierzytelnianie dwuetapowe",
+    "display": "enable two-factor authentication",
     "en": [
       "enable two-factor authentication"
     ],
@@ -124,6 +145,7 @@
   },
   {
     "pl": "szyfrować informacje",
+    "display": "encrypt information",
     "en": [
       "encrypt information"
     ],
@@ -131,6 +153,7 @@
   },
   {
     "pl": "rozpoznawanie twarzy",
+    "display": "face/facial recognition",
     "en": [
       "face recognition",
       "facial recognition"
@@ -139,6 +162,7 @@
   },
   {
     "pl": "oflagować wiadomość",
+    "display": "flag an email",
     "en": [
       "flag an email"
     ],
@@ -146,34 +170,43 @@
   },
   {
     "pl": "wysoka/niska rozdzielczość",
+    "display": "high/low resolution",
     "en": [
-      "high/low resolution"
+      "high resolution",
+      "low resolution"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "zwiększyć/zmniejszyć czcionkę",
+    "display": "increase/decrease font size",
     "en": [
-      "increase/decrease font size"
+      "increase font size",
+      "decrease font size"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "wstawić tabelę/schemat",
+    "display": "insert a table/diagram",
     "en": [
-      "insert a table/diagram"
+      "insert a table",
+      "insert a diagram"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "instalować/odinstalowywać aplikacje",
+    "display": "install/uninstall apps",
     "en": [
-      "install/uninstall apps"
+      "install apps",
+      "uninstall apps"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "dostawca Internetu",
+    "display": "Internet provider",
     "en": [
       "Internet provider"
     ],
@@ -181,6 +214,7 @@
   },
   {
     "pl": "skróty klawiszowe",
+    "display": "keyboard shortcuts",
     "en": [
       "keyboard shortcuts"
     ],
@@ -188,6 +222,7 @@
   },
   {
     "pl": "wczytać, załadować się",
+    "display": "load",
     "en": [
       "load"
     ],
@@ -195,6 +230,7 @@
   },
   {
     "pl": "ogromna pojemność pamięci",
+    "display": "massive storage capacity",
     "en": [
       "massive storage capacity"
     ],
@@ -202,20 +238,25 @@
   },
   {
     "pl": "wyciszyć/wyłączyć wyciszenie",
+    "display": "mute/unmute",
     "en": [
-      "mute/unmute"
+      "mute",
+      "unmute"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "poruszać się po dokumencie/stronie internetowej",
+    "display": "navigate a document/website",
     "en": [
-      "navigate a document/website"
+      "navigate a document",
+      "navigate a website"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "oprogramowanie do edycji zdjęć",
+    "display": "photo editing software",
     "en": [
       "photo editing software"
     ],
@@ -223,13 +264,16 @@
   },
   {
     "pl": "orientacja pionowa/pozioma",
+    "display": "portrait/landscape orientation",
     "en": [
-      "portrait/landscape orientation"
+      "portrait orientation",
+      "landscape orientation"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "funkcja przewidywania wprowadzanego tekstu",
+    "display": "predictive text",
     "en": [
       "predictive text"
     ],
@@ -237,6 +281,7 @@
   },
   {
     "pl": "blokada ekranu",
+    "display": "screen lock",
     "en": [
       "screen lock"
     ],
@@ -244,14 +289,17 @@
   },
   {
     "pl": "przewinąć coś w górę/w dół",
+    "display": "scroll through/up/down",
     "en": [
-      "scroll up/down",
-      "scroll through/up/down"
+      "scroll through",
+      "scroll up",
+      "scroll down"
     ],
     "cat": "AngZawKol2"
   },
   {
     "pl": "filtr antyspamowy",
+    "display": "spam filter",
     "en": [
       "spam filter"
     ],
@@ -259,6 +307,7 @@
   },
   {
     "pl": "arkusz kalkulacyjny",
+    "display": "spreadsheet",
     "en": [
       "spreadsheet"
     ],
@@ -266,6 +315,7 @@
   },
   {
     "pl": "wyłączyć roaming danych",
+    "display": "switch off data roaming",
     "en": [
       "switch off data roaming"
     ],
@@ -273,6 +323,7 @@
   },
   {
     "pl": "szkło hartowane na ekran",
+    "display": "tempered glass screen protector",
     "en": [
       "tempered glass screen protector"
     ],
@@ -280,6 +331,7 @@
   },
   {
     "pl": "funkcja zamiany tekstu na mowę",
+    "display": "text-to-speech feature",
     "en": [
       "text-to-speech feature"
     ],

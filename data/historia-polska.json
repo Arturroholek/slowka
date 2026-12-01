@@ -1,6 +1,7 @@
 [
   {
     "pl": "Chrzest Polski",
+    "display": "966",
     "en": [
       "966"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "Bitwa pod Grunwaldem",
+    "display": "1410",
     "en": [
       "1410"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "Unia lubelska",
+    "display": "1569",
     "en": [
       "1569"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "Konstytucja 3 Maja",
+    "display": "1791",
     "en": [
       "1791"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "Trzeci rozbiór Polski",
+    "display": "1795",
     "en": [
       "1795"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "Powstanie Kościuszkowskie",
+    "display": "1794",
     "en": [
       "1794"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "Powstanie listopadowe",
+    "display": "1830",
     "en": [
       "1830"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "Powstanie styczniowe",
+    "display": "1863",
     "en": [
       "1863"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "Odzyskanie niepodległości przez Polskę",
+    "display": "1918",
     "en": [
       "1918"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "Wybuch II wojny światowej",
+    "display": "1939",
     "en": [
       "1939"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "Powstanie Warszawskie",
+    "display": "1944",
     "en": [
       "1944"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "Koniec II wojny światowej",
+    "display": "1945",
     "en": [
       "1945"
     ],
@@ -85,6 +97,7 @@
   },
   {
     "pl": "Sierpień – strajki i powstanie Solidarności",
+    "display": "1980",
     "en": [
       "1980"
     ],
@@ -92,6 +105,7 @@
   },
   {
     "pl": "Okrągły Stół",
+    "display": "1989",
     "en": [
       "1989"
     ],
@@ -99,6 +113,7 @@
   },
   {
     "pl": "Wstąpienie Polski do NATO",
+    "display": "1999",
     "en": [
       "1999"
     ],
@@ -106,6 +121,7 @@
   },
   {
     "pl": "Wstąpienie Polski do Unii Europejskiej",
+    "display": "2004",
     "en": [
       "2004"
     ],
@@ -113,6 +129,7 @@
   },
   {
     "pl": "Pierwszy król Polski z dynastii Piastów",
+    "display": "Bolesław Chrobry",
     "en": [
       "Bolesław Chrobry"
     ],
@@ -120,6 +137,7 @@
   },
   {
     "pl": "Król, który przeniósł stolicę do Krakowa",
+    "display": "Bolesław Krzywousty",
     "en": [
       "Bolesław Krzywousty"
     ],
@@ -127,6 +145,7 @@
   },
   {
     "pl": "Ostatni król z dynastii Jagiellonów",
+    "display": "Zygmunt II August",
     "en": [
       "Zygmunt II August"
     ],
@@ -134,6 +153,7 @@
   },
   {
     "pl": "Król zwycięzca spod Wiednia (1683)",
+    "display": "Jan III Sobieski",
     "en": [
       "Jan III Sobieski"
     ],
@@ -141,6 +161,7 @@
   },
   {
     "pl": "Ostatni król Polski",
+    "display": "Stanisław August Poniatowski",
     "en": [
       "Stanisław August Poniatowski"
     ],
@@ -148,6 +169,7 @@
   },
   {
     "pl": "Pierwszy prezydent II RP",
+    "display": "Gabriel Narutowicz",
     "en": [
       "Gabriel Narutowicz"
     ],
@@ -155,6 +177,7 @@
   },
   {
     "pl": "Marszałek, ojciec niepodległości",
+    "display": "Józef Piłsudski",
     "en": [
       "Józef Piłsudski"
     ],
@@ -162,6 +185,7 @@
   },
   {
     "pl": "Astronom, autor heliocentryzmu",
+    "display": "Mikołaj Kopernik",
     "en": [
       "Mikołaj Kopernik"
     ],
@@ -169,6 +193,7 @@
   },
   {
     "pl": "Poetka, laureatka Nobla 1996",
+    "display": "Wisława Szymborska",
     "en": [
       "Wisława Szymborska"
     ],
@@ -176,6 +201,7 @@
   },
   {
     "pl": "Kompozytor, pianista romantyczny",
+    "display": "Fryderyk Chopin",
     "en": [
       "Fryderyk Chopin"
     ],
@@ -183,6 +209,7 @@
   },
   {
     "pl": "Noblistka, odkryła rad i polon",
+    "display": "Maria Skłodowska-Curie",
     "en": [
       "Maria Skłodowska-Curie"
     ],
@@ -190,6 +217,7 @@
   },
   {
     "pl": "Papież Polak, Jan Paweł II",
+    "display": "Karol Wojtyła",
     "en": [
       "Karol Wojtyła"
     ],
@@ -197,6 +225,7 @@
   },
   {
     "pl": "Przywódca Solidarności, prezydent",
+    "display": "Lech Wałęsa",
     "en": [
       "Lech Wałęsa"
     ],
@@ -204,6 +233,7 @@
   },
   {
     "pl": "Reżyser – Pianista, Lista Schindlera",
+    "display": "Roman Polański",
     "en": [
       "Roman Polański"
     ],
@@ -211,6 +241,7 @@
   },
   {
     "pl": "Gdzie odbyła się Bitwa pod Grunwaldem?",
+    "display": "Grunwald (Prusy)",
     "en": [
       "Grunwald",
       "Grunwald (Prusy)"
@@ -219,6 +250,7 @@
   },
   {
     "pl": "Miejsce podpisania Konstytucji 3 Maja",
+    "display": "Warszawa",
     "en": [
       "Warszawa"
     ],
@@ -226,6 +258,7 @@
   },
   {
     "pl": "Stolica Polski do 1596 roku",
+    "display": "Kraków",
     "en": [
       "Kraków"
     ],
@@ -233,6 +266,7 @@
   },
   {
     "pl": "Miasto, gdzie wybuchła Solidarność",
+    "display": "Gdańsk",
     "en": [
       "Gdańsk"
     ],
@@ -240,6 +274,7 @@
   },
   {
     "pl": "Obóz koncentracyjny na terenie Polski",
+    "display": "Auschwitz-Birkenau",
     "en": [
       "Auschwitz-Birkenau"
     ],

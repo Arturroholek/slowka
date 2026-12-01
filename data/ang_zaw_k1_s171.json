@@ -1,6 +1,7 @@
 [
   {
     "pl": "retuszować/edytować zdjęcia",
+    "display": "touch up/edit photos",
     "en": [
       "touch up photos",
       "edit photos"
@@ -9,6 +10,7 @@
   },
   {
     "pl": "zaktualizować telefon",
+    "display": "upgrade/update your phone",
     "en": [
       "upgrade your phone",
       "update your phone"
@@ -17,14 +19,16 @@
   },
   {
     "pl": "wielkie/małe litery",
+    "display": "upper/lower case letters",
     "en": [
-      "upper/lower case letters",
-      "upper and lower case letters"
+      "upper case letters",
+      "lower case letters"
     ],
     "cat": "AngZawKol1S171"
   },
   {
     "pl": "rzeczywistość wirtualna",
+    "display": "virtual reality",
     "en": [
       "virtual reality"
     ],
@@ -32,6 +36,7 @@
   },
   {
     "pl": "komenda głosowa",
+    "display": "voice command",
     "en": [
       "voice command"
     ],
@@ -39,6 +44,7 @@
   },
   {
     "pl": "edytor tekstów",
+    "display": "word processing program/word processor",
     "en": [
       "word processing program",
       "word processor"
@@ -47,6 +53,7 @@
   },
   {
     "pl": "odmowa dostępu",
+    "display": "access denied",
     "en": [
       "access denied"
     ],
@@ -54,6 +61,7 @@
   },
   {
     "pl": "wyciek z baterii",
+    "display": "battery leakage",
     "en": [
       "battery leakage"
     ],
@@ -61,6 +69,7 @@
   },
   {
     "pl": "przepalić bezpiecznik",
+    "display": "blow a fuse",
     "en": [
       "blow a fuse"
     ],
@@ -68,6 +77,7 @@
   },
   {
     "pl": "odbić (o e-mailu)",
+    "display": "bounce back",
     "en": [
       "bounce back"
     ],
@@ -75,6 +85,7 @@
   },
   {
     "pl": "rozładowany akumulator",
+    "display": "depleted battery",
     "en": [
       "depleted battery"
     ],
@@ -82,6 +93,7 @@
   },
   {
     "pl": "rozebrać",
+    "display": "dismantle/take apart",
     "en": [
       "dismantle",
       "take apart"
@@ -90,13 +102,16 @@
   },
   {
     "pl": "napotkać/rozwiązać nieprzewidziane problemy",
+    "display": "encounter/resolve unforeseen problems",
     "en": [
-      "encounter/resolve unforeseen problems"
+      "encounter unforeseen problems",
+      "resolve unforeseen problems"
     ],
     "cat": "AngZawKol1S171"
   },
   {
     "pl": "komunikat o błędzie",
+    "display": "error message",
     "en": [
       "error message"
     ],
@@ -104,6 +119,7 @@
   },
   {
     "pl": "uszkodzony",
+    "display": "faulty",
     "en": [
       "faulty"
     ],
@@ -111,13 +127,17 @@
   },
   {
     "pl": "zagrożenie pożarowe/bezpieczeństwa/zdrowia",
+    "display": "fire/safety/health hazard",
     "en": [
-      "fire/safety/health hazard"
+      "fire hazard",
+      "safety hazard",
+      "health hazard"
     ],
     "cat": "AngZawKol1S171"
   },
   {
     "pl": "zawiesić się",
+    "display": "freeze/crash",
     "en": [
       "freeze",
       "crash"
@@ -126,6 +146,7 @@
   },
   {
     "pl": "wprowadzić złe ustawienia",
+    "display": "get the settings wrong",
     "en": [
       "get the settings wrong"
     ],
@@ -133,6 +154,7 @@
   },
   {
     "pl": "migać",
+    "display": "flicker",
     "en": [
       "flicker"
     ],
@@ -140,6 +162,7 @@
   },
   {
     "pl": "mieć za dużo otwartych aplikacji",
+    "display": "have too many apps open",
     "en": [
       "have too many apps open"
     ],
@@ -147,6 +170,7 @@
   },
   {
     "pl": "szybko się rozładowywać",
+    "display": "lose charge quickly",
     "en": [
       "lose charge quickly"
     ],
@@ -154,6 +178,7 @@
   },
   {
     "pl": "wydawać dziwne dźwięki",
+    "display": "make funny noises",
     "en": [
       "make funny noises"
     ],
@@ -161,6 +186,7 @@
   },
   {
     "pl": "awaria; źle działać",
+    "display": "malfunction (n, v)",
     "en": [
       "malfunction"
     ],
@@ -168,6 +194,7 @@
   },
   {
     "pl": "złośliwe oprogramowanie",
+    "display": "malware",
     "en": [
       "malware"
     ],
@@ -175,6 +202,7 @@
   },
   {
     "pl": "wyłączony z eksploatacji",
+    "display": "out of service",
     "en": [
       "out of service"
     ],
@@ -182,6 +210,7 @@
   },
   {
     "pl": "zator papieru (w drukarce)",
+    "display": "paper jam",
     "en": [
       "paper jam"
     ],
@@ -189,6 +218,7 @@
   },
   {
     "pl": "przerwa w dostawie prądu",
+    "display": "power outage/cut",
     "en": [
       "power outage",
       "power cut"
@@ -197,6 +227,7 @@
   },
   {
     "pl": "odzyskać dane",
+    "display": "recover data",
     "en": [
       "recover data"
     ],
@@ -204,6 +235,7 @@
   },
   {
     "pl": "zwarcie",
+    "display": "short circuit",
     "en": [
       "short circuit"
     ],
@@ -211,6 +243,7 @@
   },
   {
     "pl": "rozwiązywać problemy",
+    "display": "troubleshoot",
     "en": [
       "troubleshoot"
     ],
@@ -218,15 +251,17 @@
   },
   {
     "pl": "słaby zasięg/brak zasięgu",
+    "display": "weak/faint signal/no signal",
     "en": [
-      "weak signal/no signal",
-      "faint signal/no signal",
-      "weak/faint signal/no signal"
+      "weak signal",
+      "faint signal",
+      "no signal"
     ],
     "cat": "AngZawKol1S171"
   },
   {
     "pl": "przyspieszyć transakcje",
+    "display": "accelerate transactions",
     "en": [
       "accelerate transactions"
     ],
@@ -234,6 +269,7 @@
   },
   {
     "pl": "na wyciągnięcie ręki",
+    "display": "at your fingertips",
     "en": [
       "at your fingertips"
     ],
@@ -241,6 +277,7 @@
   },
   {
     "pl": "portale zbiórek pieniężnych",
+    "display": "crowdfunding websites",
     "en": [
       "crowdfunding websites"
     ],
@@ -248,22 +285,27 @@
   },
   {
     "pl": "usprawnić komunikację/interakcje",
+    "display": "enhance/facilitate communication/interaction",
     "en": [
-      "enhance communication/interaction",
-      "facilitate communication/interaction",
-      "enhance/facilitate communication/interaction"
+      "enhance communication",
+      "enhance interaction",
+      "facilitate communication",
+      "facilitate interaction"
     ],
     "cat": "AngZawKol1S171"
   },
   {
     "pl": "natychmiastowy dostęp do ogromnej ilości wiedzy/zasobów",
+    "display": "instant access to vast amounts of knowledge/resources",
     "en": [
-      "instant access to vast amounts of knowledge/resources"
+      "instant access to vast amounts of knowledge",
+      "instant access to vast amounts of resources"
     ],
     "cat": "AngZawKol1S171"
   },
   {
     "pl": "otworzyć możliwości",
+    "display": "open up opportunities",
     "en": [
       "open up opportunities"
     ],
@@ -271,6 +313,7 @@
   },
   {
     "pl": "wspierać, ułatwiać pracę zdalną",
+    "display": "underpin remote working",
     "en": [
       "underpin remote working"
     ],
@@ -278,6 +321,7 @@
   },
   {
     "pl": "wprowadzić dodatkowe warstwy zabezpieczeń",
+    "display": "add additional layers of security",
     "en": [
       "add additional layers of security"
     ],

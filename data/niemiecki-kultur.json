@@ -1,6 +1,7 @@
 [
   {
     "pl": "scena",
+    "display": "Bühne",
     "en": [
       "Bühne"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "festiwal",
+    "display": "Festival",
     "en": [
       "Festival"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "festiwal (wielki)",
+    "display": "Festspiele",
     "en": [
       "Festspiele"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "film animowany",
+    "display": "Trickfilm",
     "en": [
       "Trickfilm"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "zniżka",
+    "display": "Ermäßigung",
     "en": [
       "Ermäßigung"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "rozpoczynać (się)",
+    "display": "beginnen",
     "en": [
       "beginnen"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "kończyć (się)",
+    "display": "enden",
     "en": [
       "enden"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "odbywać się",
+    "display": "stattfinden",
     "en": [
       "stattfinden"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "na początku (miesiąc)",
+    "display": "Anfang April",
     "en": [
       "Anfang April"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "pod koniec (miesiąc)",
+    "display": "Ende August",
     "en": [
       "Ende August"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "w połowie (miesiąc)",
+    "display": "Mitte Juli",
     "en": [
       "Mitte Juli"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "wystawa",
+    "display": "Ausstellung",
     "en": [
       "Ausstellung"
     ],
@@ -85,6 +97,7 @@
   },
   {
     "pl": "prosty",
+    "display": "einfach",
     "en": [
       "einfach"
     ],
@@ -92,6 +105,7 @@
   },
   {
     "pl": "brzydki",
+    "display": "hässlich",
     "en": [
       "hässlich"
     ],
@@ -99,6 +113,7 @@
   },
   {
     "pl": "skomplikowany",
+    "display": "kompliziert",
     "en": [
       "kompliziert"
     ],
@@ -106,6 +121,7 @@
   },
   {
     "pl": "kreatywny",
+    "display": "kreativ",
     "en": [
       "kreativ"
     ],
@@ -113,6 +129,7 @@
   },
   {
     "pl": "artystyczny",
+    "display": "künstlerisch",
     "en": [
       "künstlerisch"
     ],
@@ -120,6 +137,7 @@
   },
   {
     "pl": "trudny",
+    "display": "schwierig",
     "en": [
       "schwierig"
     ],
@@ -127,6 +145,7 @@
   },
   {
     "pl": "dumny",
+    "display": "stolz",
     "en": [
       "stolz"
     ],
@@ -134,6 +153,7 @@
   },
   {
     "pl": "rysować",
+    "display": "zeichnen",
     "en": [
       "zeichnen"
     ],
@@ -141,6 +161,7 @@
   },
   {
     "pl": "flet",
+    "display": "Flöte",
     "en": [
       "Flöte"
     ],
@@ -148,6 +169,7 @@
   },
   {
     "pl": "skrzypce",
+    "display": "Geige",
     "en": [
       "Geige"
     ],
@@ -155,6 +177,7 @@
   },
   {
     "pl": "gitara",
+    "display": "Gitarre",
     "en": [
       "Gitarre"
     ],
@@ -162,6 +185,7 @@
   },
   {
     "pl": "keyboard",
+    "display": "Keyboard",
     "en": [
       "Keyboard"
     ],
@@ -169,6 +193,7 @@
   },
   {
     "pl": "pianino",
+    "display": "Klavier",
     "en": [
       "Klavier"
     ],
@@ -176,6 +201,7 @@
   },
   {
     "pl": "saksofon",
+    "display": "Saxofon",
     "en": [
       "Saxofon"
     ],
@@ -183,6 +209,7 @@
   },
   {
     "pl": "perkusja",
+    "display": "Schlagzeug",
     "en": [
       "Schlagzeug"
     ],
@@ -190,6 +217,7 @@
   },
   {
     "pl": "trąbka",
+    "display": "Trompete",
     "en": [
       "Trompete"
     ],
@@ -197,6 +225,7 @@
   },
   {
     "pl": "ulubiony zespół",
+    "display": "Lieblingsband",
     "en": [
       "Lieblingsband"
     ],
@@ -204,6 +233,7 @@
   },
   {
     "pl": "ulubiona piosenka",
+    "display": "Lieblingslied",
     "en": [
       "Lieblingslied"
     ],
@@ -211,6 +241,7 @@
   },
   {
     "pl": "ulubiony muzyk",
+    "display": "Lieblingsmusiker",
     "en": [
       "Lieblingsmusiker"
     ],

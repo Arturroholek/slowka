@@ -1,6 +1,7 @@
 [
   {
     "pl": "próba zrobienia czegoś",
+    "display": "attempt to do something",
     "en": [
       "attempt to do something"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "podnieść komuś samoocenę",
+    "display": "be a boost to someone's confidence",
     "en": [
       "be a boost to someone's confidence"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "być zdolnym do zrobienia czegoś",
+    "display": "be capable of doing sth",
     "en": [
       "be capable of doing sth"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "być beznadziejnym w",
+    "display": "be hopeless at",
     "en": [
       "be hopeless at"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "być zmotywowanym",
+    "display": "be motivated",
     "en": [
       "be motivated"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "przychodzić komuś naturalnie",
+    "display": "come naturally to someone",
     "en": [
       "come naturally to someone"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "skupić swoją uwagę na",
+    "display": "focus your attention on",
     "en": [
       "focus your attention on"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "spełnić marzenie",
+    "display": "fulfil a dream",
     "en": [
       "fulfil a dream"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "zdobywać doświadczenie",
+    "display": "gain experience",
     "en": [
       "gain experience"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "wyczuć coś",
+    "display": "get the feel of",
     "en": [
       "get the feel of"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "pogarszać się",
+    "display": "go downhill",
     "en": [
       "go downhill"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "mieć potencjał",
+    "display": "have the potential to",
     "en": [
       "have the potential to"
     ],
@@ -85,6 +97,7 @@
   },
   {
     "pl": "zainspirować kogoś",
+    "display": "inspire someone",
     "en": [
       "inspire someone"
     ],
@@ -92,6 +105,7 @@
   },
   {
     "pl": "zrobić różnicę",
+    "display": "make all the difference",
     "en": [
       "make all the difference"
     ],
@@ -99,6 +113,7 @@
   },
   {
     "pl": "opanować",
+    "display": "master",
     "en": [
       "master"
     ],
@@ -106,6 +121,7 @@
   },
   {
     "pl": "utknąć w miejscu",
+    "display": "not getting anywhere",
     "en": [
       "not getting anywhere"
     ],
@@ -113,6 +129,7 @@
   },
   {
     "pl": "przezwyciężyć problem",
+    "display": "overcome a problem",
     "en": [
       "overcome a problem"
     ],
@@ -120,6 +137,7 @@
   },
   {
     "pl": "nauczyć się podstawy",
+    "display": "pick up the basics",
     "en": [
       "pick up the basics"
     ],
@@ -127,6 +145,7 @@
   },
   {
     "pl": "zastosować teorię w praktyce",
+    "display": "put the theory into practice",
     "en": [
       "put the theory into practice"
     ],
@@ -134,6 +153,7 @@
   },
   {
     "pl": "to zawsze plus",
+    "display": "that's always a plus",
     "en": [
       "that's always a plus"
     ],
@@ -141,6 +161,7 @@
   },
   {
     "pl": "oglądać samouczki online",
+    "display": "watch online tutorials",
     "en": [
       "watch online tutorials"
     ],
@@ -148,6 +169,7 @@
   },
   {
     "pl": "nadrabiać",
+    "display": "catch up on",
     "en": [
       "catch up on"
     ],
@@ -155,6 +177,7 @@
   },
   {
     "pl": "natknąć się",
+    "display": "come across",
     "en": [
       "come across"
     ],
@@ -162,6 +185,7 @@
   },
   {
     "pl": "rzucić",
+    "display": "drop out",
     "en": [
       "drop out"
     ],
@@ -169,6 +193,7 @@
   },
   {
     "pl": "zrozumieć",
+    "display": "figure out",
     "en": [
       "figure out"
     ],
@@ -176,6 +201,7 @@
   },
   {
     "pl": "dalej robić coś",
+    "display": "go on to do sth",
     "en": [
       "go on to do sth"
     ],
@@ -183,6 +209,7 @@
   },
   {
     "pl": "zapoznać się z czymś dokładnie",
+    "display": "go through",
     "en": [
       "go through"
     ],
@@ -190,6 +217,7 @@
   },
   {
     "pl": "spełniać oczekiwania",
+    "display": "live up to expectations",
     "en": [
       "live up to expectations"
     ],
@@ -197,6 +225,7 @@
   },
   {
     "pl": "podłapać umiejętność",
+    "display": "pick up",
     "en": [
       "pick up"
     ],
@@ -204,6 +233,7 @@
   },
   {
     "pl": "przyswajać informacje",
+    "display": "absorb information",
     "en": [
       "absorb information"
     ],
@@ -211,6 +241,7 @@
   },
   {
     "pl": "opanować drugi język",
+    "display": "acquire a second language",
     "en": [
       "acquire a second language"
     ],
@@ -218,6 +249,7 @@
   },
   {
     "pl": "posiadać bogate słownictwo",
+    "display": "have an extensive vocabulary",
     "en": [
       "have an extensive vocabulary"
     ],
@@ -225,6 +257,7 @@
   },
   {
     "pl": "arytmetyka mentalna",
+    "display": "mental arithmetic",
     "en": [
       "mental arithmetic"
     ],
@@ -232,6 +265,7 @@
   },
   {
     "pl": "przypomnij sobie imiona ludzi",
+    "display": "recall people's names",
     "en": [
       "recall people's names"
     ],
@@ -239,6 +273,7 @@
   },
   {
     "pl": "rozpraszać",
+    "display": "distract",
     "en": [
       "distract"
     ],
@@ -246,6 +281,7 @@
   },
   {
     "pl": "wiek dojrzewania",
+    "display": "adolescence",
     "en": [
       "adolescence"
     ],
@@ -253,6 +289,7 @@
   },
   {
     "pl": "dorosłość",
+    "display": "adulthood",
     "en": [
       "adulthood"
     ],
@@ -260,6 +297,7 @@
   },
   {
     "pl": "być mądrym",
+    "display": "be wise",
     "en": [
       "be wise"
     ],
@@ -267,6 +305,7 @@
   },
   {
     "pl": "w średnim wieku",
+    "display": "in middle age",
     "en": [
       "in middle age"
     ],
@@ -274,6 +313,7 @@
   },
   {
     "pl": "w wieku 18-19",
+    "display": "in your late teens",
     "en": [
       "in your late teens"
     ],
@@ -281,6 +321,7 @@
   },
   {
     "pl": "dojrzały",
+    "display": "mature",
     "en": [
       "mature"
     ],
@@ -288,6 +329,7 @@
   },
   {
     "pl": "przejście na emeryturę",
+    "display": "retirement",
     "en": [
       "retirement"
     ],
@@ -295,6 +337,7 @@
   },
   {
     "pl": "starsze pokolenie",
+    "display": "the older generation",
     "en": [
       "the older generation"
     ],
@@ -302,6 +345,7 @@
   },
   {
     "pl": "złapać kogoś",
+    "display": "get hold of sb",
     "en": [
       "get hold of sb"
     ],
@@ -309,6 +353,7 @@
   },
   {
     "pl": "zainteresować się czymś",
+    "display": "get into sth",
     "en": [
       "get into sth"
     ],
@@ -316,6 +361,7 @@
   },
   {
     "pl": "wyjść z pracy",
+    "display": "get off work",
     "en": [
       "get off work"
     ],
@@ -323,6 +369,7 @@
   },
   {
     "pl": "wyjść",
+    "display": "get out",
     "en": [
       "get out"
     ],
@@ -330,6 +377,7 @@
   },
   {
     "pl": "odebrać kogoś",
+    "display": "get someone",
     "en": [
       "get someone"
     ],
@@ -337,6 +385,7 @@
   },
   {
     "pl": "dowiedzieć się",
+    "display": "get to know",
     "en": [
       "get to know"
     ],
@@ -344,6 +393,7 @@
   },
   {
     "pl": "asertywny",
+    "display": "assertive",
     "en": [
       "assertive"
     ],
@@ -351,6 +401,7 @@
   },
   {
     "pl": "być uzasadnionym",
+    "display": "be justified",
     "en": [
       "be justified"
     ],
@@ -358,6 +409,7 @@
   },
   {
     "pl": "krytyka",
+    "display": "criticism",
     "en": [
       "criticism"
     ],
@@ -365,6 +417,7 @@
   },
   {
     "pl": "ocena sytuacji",
+    "display": "judgment",
     "en": [
       "judgment"
     ],
@@ -372,6 +425,7 @@
   },
   {
     "pl": "stracić panowanie",
+    "display": "lose your temper",
     "en": [
       "lose your temper"
     ],
@@ -379,6 +433,7 @@
   },
   {
     "pl": "utrzymywać relacje",
+    "display": "maintain relationships",
     "en": [
       "maintain relationships"
     ],
@@ -386,6 +441,7 @@
   },
   {
     "pl": "perspektywa",
+    "display": "perspective",
     "en": [
       "perspective"
     ],
@@ -393,6 +449,7 @@
   },
   {
     "pl": "stan umysłu",
+    "display": "state of mind",
     "en": [
       "state of mind"
     ],
@@ -400,6 +457,7 @@
   },
   {
     "pl": "wprawdzie",
+    "display": "admittedly",
     "en": [
       "admittedly"
     ],
@@ -407,6 +465,7 @@
   },
   {
     "pl": "zadziwiająco",
+    "display": "amazingly",
     "en": [
       "amazingly"
     ],
@@ -414,6 +473,7 @@
   },
   {
     "pl": "w zasadzie",
+    "display": "basically",
     "en": [
       "basically"
     ],
@@ -421,6 +481,7 @@
   },
   {
     "pl": "miejmy nadzieję",
+    "display": "hopefully",
     "en": [
       "hopefully"
     ],
@@ -428,6 +489,7 @@
   },
   {
     "pl": "najlepiej by było",
+    "display": "ideally",
     "en": [
       "ideally"
     ],
@@ -435,6 +497,7 @@
   },
   {
     "pl": "co ciekawe",
+    "display": "interestingly",
     "en": [
       "interestingly"
     ],
@@ -442,6 +505,7 @@
   },
   {
     "pl": "oczywiście",
+    "display": "obviously",
     "en": [
       "obviously"
     ],
@@ -449,6 +513,7 @@
   },
   {
     "pl": "osobiście",
+    "display": "personally",
     "en": [
       "personally"
     ],
@@ -456,6 +521,7 @@
   },
   {
     "pl": "zaskakująco",
+    "display": "surprisingly",
     "en": [
       "surprisingly"
     ],
@@ -463,6 +529,7 @@
   },
   {
     "pl": "niestety",
+    "display": "unfortunately",
     "en": [
       "unfortunately"
     ],
@@ -470,6 +537,7 @@
   },
   {
     "pl": "zostać wydalonym",
+    "display": "be expelled",
     "en": [
       "be expelled"
     ],
@@ -477,6 +545,7 @@
   },
   {
     "pl": "być poza szkołą",
+    "display": "be off school",
     "en": [
       "be off school"
     ],
@@ -484,6 +553,7 @@
   },
   {
     "pl": "brać korepetycje",
+    "display": "be tutored",
     "en": [
       "be tutored"
     ],
@@ -491,6 +561,7 @@
   },
   {
     "pl": "obywatelstwo",
+    "display": "citizenship",
     "en": [
       "citizenship"
     ],
@@ -498,6 +569,7 @@
   },
   {
     "pl": "korektor w taśmie",
+    "display": "correction tape",
     "en": [
       "correction tape"
     ],
@@ -505,6 +577,7 @@
   },
   {
     "pl": "podkładka z klipsem",
+    "display": "clipboard",
     "en": [
       "clipboard"
     ],
@@ -512,6 +585,7 @@
   },
   {
     "pl": "cyrkiel",
+    "display": "compass",
     "en": [
       "compass"
     ],
@@ -519,6 +593,7 @@
   },
   {
     "pl": "wkuwać",
+    "display": "cram",
     "en": [
       "cram"
     ],
@@ -526,6 +601,7 @@
   },
   {
     "pl": "technika",
+    "display": "design and technology",
     "en": [
       "design and technology"
     ],
@@ -533,6 +609,7 @@
   },
   {
     "pl": "pinezki",
+    "display": "drawing pins",
     "en": [
       "drawing pins"
     ],
@@ -540,6 +617,7 @@
   },
   {
     "pl": "mieć zaległości",
+    "display": "fall behind with",
     "en": [
       "fall behind with"
     ],
@@ -547,6 +625,7 @@
   },
   {
     "pl": "cienkopis",
+    "display": "fineliner pen",
     "en": [
       "fineliner pen"
     ],
@@ -554,6 +633,7 @@
   },
   {
     "pl": "dziurkacz",
+    "display": "hole punch",
     "en": [
       "hole punch"
     ],
@@ -561,6 +641,7 @@
   },
   {
     "pl": "nauki humanistyczne",
+    "display": "humanities",
     "en": [
       "humanities"
     ],
@@ -568,6 +649,7 @@
   },
   {
     "pl": "filozofia",
+    "display": "philosophy",
     "en": [
       "philosophy"
     ],
@@ -575,6 +657,7 @@
   },
   {
     "pl": "kątomierz",
+    "display": "protractor",
     "en": [
       "protractor"
     ],
@@ -582,6 +665,7 @@
   },
   {
     "pl": "segregator",
+    "display": "ring binder",
     "en": [
       "ring binder"
     ],
@@ -589,6 +673,7 @@
   },
   {
     "pl": "ekierka",
+    "display": "set square",
     "en": [
       "set square"
     ],
@@ -596,6 +681,7 @@
   },
   {
     "pl": "opuszczać lekcje",
+    "display": "skip school",
     "en": [
       "skip school"
     ],
@@ -603,6 +689,7 @@
   },
   {
     "pl": "zszywacz",
+    "display": "stapler",
     "en": [
       "stapler"
     ],
@@ -610,6 +697,7 @@
   },
   {
     "pl": "przedmioty ścisłe",
+    "display": "STEM",
     "en": [
       "STEM"
     ],
@@ -617,6 +705,7 @@
   },
   {
     "pl": "studia społeczne",
+    "display": "social studies",
     "en": [
       "social studies"
     ],
@@ -624,6 +713,7 @@
   },
   {
     "pl": "mieć wrodzone zdolności",
+    "display": "be natural",
     "en": [
       "be natural"
     ],
@@ -631,6 +721,7 @@
   },
   {
     "pl": "bądź prawdziwym sobą",
+    "display": "be your real self",
     "en": [
       "be your real self"
     ],
@@ -638,6 +729,7 @@
   },
   {
     "pl": "buduj relacje",
+    "display": "build rapport",
     "en": [
       "build rapport"
     ],
@@ -645,6 +737,7 @@
   },
   {
     "pl": "skorzystać z czegoś",
+    "display": "capitalise on sth",
     "en": [
       "capitalise on sth"
     ],
@@ -652,6 +745,7 @@
   },
   {
     "pl": "tożsamość kulturowa",
+    "display": "cultural identity",
     "en": [
       "cultural identity"
     ],
@@ -659,6 +753,7 @@
   },
   {
     "pl": "wykorzystać swój potencjał",
+    "display": "fulfil your potential",
     "en": [
       "fulfil your potential"
     ],
@@ -666,6 +761,7 @@
   },
   {
     "pl": "mieć dobrą samokontrolę",
+    "display": "have strict self-control",
     "en": [
       "have strict self-control"
     ],
@@ -673,6 +769,7 @@
   },
   {
     "pl": "identyfikować się z",
+    "display": "identify with",
     "en": [
       "identify with"
     ],
@@ -680,6 +777,7 @@
   },
   {
     "pl": "wielokulturowy",
+    "display": "multicultural",
     "en": [
       "multicultural"
     ],
@@ -687,6 +785,7 @@
   },
   {
     "pl": "przekraczaj swoje granice",
+    "display": "push your boundaries",
     "en": [
       "push your boundaries"
     ],
@@ -694,6 +793,7 @@
   },
   {
     "pl": "poczucie własnej wartości",
+    "display": "self-esteem",
     "en": [
       "self-esteem"
     ],
@@ -701,6 +801,7 @@
   },
   {
     "pl": "poczucie przynależności",
+    "display": "sense of belonging",
     "en": [
       "sense of belonging"
     ],
@@ -708,6 +809,7 @@
   },
   {
     "pl": "wykazywać cechy przywódcze",
+    "display": "show leadership",
     "en": [
       "show leadership"
     ],
@@ -715,6 +817,7 @@
   },
   {
     "pl": "status społeczny",
+    "display": "social status",
     "en": [
       "social status"
     ],
@@ -722,6 +825,7 @@
   },
   {
     "pl": "lepszy ponad przeciętny",
+    "display": "superior",
     "en": [
       "superior"
     ],
@@ -729,6 +833,7 @@
   },
   {
     "pl": "myśl nieszablonowo",
+    "display": "think outside the box",
     "en": [
       "think outside the box"
     ],

@@ -37,7 +37,7 @@ function saveHardAll(obj){
   try{ localStorage.setItem(HARD_KEY, JSON.stringify(obj)); }catch(e){}
 }
 function subjectKey(){ return activeSubject ? (activeSubject.id || activeSubject.file) : ''; }
-function wordKey(w){ return w.pl+'|'+answersOf(w)[0]; }
+function wordKey(w){ return w.pl+'|'+displayOf(w); }
 
 // Trudne słówka zapisane w starym formacie (pl|en jako tekst) -> nowy klucz
 function migrateHard(){
@@ -80,10 +80,14 @@ function shuffle(arr){
   return a;
 }
 
-// Pole "en" to tablica wszystkich poprawnych wersji odpowiedzi.
-// (stary format - pojedynczy tekst - też działa)
+// Pole "en" to tablica WSZYSTKICH odpowiedzi, które program uzna za poprawne
+// (każda osobno). Pole "display" to tekst pokazywany po odpowiedzi.
+// (stary format - "en" jako pojedynczy tekst - też działa)
 function answersOf(w){
   return Array.isArray(w.en) ? w.en : [w.en];
+}
+function displayOf(w){
+  return w.display!=null ? w.display : answersOf(w).join(' / ');
 }
 
 // Normalizuje tekst: wielkość liter, a przecinki, ukośniki i spacje
@@ -105,12 +109,9 @@ function acceptableAnswers(w){
 function escHtml(s){
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
-// Poprawna odpowiedź do wyświetlenia: pierwsza wersja + pozostałe
+// Tekst wyświetlany po odpowiedzi (pole "display")
 function answerHtml(w){
-  var list=answersOf(w);
-  var html='<b>'+escHtml(list[0])+'</b>';
-  if(list.length>1) html+=' <span style="font-weight:400;opacity:.8">(też: '+list.slice(1).map(escHtml).join('; ')+')</span>';
-  return html;
+  return '<b>'+escHtml(displayOf(w))+'</b>';
 }
 
 function showScreen(id){

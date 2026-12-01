@@ -1,14 +1,16 @@
 [
   {
     "pl": "być na wakacjach/jechać na wakacje",
+    "display": "be/go on holiday",
     "en": [
-      "be/go on holiday",
-      "be on holiday/go on holiday"
+      "be on holiday",
+      "go on holiday"
     ],
     "cat": "Wakacje"
   },
   {
     "pl": "plaża",
+    "display": "beach",
     "en": [
       "beach"
     ],
@@ -16,6 +18,7 @@
   },
   {
     "pl": "kamienista plaża",
+    "display": "pebble beach",
     "en": [
       "pebble beach"
     ],
@@ -23,6 +26,7 @@
   },
   {
     "pl": "piaszczysta plaża",
+    "display": "sandy beach",
     "en": [
       "sandy beach"
     ],
@@ -30,6 +34,7 @@
   },
   {
     "pl": "krótkie wakacje w mieście",
+    "display": "city break",
     "en": [
       "city break"
     ],
@@ -37,6 +42,7 @@
   },
   {
     "pl": "rejs wycieczkowy",
+    "display": "cruise",
     "en": [
       "cruise"
     ],
@@ -44,6 +50,7 @@
   },
   {
     "pl": "jedzenie",
+    "display": "food",
     "en": [
       "food"
     ],
@@ -51,6 +58,7 @@
   },
   {
     "pl": "pyszne jedzenie",
+    "display": "delicious food",
     "en": [
       "delicious food"
     ],
@@ -58,6 +66,7 @@
   },
   {
     "pl": "smaczne jedzenie",
+    "display": "tasty food",
     "en": [
       "tasty food"
     ],
@@ -65,6 +74,7 @@
   },
   {
     "pl": "jechać",
+    "display": "go",
     "en": [
       "go"
     ],
@@ -72,6 +82,7 @@
   },
   {
     "pl": "jechać z plecakiem",
+    "display": "go backpacking",
     "en": [
       "go backpacking"
     ],
@@ -79,6 +90,7 @@
   },
   {
     "pl": "podróżować autostopem",
+    "display": "go hitchhiking",
     "en": [
       "go hitchhiking"
     ],
@@ -86,6 +98,7 @@
   },
   {
     "pl": "jechać na kajaki",
+    "display": "go kayaking",
     "en": [
       "go kayaking"
     ],
@@ -93,6 +106,7 @@
   },
   {
     "pl": "jeździć quadem",
+    "display": "go quad biking",
     "en": [
       "go quad biking"
     ],
@@ -100,6 +114,7 @@
   },
   {
     "pl": "zwiedzać",
+    "display": "go sightseeing",
     "en": [
       "go sightseeing"
     ],
@@ -107,6 +122,7 @@
   },
   {
     "pl": "nurkować z rurką do oddychania",
+    "display": "go snorkelling",
     "en": [
       "go snorkelling"
     ],
@@ -114,6 +130,7 @@
   },
   {
     "pl": "pływać",
+    "display": "go swimming",
     "en": [
       "go swimming"
     ],
@@ -121,6 +138,7 @@
   },
   {
     "pl": "wędrować",
+    "display": "go trekking",
     "en": [
       "go trekking"
     ],
@@ -128,6 +146,7 @@
   },
   {
     "pl": "piesza wędrówka, wędrować",
+    "display": "hike",
     "en": [
       "hike"
     ],
@@ -135,6 +154,7 @@
   },
   {
     "pl": "wakacje",
+    "display": "holiday",
     "en": [
       "holiday"
     ],
@@ -142,6 +162,7 @@
   },
   {
     "pl": "wakacje z zorganizowanymi zajęciami",
+    "display": "activity holiday",
     "en": [
       "activity holiday"
     ],
@@ -149,6 +170,7 @@
   },
   {
     "pl": "wakacje na plaży",
+    "display": "beach holiday",
     "en": [
       "beach holiday"
     ],
@@ -156,6 +178,7 @@
   },
   {
     "pl": "wakacje pod namiotem",
+    "display": "camping holiday",
     "en": [
       "camping holiday"
     ],
@@ -163,6 +186,7 @@
   },
   {
     "pl": "wczasy zorganizowane",
+    "display": "package holiday",
     "en": [
       "package holiday"
     ],
@@ -170,6 +194,7 @@
   },
   {
     "pl": "hotel",
+    "display": "hotel",
     "en": [
       "hotel"
     ],
@@ -177,6 +202,7 @@
   },
   {
     "pl": "rodzinny hotel",
+    "display": "family-run hotel",
     "en": [
       "family-run hotel"
     ],
@@ -184,6 +210,7 @@
   },
   {
     "pl": "luksusowy hotel",
+    "display": "luxury hotel",
     "en": [
       "luxury hotel"
     ],
@@ -191,6 +218,7 @@
   },
   {
     "pl": "safari",
+    "display": "safari",
     "en": [
       "safari"
     ],
@@ -198,6 +226,7 @@
   },
   {
     "pl": "rozbijać obóz",
+    "display": "set up camp",
     "en": [
       "set up camp"
     ],
@@ -205,6 +234,7 @@
   },
   {
     "pl": "spać w namiocie",
+    "display": "sleep in a tent",
     "en": [
       "sleep in a tent"
     ],
@@ -212,6 +242,7 @@
   },
   {
     "pl": "opalać się",
+    "display": "sunbathe",
     "en": [
       "sunbathe"
     ],
@@ -219,6 +250,7 @@
   },
   {
     "pl": "robić zdjęcia",
+    "display": "take photos",
     "en": [
       "take photos"
     ],
@@ -226,6 +258,7 @@
   },
   {
     "pl": "widok",
+    "display": "view",
     "en": [
       "view"
     ],
@@ -233,6 +266,7 @@
   },
   {
     "pl": "zapierający dech widok",
+    "display": "breathtaking view",
     "en": [
       "breathtaking view"
     ],
@@ -240,6 +274,7 @@
   },
   {
     "pl": "wspaniały widok",
+    "display": "magnificent view",
     "en": [
       "magnificent view"
     ],
@@ -247,6 +282,7 @@
   },
   {
     "pl": "widok na morze",
+    "display": "sea view",
     "en": [
       "sea view"
     ],
@@ -254,6 +290,7 @@
   },
   {
     "pl": "obserwować dziką przyrodę",
+    "display": "watch the wildlife",
     "en": [
       "watch the wildlife"
     ],
@@ -261,6 +298,7 @@
   },
   {
     "pl": "pogoda",
+    "display": "weather",
     "en": [
       "weather"
     ],
@@ -268,6 +306,7 @@
   },
   {
     "pl": "ładna, bezdeszczowa pogoda",
+    "display": "fine weather",
     "en": [
       "fine weather"
     ],
@@ -275,6 +314,7 @@
   },
   {
     "pl": "słoneczna pogoda",
+    "display": "sunny weather",
     "en": [
       "sunny weather"
     ],
@@ -282,6 +322,7 @@
   },
   {
     "pl": "zakwaterowanie",
+    "display": "accommodation",
     "en": [
       "accommodation"
     ],
@@ -289,6 +330,7 @@
   },
   {
     "pl": "pokoje ze śniadaniem",
+    "display": "bed and breakfast (B&B)",
     "en": [
       "bed and breakfast",
       "B&B"
@@ -297,6 +339,7 @@
   },
   {
     "pl": "pole kempingowe",
+    "display": "campsite",
     "en": [
       "campsite"
     ],
@@ -304,6 +347,7 @@
   },
   {
     "pl": "na polu kempingowym",
+    "display": "at the campsite",
     "en": [
       "at the campsite"
     ],
@@ -311,6 +355,7 @@
   },
   {
     "pl": "przyczepa kempingowa",
+    "display": "caravan",
     "en": [
       "caravan"
     ],
@@ -318,6 +363,7 @@
   },
   {
     "pl": "domek letniskowy",
+    "display": "chalet",
     "en": [
       "chalet"
     ],
@@ -325,6 +371,7 @@
   },
   {
     "pl": "hotel pięciogwiazdkowy",
+    "display": "five-star hotel",
     "en": [
       "five-star hotel"
     ],
@@ -332,6 +379,7 @@
   },
   {
     "pl": "pensjonat",
+    "display": "guest house",
     "en": [
       "guest house"
     ],
@@ -339,6 +387,7 @@
   },
   {
     "pl": "mieszkanie z wyżywieniem we własnym zakresie",
+    "display": "self-catering apartment",
     "en": [
       "self-catering apartment"
     ],
@@ -346,6 +395,7 @@
   },
   {
     "pl": "namiot",
+    "display": "tent",
     "en": [
       "tent"
     ],
@@ -353,6 +403,7 @@
   },
   {
     "pl": "letni dom do wynajęcia",
+    "display": "villa",
     "en": [
       "villa"
     ],
@@ -360,6 +411,7 @@
   },
   {
     "pl": "schronisko młodzieżowe",
+    "display": "youth hostel",
     "en": [
       "youth hostel"
     ],
@@ -367,6 +419,7 @@
   },
   {
     "pl": "klimatyzacja",
+    "display": "air conditioning",
     "en": [
       "air conditioning"
     ],
@@ -374,6 +427,7 @@
   },
   {
     "pl": "rezerwować pokój",
+    "display": "book a room",
     "en": [
       "book a room"
     ],
@@ -381,6 +435,7 @@
   },
   {
     "pl": "zameldować się w hotelu",
+    "display": "check in",
     "en": [
       "check in"
     ],
@@ -388,6 +443,7 @@
   },
   {
     "pl": "wymeldować się z hotelu",
+    "display": "check out",
     "en": [
       "check out"
     ],
@@ -395,6 +451,7 @@
   },
   {
     "pl": "pokój z łazienką",
+    "display": "en-suite bathroom",
     "en": [
       "en-suite bathroom"
     ],
@@ -402,6 +459,7 @@
   },
   {
     "pl": "śniadanie w cenie",
+    "display": "including breakfast",
     "en": [
       "including breakfast"
     ],
@@ -409,6 +467,7 @@
   },
   {
     "pl": "recepcja",
+    "display": "reception",
     "en": [
       "reception"
     ],
@@ -416,6 +475,7 @@
   },
   {
     "pl": "pokój",
+    "display": "room",
     "en": [
       "room"
     ],
@@ -423,6 +483,7 @@
   },
   {
     "pl": "jedynka/pokój jednoosobowy",
+    "display": "single room",
     "en": [
       "single room"
     ],
@@ -430,6 +491,7 @@
   },
   {
     "pl": "dwuosobowy pokój",
+    "display": "double room",
     "en": [
       "double room"
     ],
@@ -437,6 +499,7 @@
   },
   {
     "pl": "pokój jednoosobowy",
+    "display": "single room",
     "en": [
       "single room"
     ],
@@ -444,6 +507,7 @@
   },
   {
     "pl": "pokój dwuosobowy z dwoma łóżkami",
+    "display": "twin room",
     "en": [
       "twin room"
     ],
@@ -451,6 +515,7 @@
   },
   {
     "pl": "obsługa pokoju",
+    "display": "room service",
     "en": [
       "room service"
     ],
@@ -458,6 +523,7 @@
   },
   {
     "pl": "zatrzymać się w hotelu",
+    "display": "stay at a hotel",
     "en": [
       "stay at a hotel"
     ],
@@ -465,6 +531,7 @@
   },
   {
     "pl": "basen",
+    "display": "swimming pool",
     "en": [
       "swimming pool"
     ],
@@ -472,6 +539,7 @@
   },
   {
     "pl": "wolny pokój",
+    "display": "vacancy",
     "en": [
       "vacancy"
     ],
@@ -479,6 +547,7 @@
   },
   {
     "pl": "internet bezprzewodowy",
+    "display": "Wi-Fi",
     "en": [
       "Wi-Fi"
     ],
@@ -486,6 +555,7 @@
   },
   {
     "pl": "lotnisko",
+    "display": "airport",
     "en": [
       "airport"
     ],
@@ -493,6 +563,7 @@
   },
   {
     "pl": "przyjazd, przylot",
+    "display": "arrival",
     "en": [
       "arrival"
     ],
@@ -500,6 +571,7 @@
   },
   {
     "pl": "przyjeżdżać, przybywać",
+    "display": "arrive",
     "en": [
       "arrive"
     ],
@@ -507,6 +579,7 @@
   },
   {
     "pl": "przyjechać na lotnisko",
+    "display": "arrive at the airport",
     "en": [
       "arrive at the airport"
     ],
@@ -514,6 +587,7 @@
   },
   {
     "pl": "przyjechać na dworzec autobusowy",
+    "display": "arrive at the bus station",
     "en": [
       "arrive at the bus station"
     ],
@@ -521,6 +595,7 @@
   },
   {
     "pl": "przyjechać do Londynu",
+    "display": "arrive in London",
     "en": [
       "arrive in London"
     ],
@@ -528,6 +603,7 @@
   },
   {
     "pl": "rower",
+    "display": "bicycle/bike",
     "en": [
       "bicycle",
       "bike"
@@ -536,6 +612,7 @@
   },
   {
     "pl": "karta pokładowa",
+    "display": "boarding pass",
     "en": [
       "boarding pass"
     ],
@@ -543,6 +620,7 @@
   },
   {
     "pl": "przesiadać się (z pociągu na pociąg)",
+    "display": "change (trains)",
     "en": [
       "change",
       "change trains"
@@ -551,6 +629,7 @@
   },
   {
     "pl": "samochód",
+    "display": "car",
     "en": [
       "car"
     ],
@@ -558,6 +637,7 @@
   },
   {
     "pl": "odjeżdżać z, wyruszać z",
+    "display": "depart from",
     "en": [
       "depart from"
     ],
@@ -565,6 +645,7 @@
   },
   {
     "pl": "odjazd, odlot",
+    "display": "departure",
     "en": [
       "departure"
     ],
@@ -572,6 +653,7 @@
   },
   {
     "pl": "zepsuć się, kierować",
+    "display": "drive",
     "en": [
       "drive"
     ],
@@ -579,6 +661,7 @@
   },
   {
     "pl": "prowadzić samochód",
+    "display": "drive a car",
     "en": [
       "drive a car"
     ],
@@ -586,14 +669,16 @@
   },
   {
     "pl": "prowadzić autokar/mikrobus",
+    "display": "drive a coach/a minibus",
     "en": [
-      "drive a coach/a minibus",
-      "drive a coach/minibus"
+      "drive a coach",
+      "drive a minibus"
     ],
     "cat": "Podróżowanie i transport"
   },
   {
     "pl": "prowadzić ciężarówkę",
+    "display": "drive a lorry",
     "en": [
       "drive a lorry"
     ],
@@ -601,6 +686,7 @@
   },
   {
     "pl": "kierowca",
+    "display": "driver",
     "en": [
       "driver"
     ],
@@ -608,6 +694,7 @@
   },
   {
     "pl": "opłata za przejazd",
+    "display": "fare",
     "en": [
       "fare"
     ],
@@ -615,6 +702,7 @@
   },
   {
     "pl": "prom",
+    "display": "ferry",
     "en": [
       "ferry"
     ],
@@ -622,6 +710,7 @@
   },
   {
     "pl": "lecieć",
+    "display": "fly",
     "en": [
       "fly"
     ],
@@ -629,6 +718,7 @@
   },
   {
     "pl": "lecieć samolotem",
+    "display": "fly an aeroplane/an aircraft",
     "en": [
       "fly an aeroplane",
       "fly an aircraft"
@@ -637,6 +727,7 @@
   },
   {
     "pl": "lecieć na pokładzie samolotu",
+    "display": "fly on an aeroplane",
     "en": [
       "fly on an aeroplane"
     ],
@@ -644,6 +735,7 @@
   },
   {
     "pl": "wysiadać z samolotu",
+    "display": "get off the plane",
     "en": [
       "get off the plane"
     ],
@@ -651,6 +743,7 @@
   },
   {
     "pl": "wsiadać na pokład samolotu",
+    "display": "get on the plane",
     "en": [
       "get on the plane"
     ],
@@ -658,6 +751,7 @@
   },
   {
     "pl": "podróżować",
+    "display": "go/travel",
     "en": [
       "go",
       "travel"
@@ -666,6 +760,7 @@
   },
   {
     "pl": "płynąć łodzią",
+    "display": "go by boat",
     "en": [
       "go by boat"
     ],
@@ -673,6 +768,7 @@
   },
   {
     "pl": "jechać autobusem",
+    "display": "go by bus",
     "en": [
       "go by bus"
     ],
@@ -680,6 +776,7 @@
   },
   {
     "pl": "jechać samolotem",
+    "display": "go by plane",
     "en": [
       "go by plane"
     ],
@@ -687,6 +784,7 @@
   },
   {
     "pl": "podróżować koleją/pociągiem",
+    "display": "go by rail/train",
     "en": [
       "go by rail",
       "go by train"
@@ -695,6 +793,7 @@
   },
   {
     "pl": "podróżować drogą morską",
+    "display": "go by sea",
     "en": [
       "go by sea"
     ],
@@ -702,6 +801,7 @@
   },
   {
     "pl": "jechać",
+    "display": "go",
     "en": [
       "go"
     ],
@@ -709,6 +809,7 @@
   },
   {
     "pl": "jechać na przejażdżkę",
+    "display": "go for a ride",
     "en": [
       "go for a ride"
     ],
@@ -716,6 +817,7 @@
   },
   {
     "pl": "wyruszyć w rejs",
+    "display": "go on a cruise",
     "en": [
       "go on a cruise"
     ],
@@ -723,6 +825,7 @@
   },
   {
     "pl": "iść na wycieczkę",
+    "display": "go on an excursion",
     "en": [
       "go on an excursion"
     ],
@@ -730,6 +833,7 @@
   },
   {
     "pl": "iść pieszo",
+    "display": "go on foot",
     "en": [
       "go on foot"
     ],
@@ -737,6 +841,7 @@
   },
   {
     "pl": "bagaż",
+    "display": "luggage",
     "en": [
       "luggage"
     ],
@@ -744,6 +849,7 @@
   },
   {
     "pl": "podręczny bagaż",
+    "display": "hand luggage",
     "en": [
       "hand luggage"
     ],
@@ -751,6 +857,7 @@
   },
   {
     "pl": "środek transportu",
+    "display": "means of transport",
     "en": [
       "means of transport"
     ],
@@ -758,6 +865,7 @@
   },
   {
     "pl": "spóźnić się",
+    "display": "miss",
     "en": [
       "miss"
     ],
@@ -765,13 +873,16 @@
   },
   {
     "pl": "spóźnić się na pociąg/autobus",
+    "display": "miss the train/bus",
     "en": [
-      "miss the train/bus"
+      "miss the train",
+      "miss the bus"
     ],
     "cat": "Podróżowanie i transport"
   },
   {
     "pl": "spóźnić się na samolot",
+    "display": "miss the flight/plane",
     "en": [
       "miss the flight",
       "miss the plane"
@@ -780,6 +891,7 @@
   },
   {
     "pl": "pasażer/pasażerka",
+    "display": "passenger",
     "en": [
       "passenger"
     ],
@@ -787,6 +899,7 @@
   },
   {
     "pl": "paszport",
+    "display": "passport",
     "en": [
       "passport"
     ],
@@ -794,6 +907,7 @@
   },
   {
     "pl": "pilot",
+    "display": "pilot",
     "en": [
       "pilot"
     ],
@@ -801,6 +915,7 @@
   },
   {
     "pl": "peron",
+    "display": "platform",
     "en": [
       "platform"
     ],
@@ -808,6 +923,7 @@
   },
   {
     "pl": "jeździć",
+    "display": "ride",
     "en": [
       "ride"
     ],
@@ -815,14 +931,16 @@
   },
   {
     "pl": "jeździć na rowerze/motocyklem",
+    "display": "ride a bike/a motorbike",
     "en": [
-      "ride a bike/a motorbike",
-      "ride a bike/motorbike"
+      "ride a bike",
+      "ride a motorbike"
     ],
     "cat": "Podróżowanie i transport"
   },
   {
     "pl": "jeździć na wielbłądzie",
+    "display": "ride a camel",
     "en": [
       "ride a camel"
     ],
@@ -830,6 +948,7 @@
   },
   {
     "pl": "jeździć konno",
+    "display": "ride a horse",
     "en": [
       "ride a horse"
     ],
@@ -837,6 +956,7 @@
   },
   {
     "pl": "plecak",
+    "display": "rucksack/backpack",
     "en": [
       "rucksack",
       "backpack"
@@ -845,6 +965,7 @@
   },
   {
     "pl": "stacja, dworzec",
+    "display": "station",
     "en": [
       "station"
     ],
@@ -852,6 +973,7 @@
   },
   {
     "pl": "walizka",
+    "display": "suitcase",
     "en": [
       "suitcase"
     ],
@@ -859,6 +981,7 @@
   },
   {
     "pl": "postój taksówek",
+    "display": "taxi rank",
     "en": [
       "taxi rank"
     ],
@@ -866,6 +989,7 @@
   },
   {
     "pl": "bilet",
+    "display": "ticket",
     "en": [
       "ticket"
     ],
@@ -873,6 +997,7 @@
   },
   {
     "pl": "bilet w jedną stronę",
+    "display": "single ticket",
     "en": [
       "single ticket"
     ],
@@ -880,6 +1005,7 @@
   },
   {
     "pl": "bilet w obie strony",
+    "display": "return ticket",
     "en": [
       "return ticket"
     ],
@@ -887,6 +1013,7 @@
   },
   {
     "pl": "kasa biletowa",
+    "display": "ticket office",
     "en": [
       "ticket office"
     ],
@@ -894,6 +1021,7 @@
   },
   {
     "pl": "rozkład jazdy, lotów",
+    "display": "timetable",
     "en": [
       "timetable"
     ],
@@ -901,6 +1029,7 @@
   },
   {
     "pl": "przewodnik/przewodniczka",
+    "display": "tourist guide",
     "en": [
       "tourist guide"
     ],
@@ -908,6 +1037,7 @@
   },
   {
     "pl": "ruch uliczny",
+    "display": "traffic",
     "en": [
       "traffic"
     ],
@@ -915,6 +1045,7 @@
   },
   {
     "pl": "podróżować",
+    "display": "travel",
     "en": [
       "travel"
     ],
@@ -922,6 +1053,7 @@
   },
   {
     "pl": "podróżować po Polsce",
+    "display": "travel across Poland",
     "en": [
       "travel across Poland"
     ],
@@ -929,6 +1061,7 @@
   },
   {
     "pl": "podróżować dookoła świata",
+    "display": "travel around the world",
     "en": [
       "travel around the world"
     ],
@@ -936,6 +1069,7 @@
   },
   {
     "pl": "metro",
+    "display": "underground",
     "en": [
       "underground"
     ],
@@ -943,6 +1077,7 @@
   },
   {
     "pl": "furgonetka",
+    "display": "van",
     "en": [
       "van"
     ],
@@ -950,6 +1085,7 @@
   },
   {
     "pl": "pojazd",
+    "display": "vehicle",
     "en": [
       "vehicle"
     ],
@@ -957,6 +1093,7 @@
   },
   {
     "pl": "zostać potrąconym",
+    "display": "be knocked down",
     "en": [
       "be knocked down"
     ],
@@ -964,6 +1101,7 @@
   },
   {
     "pl": "mieć chorobę morską",
+    "display": "be seasick",
     "en": [
       "be seasick"
     ],
@@ -971,6 +1109,7 @@
   },
   {
     "pl": "zepsuć się",
+    "display": "break down",
     "en": [
       "break down"
     ],
@@ -978,6 +1117,7 @@
   },
   {
     "pl": "odwołać lot",
+    "display": "cancel a flight",
     "en": [
       "cancel a flight"
     ],
@@ -985,6 +1125,7 @@
   },
   {
     "pl": "odwołanie (lotu)",
+    "display": "cancellation",
     "en": [
       "cancellation"
     ],
@@ -992,6 +1133,7 @@
   },
   {
     "pl": "wypadek samochodowy",
+    "display": "car crash",
     "en": [
       "car crash"
     ],
@@ -999,6 +1141,7 @@
   },
   {
     "pl": "wypadek samolotowy",
+    "display": "plane crash",
     "en": [
       "plane crash"
     ],
@@ -1006,6 +1149,7 @@
   },
   {
     "pl": "wypadek kolejowy",
+    "display": "train crash",
     "en": [
       "train crash"
     ],
@@ -1013,6 +1157,7 @@
   },
   {
     "pl": "awaryjne lądowanie",
+    "display": "crash landing",
     "en": [
       "crash landing"
     ],
@@ -1020,6 +1165,7 @@
   },
   {
     "pl": "opóźniony",
+    "display": "delayed",
     "en": [
       "delayed"
     ],
@@ -1027,6 +1173,7 @@
   },
   {
     "pl": "podwójnie zarezerwowany",
+    "display": "double-booked",
     "en": [
       "double-booked"
     ],
@@ -1034,6 +1181,7 @@
   },
   {
     "pl": "spaść z roweru",
+    "display": "fall off a bike",
     "en": [
       "fall off a bike"
     ],
@@ -1041,6 +1189,7 @@
   },
   {
     "pl": "zatrucie pokarmowe",
+    "display": "food poisoning",
     "en": [
       "food poisoning"
     ],
@@ -1048,6 +1197,7 @@
   },
   {
     "pl": "zgubić się",
+    "display": "get lost",
     "en": [
       "get lost"
     ],
@@ -1055,6 +1205,7 @@
   },
   {
     "pl": "mieć problemy techniczne",
+    "display": "have technical problems",
     "en": [
       "have technical problems"
     ],
@@ -1062,6 +1213,7 @@
   },
   {
     "pl": "stracić kontrolę nad pojazdem",
+    "display": "lose control of a vehicle",
     "en": [
       "lose control of a vehicle"
     ],
@@ -1069,6 +1221,7 @@
   },
   {
     "pl": "tonąć",
+    "display": "sink",
     "en": [
       "sink"
     ],
@@ -1076,6 +1229,7 @@
   },
   {
     "pl": "gwałtownie zjechać z drogi",
+    "display": "swerve across the road",
     "en": [
       "swerve across the road"
     ],
@@ -1083,6 +1237,7 @@
   },
   {
     "pl": "korek",
+    "display": "traffic jam",
     "en": [
       "traffic jam"
     ],
@@ -1090,6 +1245,7 @@
   },
   {
     "pl": "gardziel, wąwóz",
+    "display": "gorge",
     "en": [
       "gorge"
     ],
@@ -1097,6 +1253,7 @@
   },
   {
     "pl": "gość (hotelowy)",
+    "display": "guest",
     "en": [
       "guest"
     ],
@@ -1104,6 +1261,7 @@
   },
   {
     "pl": "najlepsze wydarzenie",
+    "display": "highlight",
     "en": [
       "highlight"
     ],
@@ -1111,6 +1269,7 @@
   },
   {
     "pl": "podróż z jednego miejsca do drugiego",
+    "display": "journey",
     "en": [
       "journey"
     ],
@@ -1118,6 +1277,7 @@
   },
   {
     "pl": "lądować (o samolocie)",
+    "display": "land",
     "en": [
       "land"
     ],
@@ -1125,6 +1285,7 @@
   },
   {
     "pl": "zgubić",
+    "display": "lose",
     "en": [
       "lose"
     ],
@@ -1132,6 +1293,7 @@
   },
   {
     "pl": "wspomnienie",
+    "display": "memory",
     "en": [
       "memory"
     ],
@@ -1139,6 +1301,7 @@
   },
   {
     "pl": "niezamieszkane obszary Australii",
+    "display": "outback",
     "en": [
       "outback"
     ],
@@ -1146,6 +1309,7 @@
   },
   {
     "pl": "odprowadzać kogoś",
+    "display": "see sb off",
     "en": [
       "see sb off"
     ],
@@ -1153,6 +1317,7 @@
   },
   {
     "pl": "pamiątka",
+    "display": "souvenir",
     "en": [
       "souvenir"
     ],
@@ -1160,6 +1325,7 @@
   },
   {
     "pl": "startować (o samolocie)",
+    "display": "take off",
     "en": [
       "take off"
     ],
@@ -1167,6 +1333,7 @@
   },
   {
     "pl": "podróż (ogólnie)",
+    "display": "travel",
     "en": [
       "travel"
     ],
@@ -1174,6 +1341,7 @@
   },
   {
     "pl": "podróż zagraniczna",
+    "display": "foreign travel",
     "en": [
       "foreign travel"
     ],
@@ -1181,6 +1349,7 @@
   },
   {
     "pl": "wycieczka, krótka lub dłuższa podróż",
+    "display": "trip",
     "en": [
       "trip"
     ],
@@ -1188,6 +1357,7 @@
   },
   {
     "pl": "wycieczka do Pragi",
+    "display": "a trip to Prague",
     "en": [
       "a trip to Prague"
     ],
@@ -1195,6 +1365,7 @@
   },
   {
     "pl": "zwiedzający, gość",
+    "display": "visitor",
     "en": [
       "visitor"
     ],
@@ -1202,6 +1373,7 @@
   },
   {
     "pl": "długa podróż morska lub kosmiczna",
+    "display": "voyage",
     "en": [
       "voyage"
     ],
@@ -1209,6 +1381,7 @@
   },
   {
     "pl": "przynosić korzyści",
+    "display": "bring benefits",
     "en": [
       "bring benefits"
     ],
@@ -1216,6 +1389,7 @@
   },
   {
     "pl": "broszura",
+    "display": "brochure",
     "en": [
       "brochure"
     ],
@@ -1223,6 +1397,7 @@
   },
   {
     "pl": "zatłoczone plaże",
+    "display": "crowded beaches",
     "en": [
       "crowded beaches"
     ],
@@ -1230,6 +1405,7 @@
   },
   {
     "pl": "miejscowość wczasowa",
+    "display": "holiday resort",
     "en": [
       "holiday resort"
     ],
@@ -1237,6 +1413,7 @@
   },
   {
     "pl": "zostawiać śmieci",
+    "display": "leave litter",
     "en": [
       "leave litter"
     ],
@@ -1244,6 +1421,7 @@
   },
   {
     "pl": "negatywny wpływ",
+    "display": "negative impact",
     "en": [
       "negative impact"
     ],
@@ -1251,6 +1429,7 @@
   },
   {
     "pl": "zanieczyszczenie",
+    "display": "pollution",
     "en": [
       "pollution"
     ],
@@ -1258,6 +1437,7 @@
   },
   {
     "pl": "źródło dochodu",
+    "display": "source of income",
     "en": [
       "source of income"
     ],
@@ -1265,6 +1445,7 @@
   },
   {
     "pl": "turystyka",
+    "display": "tourism",
     "en": [
       "tourism"
     ],
@@ -1272,6 +1453,7 @@
   },
   {
     "pl": "zaleta, plus",
+    "display": "upside",
     "en": [
       "upside"
     ],
@@ -1279,6 +1461,7 @@
   },
   {
     "pl": "wzdłuż",
+    "display": "along",
     "en": [
       "along"
     ],
@@ -1286,6 +1469,7 @@
   },
   {
     "pl": "wzdłuż brzegu rzeki",
+    "display": "along the river bank",
     "en": [
       "along the river bank"
     ],
@@ -1293,6 +1477,7 @@
   },
   {
     "pl": "dookoła",
+    "display": "around",
     "en": [
       "around"
     ],
@@ -1300,6 +1485,7 @@
   },
   {
     "pl": "dookoła świata",
+    "display": "around the world",
     "en": [
       "around the world"
     ],
@@ -1307,6 +1493,7 @@
   },
   {
     "pl": "na, w",
+    "display": "at",
     "en": [
       "at"
     ],
@@ -1314,6 +1501,7 @@
   },
   {
     "pl": "na biegunie południowym",
+    "display": "at the South Pole",
     "en": [
       "at the South Pole"
     ],
@@ -1321,6 +1509,7 @@
   },
   {
     "pl": "przez",
+    "display": "across",
     "en": [
       "across"
     ],
@@ -1328,6 +1517,7 @@
   },
   {
     "pl": "przekroczyć linię mety",
+    "display": "come across the finishing line",
     "en": [
       "come across the finishing line"
     ],
@@ -1335,14 +1525,16 @@
   },
   {
     "pl": "z (Londynu) do (Szkocji)",
+    "display": "from (London) to (Scotland)",
     "en": [
       "from London to Scotland",
-      "from (London) to (Scotland)"
+      "from to"
     ],
     "cat": "Wyrażenia z przyimkami"
   },
   {
     "pl": "ostatecznie, w końcu",
+    "display": "in the end",
     "en": [
       "in the end"
     ],
@@ -1350,6 +1542,7 @@
   },
   {
     "pl": "na południu",
+    "display": "in the south",
     "en": [
       "in the south"
     ],
@@ -1357,6 +1550,7 @@
   },
   {
     "pl": "w tym samym czasie",
+    "display": "in time for",
     "en": [
       "in time for"
     ],
@@ -1364,6 +1558,7 @@
   },
   {
     "pl": "za dwa lata",
+    "display": "in two years",
     "en": [
       "in two years"
     ],
@@ -1371,6 +1566,7 @@
   },
   {
     "pl": "o czasie, punktualnie",
+    "display": "on time",
     "en": [
       "on time"
     ],
@@ -1378,6 +1574,7 @@
   },
   {
     "pl": "przez tunel",
+    "display": "through the tunnel",
     "en": [
       "through the tunnel"
     ],
@@ -1385,6 +1582,7 @@
   },
   {
     "pl": "w kierunku, w stronę",
+    "display": "towards",
     "en": [
       "towards"
     ],
@@ -1392,17 +1590,19 @@
   },
   {
     "pl": "podejść/zbliżyć się do kogoś/czegoś",
+    "display": "come towards sb/sth",
     "en": [
-      "come towards sb/sth",
-      "come towards somebody/something",
+      "come towards",
       "come towards sb",
       "come towards sth",
-      "come towards"
+      "come towards somebody",
+      "come towards something"
     ],
     "cat": "Wyrażenia z przyimkami"
   },
   {
     "pl": "zachorować, zapaść na jakąś chorobę",
+    "display": "come down with",
     "en": [
       "come down with"
     ],
@@ -1410,6 +1610,7 @@
   },
   {
     "pl": "wpaść na pomysł, znaleźć rozwiązanie",
+    "display": "come up with",
     "en": [
       "come up with"
     ],
@@ -1417,6 +1618,7 @@
   },
   {
     "pl": "zgadzać się z kimś/czymś",
+    "display": "go along with",
     "en": [
       "go along with"
     ],
@@ -1424,6 +1626,7 @@
   },
   {
     "pl": "znosić coś, tolerować",
+    "display": "put up with",
     "en": [
       "put up with"
     ],
@@ -1431,6 +1634,7 @@
   },
   {
     "pl": "wyczerpać się, zabraknąć",
+    "display": "run out of",
     "en": [
       "run out of"
     ],

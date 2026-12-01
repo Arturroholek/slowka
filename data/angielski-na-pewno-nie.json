@@ -1,6 +1,7 @@
 [
   {
     "pl": "na pewno nie",
+    "display": "certainly not",
     "en": [
       "certainly not"
     ],
@@ -8,13 +9,16 @@
   },
   {
     "pl": "najlepsza pora dnia/roku",
+    "display": "the best time of day/year",
     "en": [
-      "the best time of day/year"
+      "the best time of day",
+      "the best time of year"
     ],
     "cat": "Powrót do starego domu"
   },
   {
     "pl": "zimowe słońce",
+    "display": "the winter sun",
     "en": [
       "the winter sun"
     ],
@@ -22,6 +26,7 @@
   },
   {
     "pl": "było nisko na niebie",
+    "display": "was low in the sky",
     "en": [
       "was low in the sky"
     ],
@@ -29,6 +34,7 @@
   },
   {
     "pl": "jasne srebrne światło",
+    "display": "bright silver light",
     "en": [
       "bright silver light"
     ],
@@ -36,6 +42,7 @@
   },
   {
     "pl": "prawie zdecydował",
+    "display": "nearly decided",
     "en": [
       "nearly decided"
     ],
@@ -43,6 +50,7 @@
   },
   {
     "pl": "zapowiadano śnieg",
+    "display": "snow was forecast",
     "en": [
       "snow was forecast"
     ],
@@ -50,6 +58,7 @@
   },
   {
     "pl": "dużo bardziej niebezpieczna",
+    "display": "much more dangerous",
     "en": [
       "much more dangerous"
     ],
@@ -57,6 +66,7 @@
   },
   {
     "pl": "droga powrotna",
+    "display": "return journey",
     "en": [
       "return journey"
     ],
@@ -64,6 +74,7 @@
   },
   {
     "pl": "jednakże on obiecał",
+    "display": "however he promised",
     "en": [
       "however he promised"
     ],
@@ -71,6 +82,7 @@
   },
   {
     "pl": "łamanie obietnicy",
+    "display": "breaking a promise",
     "en": [
       "breaking a promise"
     ],
@@ -78,6 +90,7 @@
   },
   {
     "pl": "dom z dzieciństwa",
+    "display": "childhood home",
     "en": [
       "childhood home"
     ],
@@ -85,6 +98,7 @@
   },
   {
     "pl": "z powodów",
+    "display": "for reasons",
     "en": [
       "for reasons"
     ],
@@ -92,6 +106,7 @@
   },
   {
     "pl": "ona nie zdradziła",
+    "display": "she had not revealed",
     "en": [
       "she had not revealed"
     ],
@@ -99,6 +114,7 @@
   },
   {
     "pl": "prośba była niespodziewana",
+    "display": "the request was unexpected",
     "en": [
       "the request was unexpected"
     ],
@@ -106,6 +122,7 @@
   },
   {
     "pl": "ani jeden (z dwóch)",
+    "display": "neither",
     "en": [
       "neither"
     ],
@@ -113,6 +130,7 @@
   },
   {
     "pl": "przeprowadzili się do miasta",
+    "display": "moved to the city",
     "en": [
       "moved to the city"
     ],
@@ -120,6 +138,7 @@
   },
   {
     "pl": "opuścili stary domek",
+    "display": "left the old cottage",
     "en": [
       "left the old cottage"
     ],
@@ -127,6 +146,7 @@
   },
   {
     "pl": "mieszkać w nowoczesnym bloku",
+    "display": "live in a modern block of flats",
     "en": [
       "live in a modern block of flats"
     ],
@@ -134,6 +154,7 @@
   },
   {
     "pl": "choć, chociaż",
+    "display": "although",
     "en": [
       "although"
     ],
@@ -141,6 +162,7 @@
   },
   {
     "pl": "wszystko wyjaśnić",
+    "display": "explain everything",
     "en": [
       "explain everything"
     ],
@@ -148,6 +170,7 @@
   },
   {
     "pl": "nie był pewien",
+    "display": "he was not sure",
     "en": [
       "he was not sure"
     ],
@@ -155,6 +178,7 @@
   },
   {
     "pl": "stracili kontakt",
+    "display": "they lost touch",
     "en": [
       "they lost touch"
     ],
@@ -162,6 +186,7 @@
   },
   {
     "pl": "przed jego dawnym domem",
+    "display": "outside his old home",
     "en": [
       "outside his old home"
     ],
@@ -169,6 +194,7 @@
   },
   {
     "pl": "wokół zapadał wieczór",
+    "display": "evening closing around him",
     "en": [
       "evening closing around him"
     ],
@@ -176,6 +202,7 @@
   },
   {
     "pl": "rozklekotana brama",
+    "display": "rickety gate",
     "en": [
       "rickety gate"
     ],
@@ -183,6 +210,7 @@
   },
   {
     "pl": "prawie ukryty",
+    "display": "almost hidden",
     "en": [
       "almost hidden"
     ],
@@ -190,6 +218,7 @@
   },
   {
     "pl": "wysokie żywopłoty",
+    "display": "tall hedges",
     "en": [
       "tall hedges"
     ],
@@ -197,6 +226,7 @@
   },
   {
     "pl": "zazdrościł",
+    "display": "envied",
     "en": [
       "envied"
     ],
@@ -204,6 +234,7 @@
   },
   {
     "pl": "pokój z balkonem",
+    "display": "balcony room",
     "en": [
       "balcony room"
     ],
@@ -211,6 +242,7 @@
   },
   {
     "pl": "brzmiało rozsądnie",
+    "display": "seemed reasonable",
     "en": [
       "seemed reasonable"
     ],
@@ -218,6 +250,7 @@
   },
   {
     "pl": "reflektory oświetliły",
+    "display": "headlights lit up",
     "en": [
       "headlights lit up"
     ],
@@ -225,6 +258,7 @@
   },
   {
     "pl": "front domu",
+    "display": "front of the house",
     "en": [
       "front of the house"
     ],
@@ -232,6 +266,7 @@
   },
   {
     "pl": "nagle serce mu podskoczyło",
+    "display": "suddenly his heart jumped",
     "en": [
       "suddenly his heart jumped"
     ],
@@ -239,6 +274,7 @@
   },
   {
     "pl": "odruchowo się cofnął",
+    "display": "instinctively he moved back",
     "en": [
       "instinctively he moved back"
     ],
@@ -246,6 +282,7 @@
   },
   {
     "pl": "wpadł na kogoś",
+    "display": "bumped into someone",
     "en": [
       "bumped into someone"
     ],
@@ -253,6 +290,7 @@
   },
   {
     "pl": "wskazał na dach",
+    "display": "he pointed at the roof",
     "en": [
       "he pointed at the roof"
     ],
@@ -260,6 +298,7 @@
   },
   {
     "pl": "cienka smużka białego dymu",
+    "display": "thin breath of white smoke",
     "en": [
       "thin breath of white smoke"
     ],
@@ -267,6 +306,7 @@
   },
   {
     "pl": "zaskoczenie tą przeprowadzką",
+    "display": "surprise of the move",
     "en": [
       "surprise of the move"
     ],
@@ -274,6 +314,7 @@
   },
   {
     "pl": "otoczenie",
+    "display": "surroundings",
     "en": [
       "surroundings"
     ],
@@ -281,6 +322,7 @@
   },
   {
     "pl": "zmieniło się diametralnie",
+    "display": "had changed dramatically",
     "en": [
       "had changed dramatically"
     ],
@@ -288,6 +330,7 @@
   },
   {
     "pl": "plakaty piłkarskie",
+    "display": "football posters",
     "en": [
       "football posters"
     ],
@@ -295,6 +338,7 @@
   },
   {
     "pl": "używany abażur",
+    "display": "second-hand lampshade",
     "en": [
       "second-hand lampshade"
     ],
@@ -302,6 +346,7 @@
   },
   {
     "pl": "zarośnięty ogród",
+    "display": "overgrown garden",
     "en": [
       "overgrown garden"
     ],
@@ -309,6 +354,7 @@
   },
   {
     "pl": "przestronna, nowoczesna sypialnia",
+    "display": "spacious, modern bedroom",
     "en": [
       "spacious, modern bedroom"
     ],
@@ -316,6 +362,7 @@
   },
   {
     "pl": "chromowane klamki",
+    "display": "chrome door handles",
     "en": [
       "chrome door handles"
     ],
@@ -323,6 +370,7 @@
   },
   {
     "pl": "oświetlenie sufitowe",
+    "display": "overhead lighting",
     "en": [
       "overhead lighting"
     ],
@@ -330,6 +378,7 @@
   },
   {
     "pl": "ogrzewanie podłogowe",
+    "display": "underfloor heating",
     "en": [
       "underfloor heating"
     ],
@@ -337,6 +386,7 @@
   },
   {
     "pl": "widok na ruchliwe ulice",
+    "display": "view over busy roads",
     "en": [
       "view over busy roads"
     ],
@@ -344,6 +394,7 @@
   },
   {
     "pl": "na początku",
+    "display": "to begin with",
     "en": [
       "to begin with"
     ],
@@ -351,6 +402,7 @@
   },
   {
     "pl": "przeszkadzał mu hałas",
+    "display": "the noise had bothered him",
     "en": [
       "the noise had bothered him"
     ],
@@ -358,6 +410,7 @@
   },
   {
     "pl": "tak cicho",
+    "display": "so silent",
     "en": [
       "so silent"
     ],
@@ -365,6 +418,7 @@
   },
   {
     "pl": "skrzypiące schody",
+    "display": "creaky stairs",
     "en": [
       "creaky stairs"
     ],
@@ -372,6 +426,7 @@
   },
   {
     "pl": "jesienny wiatr",
+    "display": "autumn wind",
     "en": [
       "autumn wind"
     ],
@@ -379,6 +434,7 @@
   },
   {
     "pl": "od czasu do czasu",
+    "display": "occasionally",
     "en": [
       "occasionally"
     ],
@@ -386,6 +442,7 @@
   },
   {
     "pl": "wyjący na strychu",
+    "display": "howling in the attic",
     "en": [
       "howling in the attic"
     ],
@@ -393,6 +450,7 @@
   },
   {
     "pl": "nieustannie przejeżdżające samochody",
+    "display": "constant passing of the traffic",
     "en": [
       "constant passing of the traffic"
     ],
@@ -400,6 +458,7 @@
   },
   {
     "pl": "naprawdę wdzięczna",
+    "display": "really grateful",
     "en": [
       "really grateful"
     ],

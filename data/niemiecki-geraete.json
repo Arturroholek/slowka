@@ -1,6 +1,7 @@
 [
   {
     "pl": "codzienność",
+    "display": "Alltag",
     "en": [
       "Alltag"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "wiertarka",
+    "display": "Bohrmaschine",
     "en": [
       "Bohrmaschine"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "lokomotywa parowa",
+    "display": "Dampflokomotive",
     "en": [
       "Dampflokomotive"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "wynalazca",
+    "display": "Erfinder",
     "en": [
       "Erfinder"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "wynalazek",
+    "display": "Erfindung",
     "en": [
       "Erfindung"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "aparat fotograficzny",
+    "display": "Fotoapparat",
     "en": [
       "Fotoapparat"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "urządzenie",
+    "display": "Gerät",
     "en": [
       "Gerät"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "lodówka",
+    "display": "Kühlschrank",
     "en": [
       "Kühlschrank"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "laser",
+    "display": "Laser",
     "en": [
       "Laser"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "pendrive",
+    "display": "USB-Stick",
     "en": [
       "USB-Stick"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "narzędzie",
+    "display": "Werkzeug",
     "en": [
       "Werkzeug"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "pasta do zębów",
+    "display": "Zahnpasta",
     "en": [
       "Zahnpasta"
     ],
@@ -85,6 +97,7 @@
   },
   {
     "pl": "rozwiązywać",
+    "display": "lösen",
     "en": [
       "lösen"
     ],
@@ -92,6 +105,7 @@
   },
   {
     "pl": "używać",
+    "display": "nutzen",
     "en": [
       "nutzen"
     ],
@@ -99,6 +113,7 @@
   },
   {
     "pl": "suszarka do włosów",
+    "display": "Föhn",
     "en": [
       "Föhn"
     ],
@@ -106,6 +121,7 @@
   },
   {
     "pl": "ekspres do kawy",
+    "display": "Kaffeemaschine",
     "en": [
       "Kaffeemaschine"
     ],
@@ -113,6 +129,7 @@
   },
   {
     "pl": "aparat fotograficzny",
+    "display": "Kamera",
     "en": [
       "Kamera"
     ],
@@ -120,6 +137,7 @@
   },
   {
     "pl": "ładowarka",
+    "display": "Ladegerät",
     "en": [
       "Ladegerät"
     ],
@@ -127,6 +145,7 @@
   },
   {
     "pl": "mikrofalówka",
+    "display": "Mikrowelle",
     "en": [
       "Mikrowelle"
     ],
@@ -134,6 +153,7 @@
   },
   {
     "pl": "mikser",
+    "display": "Mixer",
     "en": [
       "Mixer"
     ],
@@ -141,6 +161,7 @@
   },
   {
     "pl": "obiektyw",
+    "display": "Objektiv",
     "en": [
       "Objektiv"
     ],
@@ -148,6 +169,7 @@
   },
   {
     "pl": "apteczka podróżna",
+    "display": "Reiseapotheke",
     "en": [
       "Reiseapotheke"
     ],
@@ -155,6 +177,7 @@
   },
   {
     "pl": "rzecz",
+    "display": "Sache",
     "en": [
       "Sache"
     ],
@@ -162,6 +185,7 @@
   },
   {
     "pl": "latarka",
+    "display": "Taschenlampe",
     "en": [
       "Taschenlampe"
     ],
@@ -169,6 +193,7 @@
   },
   {
     "pl": "toster",
+    "display": "Toaster",
     "en": [
       "Toaster"
     ],
@@ -176,6 +201,7 @@
   },
   {
     "pl": "czajnik elektryczny",
+    "display": "Wasserkocher",
     "en": [
       "Wasserkocher"
     ],
@@ -183,6 +209,7 @@
   },
   {
     "pl": "pożyczać",
+    "display": "leihen",
     "en": [
       "leihen"
     ],
@@ -190,6 +217,7 @@
   },
   {
     "pl": "naprawiać",
+    "display": "reparieren",
     "en": [
       "reparieren"
     ],
@@ -197,6 +225,7 @@
   },
   {
     "pl": "suszyć",
+    "display": "trocknen",
     "en": [
       "trocknen"
     ],

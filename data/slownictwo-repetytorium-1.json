@@ -1,6 +1,7 @@
 [
   {
     "pl": "rozwiedziony",
+    "display": "divorced",
     "en": [
       "divorced"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "kobieta",
+    "display": "female",
     "en": [
       "female"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "imię",
+    "display": "first name",
     "en": [
       "first name"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "płeć",
+    "display": "gender",
     "en": [
       "gender"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "mężczyzna",
+    "display": "male",
     "en": [
       "male"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "stan cywilny",
+    "display": "marital status",
     "en": [
       "marital status"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "żonaty, zamężna",
+    "display": "married",
     "en": [
       "married"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "drugie imię",
+    "display": "middle name",
     "en": [
       "middle name"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "zawód",
+    "display": "occupation",
     "en": [
       "occupation"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "nazwisko",
+    "display": "surname",
     "en": [
       "surname"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "owdowiały",
+    "display": "widowed",
     "en": [
       "widowed"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "dane biometryczne",
+    "display": "biometric data",
     "en": [
       "biometric data"
     ],
@@ -85,6 +97,7 @@
   },
   {
     "pl": "obywatelstwo",
+    "display": "citizenship",
     "en": [
       "citizenship"
     ],
@@ -92,6 +105,7 @@
   },
   {
     "pl": "kraj zamieszkania",
+    "display": "country of residence",
     "en": [
       "country of residence"
     ],
@@ -99,6 +113,7 @@
   },
   {
     "pl": "znaki szczególne",
+    "display": "distinguishing features",
     "en": [
       "distinguishing features"
     ],
@@ -106,6 +121,7 @@
   },
   {
     "pl": "pochodzenie etniczne",
+    "display": "ethnic origin",
     "en": [
       "ethnic origin"
     ],
@@ -113,6 +129,7 @@
   },
   {
     "pl": "najbliższy krewny",
+    "display": "next of kin",
     "en": [
       "next of kin"
     ],
@@ -120,6 +137,7 @@
   },
   {
     "pl": "starszy, starszawy",
+    "display": "elderly",
     "en": [
       "elderly"
     ],
@@ -127,6 +145,7 @@
   },
   {
     "pl": "przystojny, ładny",
+    "display": "good-looking",
     "en": [
       "good-looking"
     ],
@@ -134,6 +153,7 @@
   },
   {
     "pl": "przystojny",
+    "display": "handsome",
     "en": [
       "handsome"
     ],
@@ -141,6 +161,7 @@
   },
   {
     "pl": "pospolity, nieatrakcyjny",
+    "display": "plain",
     "en": [
       "plain"
     ],
@@ -148,6 +169,7 @@
   },
   {
     "pl": "ładny",
+    "display": "pretty",
     "en": [
       "pretty"
     ],
@@ -155,6 +177,7 @@
   },
   {
     "pl": "brzydki",
+    "display": "ugly",
     "en": [
       "ugly"
     ],
@@ -162,13 +185,17 @@
   },
   {
     "pl": "być po trzydziestce/mieć trzydzieści pięć lat/być pod czterdziestkę",
+    "display": "in sb's early / middle / late thirties",
     "en": [
-      "in sb's early/middle/late thirties"
+      "in sb's early thirties",
+      "in sb's middle thirties",
+      "in sb's late thirties"
     ],
     "cat": "Wygląd zewnętrzny"
   },
   {
     "pl": "średniego wzrostu",
+    "display": "of medium height",
     "en": [
       "of medium height"
     ],
@@ -176,6 +203,7 @@
   },
   {
     "pl": "umięśniony",
+    "display": "muscular",
     "en": [
       "muscular"
     ],
@@ -183,6 +211,7 @@
   },
   {
     "pl": "otyły",
+    "display": "obese",
     "en": [
       "obese"
     ],
@@ -190,13 +219,16 @@
   },
   {
     "pl": "z nadwagą/niedowagą",
+    "display": "overweight / underweight",
     "en": [
-      "overweight/underweight"
+      "overweight",
+      "underweight"
     ],
     "cat": "Budowa ciała"
   },
   {
     "pl": "puszysty, pulchny",
+    "display": "plump",
     "en": [
       "plump"
     ],
@@ -204,6 +236,7 @@
   },
   {
     "pl": "chudy",
+    "display": "skinny",
     "en": [
       "skinny"
     ],
@@ -211,6 +244,7 @@
   },
   {
     "pl": "szczupły",
+    "display": "slim",
     "en": [
       "slim"
     ],
@@ -218,6 +252,7 @@
   },
   {
     "pl": "przysadzisty, krępy",
+    "display": "chunky",
     "en": [
       "chunky"
     ],
@@ -225,6 +260,7 @@
   },
   {
     "pl": "tyczkowaty, wysoki i chudy",
+    "display": "lanky",
     "en": [
       "lanky"
     ],
@@ -232,13 +268,17 @@
   },
   {
     "pl": "szczupła/średnia/krępa budowa",
+    "display": "slim / medium / stocky build",
     "en": [
-      "slim/medium/stocky build"
+      "slim build",
+      "medium build",
+      "stocky build"
     ],
     "cat": "Budowa ciała"
   },
   {
     "pl": "kręcone",
+    "display": "curly",
     "en": [
       "curly"
     ],
@@ -246,6 +286,7 @@
   },
   {
     "pl": "farbowane",
+    "display": "dyed",
     "en": [
       "dyed"
     ],
@@ -253,6 +294,7 @@
   },
   {
     "pl": "rude",
+    "display": "ginger / red",
     "en": [
       "ginger",
       "red"
@@ -261,6 +303,7 @@
   },
   {
     "pl": "warkocz",
+    "display": "plait",
     "en": [
       "plait"
     ],
@@ -268,6 +311,7 @@
   },
   {
     "pl": "do ramion",
+    "display": "shoulder-length",
     "en": [
       "shoulder-length"
     ],
@@ -275,6 +319,7 @@
   },
   {
     "pl": "proste",
+    "display": "straight",
     "en": [
       "straight"
     ],
@@ -282,6 +327,7 @@
   },
   {
     "pl": "falujące",
+    "display": "wavy",
     "en": [
       "wavy"
     ],
@@ -289,6 +335,7 @@
   },
   {
     "pl": "grzywka",
+    "display": "fringe",
     "en": [
       "fringe"
     ],
@@ -296,13 +343,16 @@
   },
   {
     "pl": "mieć przedziałek na środku/z boku",
+    "display": "have a centre / side parting",
     "en": [
-      "have a centre/side parting"
+      "have a centre parting",
+      "have a side parting"
     ],
     "cat": "Włosy"
   },
   {
     "pl": "kitka, koński ogon",
+    "display": "ponytail",
     "en": [
       "ponytail"
     ],
@@ -310,6 +360,7 @@
   },
   {
     "pl": "włosy rzednące na skroniach",
+    "display": "receding hairline",
     "en": [
       "receding hairline"
     ],
@@ -317,6 +368,7 @@
   },
   {
     "pl": "nastroszone włosy, postawione na żel",
+    "display": "spiky",
     "en": [
       "spiky"
     ],
@@ -324,13 +376,16 @@
   },
   {
     "pl": "nosić włosy rozpuszczone/spięte",
+    "display": "wear your hair loose / up",
     "en": [
-      "wear your hair loose/up"
+      "wear your hair loose",
+      "wear your hair up"
     ],
     "cat": "Włosy"
   },
   {
     "pl": "broda",
+    "display": "beard",
     "en": [
       "beard"
     ],
@@ -338,6 +393,7 @@
   },
   {
     "pl": "piegi",
+    "display": "freckles",
     "en": [
       "freckles"
     ],
@@ -345,6 +401,7 @@
   },
   {
     "pl": "wąsy",
+    "display": "moustache",
     "en": [
       "moustache"
     ],
@@ -352,13 +409,16 @@
   },
   {
     "pl": "blady/opalony",
+    "display": "pale / tanned",
     "en": [
-      "pale/tanned"
+      "pale",
+      "tanned"
     ],
     "cat": "Cechy szczególne"
   },
   {
     "pl": "przekłute uszy",
+    "display": "pierced ears",
     "en": [
       "pierced ears"
     ],
@@ -366,6 +426,7 @@
   },
   {
     "pl": "blizna",
+    "display": "scar",
     "en": [
       "scar"
     ],
@@ -373,6 +434,7 @@
   },
   {
     "pl": "pryszczaty",
+    "display": "spotty",
     "en": [
       "spotty"
     ],
@@ -380,6 +442,7 @@
   },
   {
     "pl": "tatuaż",
+    "display": "tattoo",
     "en": [
       "tattoo"
     ],
@@ -387,6 +450,7 @@
   },
   {
     "pl": "zmarszczki",
+    "display": "wrinkles",
     "en": [
       "wrinkles"
     ],
@@ -394,6 +458,7 @@
   },
   {
     "pl": "znamię",
+    "display": "birthmark",
     "en": [
       "birthmark"
     ],
@@ -401,6 +466,7 @@
   },
   {
     "pl": "aparat na zęby",
+    "display": "dental brace",
     "en": [
       "dental brace"
     ],
@@ -408,6 +474,7 @@
   },
   {
     "pl": "dołek (w policzku)",
+    "display": "dimple",
     "en": [
       "dimple"
     ],
@@ -415,6 +482,7 @@
   },
   {
     "pl": "kozia bródka",
+    "display": "goatee",
     "en": [
       "goatee"
     ],
@@ -422,6 +490,7 @@
   },
   {
     "pl": "wystające kości policzkowe",
+    "display": "high cheekbones",
     "en": [
       "high cheekbones"
     ],
@@ -429,6 +498,7 @@
   },
   {
     "pl": "wysokie czoło",
+    "display": "high forehead",
     "en": [
       "high forehead"
     ],
@@ -436,6 +506,7 @@
   },
   {
     "pl": "przenikliwie niebieskie oczy",
+    "display": "piercing blue eyes",
     "en": [
       "piercing blue eyes"
     ],
@@ -443,22 +514,25 @@
   },
   {
     "pl": "wybierać, sięgać po (ciemniejsze kolory)",
+    "display": "go for (darker colours)",
     "en": [
       "go for",
-      "go for darker colours",
-      "go for (darker colours)"
+      "go for darker colours"
     ],
     "cat": "Zwroty związane z wyglądem"
   },
   {
     "pl": "osiwieć / wyłysieć",
+    "display": "go grey / bald",
     "en": [
-      "go grey/bald"
+      "go grey",
+      "go bald"
     ],
     "cat": "Zwroty związane z wyglądem"
   },
   {
     "pl": "malować paznokcie",
+    "display": "paint your nails",
     "en": [
       "paint your nails"
     ],
@@ -466,13 +540,16 @@
   },
   {
     "pl": "przybierać/tracić na wadze",
+    "display": "put on / lose weight",
     "en": [
-      "put on/lose weight"
+      "put on weight",
+      "lose weight"
     ],
     "cat": "Zwroty związane z wyglądem"
   },
   {
     "pl": "prostować (włosy)",
+    "display": "straighten",
     "en": [
       "straighten"
     ],
@@ -480,6 +557,7 @@
   },
   {
     "pl": "bluzka",
+    "display": "blouse",
     "en": [
       "blouse"
     ],
@@ -487,6 +565,7 @@
   },
   {
     "pl": "wysokie buty, kozaki",
+    "display": "boots",
     "en": [
       "boots"
     ],
@@ -494,6 +573,7 @@
   },
   {
     "pl": "bluza polarowa",
+    "display": "fleece",
     "en": [
       "fleece"
     ],
@@ -501,6 +581,7 @@
   },
   {
     "pl": "wysokie obcasy",
+    "display": "high heels",
     "en": [
       "high heels"
     ],
@@ -508,6 +589,7 @@
   },
   {
     "pl": "bluza z kapturem",
+    "display": "hoodie",
     "en": [
       "hoodie"
     ],
@@ -515,6 +597,7 @@
   },
   {
     "pl": "kurtka, marynarka, żakiet",
+    "display": "jacket",
     "en": [
       "jacket"
     ],
@@ -522,6 +605,7 @@
   },
   {
     "pl": "sweter",
+    "display": "jumper",
     "en": [
       "jumper"
     ],
@@ -529,6 +613,7 @@
   },
   {
     "pl": "piżama",
+    "display": "pyjamas",
     "en": [
       "pyjamas"
     ],
@@ -536,6 +621,7 @@
   },
   {
     "pl": "trampki",
+    "display": "sneakers",
     "en": [
       "sneakers"
     ],
@@ -543,6 +629,7 @@
   },
   {
     "pl": "buty",
+    "display": "shoes",
     "en": [
       "shoes"
     ],
@@ -550,6 +637,7 @@
   },
   {
     "pl": "spódnica",
+    "display": "skirt",
     "en": [
       "skirt"
     ],
@@ -557,6 +645,7 @@
   },
   {
     "pl": "elegancki",
+    "display": "smart",
     "en": [
       "smart"
     ],
@@ -564,6 +653,7 @@
   },
   {
     "pl": "garnitur",
+    "display": "suit",
     "en": [
       "suit"
     ],
@@ -571,6 +661,7 @@
   },
   {
     "pl": "bluza sportowa",
+    "display": "sweatshirt",
     "en": [
       "sweatshirt"
     ],
@@ -578,6 +669,7 @@
   },
   {
     "pl": "dres",
+    "display": "tracksuit",
     "en": [
       "tracksuit"
     ],
@@ -585,6 +677,7 @@
   },
   {
     "pl": "bielizna",
+    "display": "underwear",
     "en": [
       "underwear"
     ],
@@ -592,6 +685,7 @@
   },
   {
     "pl": "kamizelka",
+    "display": "waistcoat",
     "en": [
       "waistcoat"
     ],
@@ -599,6 +693,7 @@
   },
   {
     "pl": "suknia balowa, strój balowy",
+    "display": "ballgown",
     "en": [
       "ballgown"
     ],
@@ -606,6 +701,7 @@
   },
   {
     "pl": "rozpinany sweter",
+    "display": "cardigan",
     "en": [
       "cardigan"
     ],
@@ -613,6 +709,7 @@
   },
   {
     "pl": "kołnierzyk",
+    "display": "collar",
     "en": [
       "collar"
     ],
@@ -620,6 +717,7 @@
   },
   {
     "pl": "pognieciony",
+    "display": "creased",
     "en": [
       "creased"
     ],
@@ -627,6 +725,7 @@
   },
   {
     "pl": "mankiety",
+    "display": "cuffs",
     "en": [
       "cuffs"
     ],
@@ -634,6 +733,7 @@
   },
   {
     "pl": "szlafrok",
+    "display": "dressing gown",
     "en": [
       "dressing gown"
     ],
@@ -641,6 +741,7 @@
   },
   {
     "pl": "puchaty",
+    "display": "fluffy",
     "en": [
       "fluffy"
     ],
@@ -648,14 +749,16 @@
   },
   {
     "pl": "z krótkim/długim rękawem (koszula)",
+    "display": "long-sleeved / short-sleeved",
     "en": [
-      "long-sleeved/short-sleeved",
-      "short-sleeved/long-sleeved"
+      "long-sleeved",
+      "short-sleeved"
     ],
     "cat": "Ubrania"
   },
   {
     "pl": "niechlujny",
+    "display": "scruffy",
     "en": [
       "scruffy"
     ],
@@ -663,6 +766,7 @@
   },
   {
     "pl": "bluzka bez ramiączek",
+    "display": "strapless top",
     "en": [
       "strapless top"
     ],
@@ -670,6 +774,7 @@
   },
   {
     "pl": "obdarty, zniszczony",
+    "display": "shabby",
     "en": [
       "shabby"
     ],
@@ -677,6 +782,7 @@
   },
   {
     "pl": "bez rękawów",
+    "display": "sleeveless",
     "en": [
       "sleeveless"
     ],
@@ -684,6 +790,7 @@
   },
   {
     "pl": "dekolt w szpic (bluzka, sweter)",
+    "display": "V-neck",
     "en": [
       "V-neck"
     ],
@@ -691,6 +798,7 @@
   },
   {
     "pl": "kalosze",
+    "display": "wellies",
     "en": [
       "wellies"
     ],
@@ -698,6 +806,7 @@
   },
   {
     "pl": "pasek",
+    "display": "belt",
     "en": [
       "belt"
     ],
@@ -705,6 +814,7 @@
   },
   {
     "pl": "bransoletka",
+    "display": "bracelet",
     "en": [
       "bracelet"
     ],
@@ -712,6 +822,7 @@
   },
   {
     "pl": "guzik",
+    "display": "button",
     "en": [
       "button"
     ],
@@ -719,6 +830,7 @@
   },
   {
     "pl": "kolczyki",
+    "display": "earrings",
     "en": [
       "earrings"
     ],
@@ -726,6 +838,7 @@
   },
   {
     "pl": "rękawiczki",
+    "display": "gloves",
     "en": [
       "gloves"
     ],
@@ -733,6 +846,7 @@
   },
   {
     "pl": "torebka",
+    "display": "handbag",
     "en": [
       "handbag"
     ],
@@ -740,6 +854,7 @@
   },
   {
     "pl": "naszyjnik",
+    "display": "necklace",
     "en": [
       "necklace"
     ],
@@ -747,6 +862,7 @@
   },
   {
     "pl": "pierścionek",
+    "display": "ring",
     "en": [
       "ring"
     ],
@@ -754,6 +870,7 @@
   },
   {
     "pl": "szalik",
+    "display": "scarf",
     "en": [
       "scarf"
     ],
@@ -761,6 +878,7 @@
   },
   {
     "pl": "krawat",
+    "display": "tie",
     "en": [
       "tie"
     ],
@@ -768,6 +886,7 @@
   },
   {
     "pl": "broszka",
+    "display": "brooch",
     "en": [
       "brooch"
     ],
@@ -775,6 +894,7 @@
   },
   {
     "pl": "sznurówki",
+    "display": "shoe laces",
     "en": [
       "shoe laces"
     ],
@@ -782,6 +902,7 @@
   },
   {
     "pl": "kapcie",
+    "display": "slippers",
     "en": [
       "slippers"
     ],
@@ -789,6 +910,7 @@
   },
   {
     "pl": "na zamek",
+    "display": "zip-up",
     "en": [
       "zip-up"
     ],
@@ -796,6 +918,7 @@
   },
   {
     "pl": "w kratę",
+    "display": "checked",
     "en": [
       "checked"
     ],
@@ -803,6 +926,7 @@
   },
   {
     "pl": "bawełna",
+    "display": "cotton",
     "en": [
       "cotton"
     ],
@@ -810,6 +934,7 @@
   },
   {
     "pl": "dżinsowy",
+    "display": "denim",
     "en": [
       "denim"
     ],
@@ -817,6 +942,7 @@
   },
   {
     "pl": "futro; futrzany",
+    "display": "fur",
     "en": [
       "fur"
     ],
@@ -824,6 +950,7 @@
   },
   {
     "pl": "skóra; skórzany",
+    "display": "leather",
     "en": [
       "leather"
     ],
@@ -831,6 +958,7 @@
   },
   {
     "pl": "lniany",
+    "display": "linen",
     "en": [
       "linen"
     ],
@@ -838,6 +966,7 @@
   },
   {
     "pl": "jedwab",
+    "display": "silk",
     "en": [
       "silk"
     ],
@@ -845,6 +974,7 @@
   },
   {
     "pl": "w kropki",
+    "display": "spotted",
     "en": [
       "spotted"
     ],
@@ -852,6 +982,7 @@
   },
   {
     "pl": "w paski",
+    "display": "striped",
     "en": [
       "striped"
     ],
@@ -859,6 +990,7 @@
   },
   {
     "pl": "wełna",
+    "display": "wool",
     "en": [
       "wool"
     ],
@@ -866,6 +998,7 @@
   },
   {
     "pl": "koronkowy",
+    "display": "lacy",
     "en": [
       "lacy"
     ],
@@ -873,6 +1006,7 @@
   },
   {
     "pl": "na podszewce, ocieplany",
+    "display": "lined",
     "en": [
       "lined"
     ],
@@ -880,6 +1014,7 @@
   },
   {
     "pl": "w szkocką kratę",
+    "display": "tartan",
     "en": [
       "tartan"
     ],
@@ -887,6 +1022,7 @@
   },
   {
     "pl": "aksamitny",
+    "display": "velvet",
     "en": [
       "velvet"
     ],
@@ -894,6 +1030,7 @@
   },
   {
     "pl": "roztargniony",
+    "display": "absent-minded",
     "en": [
       "absent-minded"
     ],
@@ -901,6 +1038,7 @@
   },
   {
     "pl": "wybuchowy",
+    "display": "bad-tempered",
     "en": [
       "bad-tempered"
     ],
@@ -908,6 +1046,7 @@
   },
   {
     "pl": "apodyktyczny",
+    "display": "bossy",
     "en": [
       "bossy"
     ],
@@ -915,20 +1054,25 @@
   },
   {
     "pl": "ostrożny/nieostrożny",
+    "display": "careful / careless",
     "en": [
-      "careful/careless"
+      "careful",
+      "careless"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "pewny siebie/zbyt pewny siebie",
+    "display": "confident / overconfident",
     "en": [
-      "confident/overconfident"
+      "confident",
+      "overconfident"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "wyluzowany, opanowany",
+    "display": "easygoing",
     "en": [
       "easygoing"
     ],
@@ -936,6 +1080,7 @@
   },
   {
     "pl": "ekstrawertyk",
+    "display": "extrovert",
     "en": [
       "extrovert"
     ],
@@ -943,6 +1088,7 @@
   },
   {
     "pl": "delikatny, łagodny",
+    "display": "gentle",
     "en": [
       "gentle"
     ],
@@ -950,27 +1096,34 @@
   },
   {
     "pl": "uczynny / nieskory do pomocy",
+    "display": "helpful / unhelpful",
     "en": [
-      "helpful/unhelpful"
+      "helpful",
+      "unhelpful"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "uczciwy/nieuczciwy",
+    "display": "honest / dishonest",
     "en": [
-      "honest/dishonest"
+      "honest",
+      "dishonest"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "pomysłowy, kreatywny/bez wyobraźni",
+    "display": "imaginative / unimaginative",
     "en": [
-      "imaginative/unimaginative"
+      "imaginative",
+      "unimaginative"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "introwertyk",
+    "display": "introvert",
     "en": [
       "introvert"
     ],
@@ -978,6 +1131,7 @@
   },
   {
     "pl": "bałaganiarski",
+    "display": "messy",
     "en": [
       "messy"
     ],
@@ -985,6 +1139,7 @@
   },
   {
     "pl": "skromny",
+    "display": "modest",
     "en": [
       "modest"
     ],
@@ -992,6 +1147,7 @@
   },
   {
     "pl": "ograniczony, o wąskich horyzontach",
+    "display": "narrow-minded",
     "en": [
       "narrow-minded"
     ],
@@ -999,13 +1155,16 @@
   },
   {
     "pl": "optymistyczny/pesymistyczny",
+    "display": "optimistic / pessimistic",
     "en": [
-      "optimistic/pessimistic"
+      "optimistic",
+      "pessimistic"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "otwarty, towarzyski",
+    "display": "outgoing",
     "en": [
       "outgoing"
     ],
@@ -1013,34 +1172,43 @@
   },
   {
     "pl": "cierpliwy/niecierpliwy",
+    "display": "patient / impatient",
     "en": [
-      "patient/impatient"
+      "patient",
+      "impatient"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "uprzejmy/nieuprzejmy",
+    "display": "polite / impolite",
     "en": [
-      "polite/impolite"
+      "polite",
+      "impolite"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "solidny/niesolidny, zawodny",
+    "display": "reliable / unreliable",
     "en": [
-      "reliable/unreliable"
+      "reliable",
+      "unreliable"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "samolubny/bezinteresowny",
+    "display": "selfish / unselfish",
     "en": [
-      "selfish/unselfish"
+      "selfish",
+      "unselfish"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "wrażliwy",
+    "display": "sensitive",
     "en": [
       "sensitive"
     ],
@@ -1048,6 +1216,7 @@
   },
   {
     "pl": "szczery",
+    "display": "sincere",
     "en": [
       "sincere"
     ],
@@ -1055,27 +1224,34 @@
   },
   {
     "pl": "towarzyski/nietowarzyski",
+    "display": "sociable / unsociable",
     "en": [
-      "sociable/unsociable"
+      "sociable",
+      "unsociable"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "schludny, porządny/niechlujny",
+    "display": "tidy / untidy",
     "en": [
-      "tidy/untidy"
+      "tidy",
+      "untidy"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "tolerancyjny/nietolerancyjny",
+    "display": "tolerant / intolerant",
     "en": [
-      "tolerant/intolerant"
+      "tolerant",
+      "intolerant"
     ],
     "cat": "Cechy charakteru"
   },
   {
     "pl": "godny zaufania",
+    "display": "trustworthy",
     "en": [
       "trustworthy"
     ],
@@ -1083,6 +1259,7 @@
   },
   {
     "pl": "próżny",
+    "display": "vain",
     "en": [
       "vain"
     ],
@@ -1090,6 +1267,7 @@
   },
   {
     "pl": "odważny, śmiały",
+    "display": "bold",
     "en": [
       "bold"
     ],
@@ -1097,6 +1275,7 @@
   },
   {
     "pl": "zarozumiały, nadęty",
+    "display": "conceited",
     "en": [
       "conceited"
     ],
@@ -1104,6 +1283,7 @@
   },
   {
     "pl": "tchórzliwy",
+    "display": "cowardly",
     "en": [
       "cowardly"
     ],
@@ -1111,6 +1291,7 @@
   },
   {
     "pl": "ekscentryczny",
+    "display": "eccentric",
     "en": [
       "eccentric"
     ],
@@ -1118,6 +1299,7 @@
   },
   {
     "pl": "prosty, skromny",
+    "display": "humble",
     "en": [
       "humble"
     ],
@@ -1125,6 +1307,7 @@
   },
   {
     "pl": "materialistyczny",
+    "display": "materialistic",
     "en": [
       "materialistic"
     ],
@@ -1132,6 +1315,7 @@
   },
   {
     "pl": "kapryśny",
+    "display": "moody",
     "en": [
       "moody"
     ],
@@ -1139,6 +1323,7 @@
   },
   {
     "pl": "bezpośredni",
+    "display": "straightforward",
     "en": [
       "straightforward"
     ],
@@ -1146,6 +1331,7 @@
   },
   {
     "pl": "życzliwy, współczujący",
+    "display": "sympathetic",
     "en": [
       "sympathetic"
     ],
@@ -1153,6 +1339,7 @@
   },
   {
     "pl": "nieśmiały, lękliwy",
+    "display": "timid",
     "en": [
       "timid"
     ],
@@ -1160,6 +1347,7 @@
   },
   {
     "pl": "zamknięty w sobie",
+    "display": "withdrawn",
     "en": [
       "withdrawn"
     ],
@@ -1167,6 +1355,7 @@
   },
   {
     "pl": "zirytowany, rozdrażniony",
+    "display": "annoyed",
     "en": [
       "annoyed"
     ],
@@ -1174,6 +1363,7 @@
   },
   {
     "pl": "zaniepokojony, zatroskany",
+    "display": "anxious",
     "en": [
       "anxious"
     ],
@@ -1181,13 +1371,16 @@
   },
   {
     "pl": "być w dobrym/złym humorze",
+    "display": "be in a good / bad mood",
     "en": [
-      "be in a good/bad mood"
+      "be in a good mood",
+      "be in a bad mood"
     ],
     "cat": "Uczucia i emocje"
   },
   {
     "pl": "zawstydzony",
+    "display": "embarrassed",
     "en": [
       "embarrassed"
     ],
@@ -1195,6 +1388,7 @@
   },
   {
     "pl": "wyczerpany, zmęczony",
+    "display": "exhausted",
     "en": [
       "exhausted"
     ],
@@ -1202,6 +1396,7 @@
   },
   {
     "pl": "przerażony",
+    "display": "frightened",
     "en": [
       "frightened"
     ],
@@ -1209,6 +1404,7 @@
   },
   {
     "pl": "zadowolony",
+    "display": "pleased",
     "en": [
       "pleased"
     ],
@@ -1216,6 +1412,7 @@
   },
   {
     "pl": "wystraszony",
+    "display": "scared",
     "en": [
       "scared"
     ],
@@ -1223,6 +1420,7 @@
   },
   {
     "pl": "zestresowany",
+    "display": "stressed",
     "en": [
       "stressed"
     ],
@@ -1230,6 +1428,7 @@
   },
   {
     "pl": "zdziwiony, zaskoczony",
+    "display": "surprised",
     "en": [
       "surprised"
     ],
@@ -1237,6 +1436,7 @@
   },
   {
     "pl": "zmęczony",
+    "display": "tired",
     "en": [
       "tired"
     ],
@@ -1244,6 +1444,7 @@
   },
   {
     "pl": "przygnębiony, zaniepokojony",
+    "display": "upset",
     "en": [
       "upset"
     ],
@@ -1251,6 +1452,7 @@
   },
   {
     "pl": "zmartwiony",
+    "display": "worried",
     "en": [
       "worried"
     ],
@@ -1258,13 +1460,20 @@
   },
   {
     "pl": "być sfrustrowanym/zirytować się czymś",
+    "display": "be / get frustrated with sth",
     "en": [
-      "be/get frustrated with sth"
+      "be frustrated with",
+      "be frustrated with sth",
+      "be frustrated with something",
+      "get frustrated with",
+      "get frustrated with sth",
+      "get frustrated with something"
     ],
     "cat": "Uczucia i emocje"
   },
   {
     "pl": "być wniebowziętym",
+    "display": "be over the moon",
     "en": [
       "be over the moon"
     ],
@@ -1272,6 +1481,7 @@
   },
   {
     "pl": "zachwycony",
+    "display": "delighted",
     "en": [
       "delighted"
     ],
@@ -1279,6 +1489,7 @@
   },
   {
     "pl": "być przygnębionym",
+    "display": "feel blue",
     "en": [
       "feel blue"
     ],
@@ -1286,6 +1497,7 @@
   },
   {
     "pl": "zzielenieć z zazdrości",
+    "display": "get green with envy",
     "en": [
       "get green with envy"
     ],
@@ -1293,13 +1505,16 @@
   },
   {
     "pl": "zblednąć/zaczerwienić się",
+    "display": "go pale / red",
     "en": [
-      "go pale/red"
+      "go pale",
+      "go red"
     ],
     "cat": "Uczucia i emocje"
   },
   {
     "pl": "wściec się",
+    "display": "hit the roof",
     "en": [
       "hit the roof"
     ],
@@ -1307,6 +1522,7 @@
   },
   {
     "pl": "przerażony",
+    "display": "petrified",
     "en": [
       "petrified"
     ],
@@ -1314,6 +1530,7 @@
   },
   {
     "pl": "oniemiały, osłupiały",
+    "display": "stunned",
     "en": [
       "stunned"
     ],
@@ -1321,6 +1538,7 @@
   },
   {
     "pl": "wycieńczony, wyczerpany",
+    "display": "worn out",
     "en": [
       "worn out"
     ],
@@ -1328,6 +1546,7 @@
   },
   {
     "pl": "uwielbiać",
+    "display": "adore",
     "en": [
       "adore"
     ],
@@ -1335,17 +1554,19 @@
   },
   {
     "pl": "być fanem kogoś/czegoś",
+    "display": "be a fan of sb / sth",
     "en": [
-      "be a fan of sb/sth",
-      "be a fan of somebody/something",
+      "be a fan of",
       "be a fan of sb",
       "be a fan of sth",
-      "be a fan of"
+      "be a fan of somebody",
+      "be a fan of something"
     ],
     "cat": "Umiejętności i zainteresowania"
   },
   {
     "pl": "być beznadziejnym (w czymś)",
+    "display": "be hopeless at sth",
     "en": [
       "be hopeless at sth"
     ],
@@ -1353,6 +1574,7 @@
   },
   {
     "pl": "zajmować/interesować się czymś",
+    "display": "be into sth",
     "en": [
       "be into sth"
     ],
@@ -1360,6 +1582,7 @@
   },
   {
     "pl": "interesować się, lubić coś robić",
+    "display": "be keen on sth",
     "en": [
       "be keen on sth"
     ],
@@ -1367,17 +1590,19 @@
   },
   {
     "pl": "szaleć za kimś/czymś",
+    "display": "be mad about sb / sth",
     "en": [
-      "be mad about sb/sth",
-      "be mad about somebody/something",
+      "be mad about",
       "be mad about sb",
       "be mad about sth",
-      "be mad about"
+      "be mad about somebody",
+      "be mad about something"
     ],
     "cat": "Umiejętności i zainteresowania"
   },
   {
     "pl": "nie znosić",
+    "display": "can't stand",
     "en": [
       "can't stand"
     ],
@@ -1385,6 +1610,7 @@
   },
   {
     "pl": "ograniczać (ilość czegoś)",
+    "display": "cut down on sth",
     "en": [
       "cut down on sth"
     ],
@@ -1392,30 +1618,39 @@
   },
   {
     "pl": "aktywności wykonywane wewnątrz/na zewnątrz budynków",
+    "display": "indoor / outdoor activities",
     "en": [
-      "indoor/outdoor activities"
+      "indoor activities",
+      "outdoor activities"
     ],
     "cat": "Umiejętności i zainteresowania"
   },
   {
     "pl": "znaleźć sobie jakieś hobby/zacząć uprawiać sport",
+    "display": "take up (a hobby / a sport)",
     "en": [
       "take up",
-      "take up a hobby/a sport",
-      "take up a hobby/sport"
+      "take up a hobby",
+      "take up a sport"
     ],
     "cat": "Umiejętności i zainteresowania"
   },
   {
     "pl": "pochwalać coś/nie pochwalać czegoś",
+    "display": "approve / disapprove of sth",
     "en": [
-      "approve/disapprove of sth",
-      "approve/disapprove of"
+      "approve of",
+      "approve of sth",
+      "approve of something",
+      "disapprove of",
+      "disapprove of sth",
+      "disapprove of something"
     ],
     "cat": "Osobisty i społeczny system wartości"
   },
   {
     "pl": "postawa wobec czegoś, stosunek do czegoś",
+    "display": "attitude towards sth",
     "en": [
       "attitude towards sth"
     ],
@@ -1423,6 +1658,7 @@
   },
   {
     "pl": "zmienić zdanie",
+    "display": "change one's mind",
     "en": [
       "change one's mind"
     ],
@@ -1430,6 +1666,7 @@
   },
   {
     "pl": "wolność słowa",
+    "display": "freedom of speech",
     "en": [
       "freedom of speech"
     ],
@@ -1437,6 +1674,7 @@
   },
   {
     "pl": "życzliwość",
+    "display": "kindness",
     "en": [
       "kindness"
     ],
@@ -1444,6 +1682,7 @@
   },
   {
     "pl": "szacunek, szanować",
+    "display": "respect",
     "en": [
       "respect"
     ],
@@ -1451,6 +1690,7 @@
   },
   {
     "pl": "być z czegoś dumnym, szczycić się czymś",
+    "display": "take pride in sth",
     "en": [
       "take pride in sth"
     ],
@@ -1458,6 +1698,7 @@
   },
   {
     "pl": "wartość",
+    "display": "value",
     "en": [
       "value"
     ],
@@ -1465,6 +1706,7 @@
   },
   {
     "pl": "mądrość",
+    "display": "wisdom",
     "en": [
       "wisdom"
     ],
@@ -1472,6 +1714,7 @@
   },
   {
     "pl": "być obojętnym na coś",
+    "display": "be indifferent to sth",
     "en": [
       "be indifferent to sth"
     ],
@@ -1479,6 +1722,7 @@
   },
   {
     "pl": "współczucie",
+    "display": "compassion",
     "en": [
       "compassion"
     ],
@@ -1486,13 +1730,16 @@
   },
   {
     "pl": "normy kulturowe / prawne",
+    "display": "cultural / legal norms",
     "en": [
-      "cultural/legal norms"
+      "cultural norms",
+      "legal norms"
     ],
     "cat": "Osobisty i społeczny system wartości"
   },
   {
     "pl": "lojalność",
+    "display": "loyalty",
     "en": [
       "loyalty"
     ],
@@ -1500,6 +1747,7 @@
   },
   {
     "pl": "moralność",
+    "display": "morality",
     "en": [
       "morality"
     ],
@@ -1507,6 +1755,7 @@
   },
   {
     "pl": "dobrobyt",
+    "display": "prosperity",
     "en": [
       "prosperity"
     ],
@@ -1514,6 +1763,7 @@
   },
   {
     "pl": "różnorodność",
+    "display": "diversity",
     "en": [
       "diversity"
     ],
@@ -1521,6 +1771,7 @@
   },
   {
     "pl": "solidarność",
+    "display": "solidarity",
     "en": [
       "solidarity"
     ],
@@ -1528,6 +1779,7 @@
   },
   {
     "pl": "cnota",
+    "display": "virtue",
     "en": [
       "virtue"
     ],
@@ -1535,6 +1787,7 @@
   },
   {
     "pl": "podziwiać kogoś za coś",
+    "display": "admire sb for sth",
     "en": [
       "admire sb for sth"
     ],
@@ -1542,6 +1795,7 @@
   },
   {
     "pl": "być wzorem do naśladowania",
+    "display": "be a role model",
     "en": [
       "be a role model"
     ],
@@ -1549,17 +1803,19 @@
   },
   {
     "pl": "zainspirować się kimś/czymś",
+    "display": "be inspired by sb / sth",
     "en": [
-      "be inspired by sb/sth",
-      "be inspired by somebody/something",
+      "be inspired by",
       "be inspired by sb",
       "be inspired by sth",
-      "be inspired by"
+      "be inspired by somebody",
+      "be inspired by something"
     ],
     "cat": "Autorytety"
   },
   {
     "pl": "podziwiać kogoś",
+    "display": "look up to sb",
     "en": [
       "look up to sb"
     ],
@@ -1567,6 +1823,7 @@
   },
   {
     "pl": "samoocena",
+    "display": "self-esteem",
     "en": [
       "self-esteem"
     ],
@@ -1574,17 +1831,19 @@
   },
   {
     "pl": "być pod wrażeniem kogoś/czegoś",
+    "display": "be in awe of sb / sth",
     "en": [
-      "be in awe of sb/sth",
-      "be in awe of somebody/something",
+      "be in awe of",
       "be in awe of sb",
       "be in awe of sth",
-      "be in awe of"
+      "be in awe of somebody",
+      "be in awe of something"
     ],
     "cat": "Autorytety"
   },
   {
     "pl": "kwestionować autorytet",
+    "display": "challenge authority",
     "en": [
       "challenge authority"
     ],
@@ -1592,17 +1851,19 @@
   },
   {
     "pl": "naśladować kogoś/coś",
+    "display": "imitate sb / sth",
     "en": [
-      "imitate sb/sth",
-      "imitate somebody/something",
+      "imitate",
       "imitate sb",
       "imitate sth",
-      "imitate"
+      "imitate somebody",
+      "imitate something"
     ],
     "cat": "Autorytety"
   },
   {
     "pl": "inspirujący",
+    "display": "inspirational",
     "en": [
       "inspirational"
     ],
@@ -1610,6 +1871,7 @@
   },
   {
     "pl": "uznawać czyjś autorytet",
+    "display": "recognise one's authority",
     "en": [
       "recognise one's authority"
     ],
@@ -1617,6 +1879,7 @@
   },
   {
     "pl": "tożsamość kulturowa",
+    "display": "cultural identity",
     "en": [
       "cultural identity"
     ],
@@ -1624,6 +1887,7 @@
   },
   {
     "pl": "zdefiniować siebie",
+    "display": "define yourself",
     "en": [
       "define yourself"
     ],
@@ -1631,6 +1895,7 @@
   },
   {
     "pl": "indywidualność",
+    "display": "individuality",
     "en": [
       "individuality"
     ],
@@ -1638,6 +1903,7 @@
   },
   {
     "pl": "integralność",
+    "display": "integrity",
     "en": [
       "integrity"
     ],
@@ -1645,6 +1911,7 @@
   },
   {
     "pl": "kodeks moralny",
+    "display": "moral code",
     "en": [
       "moral code"
     ],
@@ -1652,6 +1919,7 @@
   },
   {
     "pl": "rozpoznać swoje mocne strony",
+    "display": "recognise one's strengths",
     "en": [
       "recognise one's strengths"
     ],
@@ -1659,6 +1927,7 @@
   },
   {
     "pl": "obraz siebie",
+    "display": "self-image",
     "en": [
       "self-image"
     ],
@@ -1666,6 +1935,7 @@
   },
   {
     "pl": "poczucie siebie",
+    "display": "sense of self",
     "en": [
       "sense of self"
     ],
@@ -1673,6 +1943,7 @@
   },
   {
     "pl": "wytworzyć alternatywne rozwiązanie",
+    "display": "generate an alternative",
     "en": [
       "generate an alternative"
     ],
@@ -1680,6 +1951,7 @@
   },
   {
     "pl": "wpaść na pomysł",
+    "display": "come up with an idea",
     "en": [
       "come up with an idea"
     ],
@@ -1687,6 +1959,7 @@
   },
   {
     "pl": "myśleć w nieszablonowy sposób",
+    "display": "think outside the box",
     "en": [
       "think outside the box"
     ],
@@ -1694,6 +1967,7 @@
   },
   {
     "pl": "myśleć w twórczy sposób",
+    "display": "think creatively",
     "en": [
       "think creatively"
     ],
@@ -1701,6 +1975,7 @@
   },
   {
     "pl": "rozwiązać problem",
+    "display": "solve a problem",
     "en": [
       "solve a problem"
     ],
@@ -1708,6 +1983,7 @@
   },
   {
     "pl": "znaleźć rozwiązanie",
+    "display": "work out a dilemma",
     "en": [
       "work out a dilemma"
     ],
@@ -1715,6 +1991,7 @@
   },
   {
     "pl": "rozpatrywać kwestię z różnych punktów widzenia",
+    "display": "think from different perspectives",
     "en": [
       "think from different perspectives"
     ],
@@ -1722,6 +1999,7 @@
   },
   {
     "pl": "wyróżniać się",
+    "display": "stand out from the crowd",
     "en": [
       "stand out from the crowd"
     ],
@@ -1729,6 +2007,7 @@
   },
   {
     "pl": "załamanie komunikacji",
+    "display": "communication breakdown",
     "en": [
       "communication breakdown"
     ],
@@ -1736,6 +2015,7 @@
   },
   {
     "pl": "wartości fundamentalne dla danej osoby",
+    "display": "core values",
     "en": [
       "core values"
     ],
@@ -1743,6 +2023,7 @@
   },
   {
     "pl": "zyskać poczucie własnej wartości",
+    "display": "gain self-esteem",
     "en": [
       "gain self-esteem"
     ],
@@ -1750,6 +2031,7 @@
   },
   {
     "pl": "sprzyjać, rozwijać współpracę",
+    "display": "foster cooperation",
     "en": [
       "foster cooperation"
     ],
@@ -1757,6 +2039,7 @@
   },
   {
     "pl": "skrzyżować nogi",
+    "display": "cross one's legs",
     "en": [
       "cross one's legs"
     ],
@@ -1764,6 +2047,7 @@
   },
   {
     "pl": "kręcić się",
+    "display": "fidget",
     "en": [
       "fidget"
     ],
@@ -1771,6 +2055,7 @@
   },
   {
     "pl": "założyć ręce",
+    "display": "fold one's arms",
     "en": [
       "fold one's arms"
     ],
@@ -1778,6 +2063,7 @@
   },
   {
     "pl": "zwiesić głowę",
+    "display": "hang one's head",
     "en": [
       "hang one's head"
     ],
@@ -1785,6 +2071,7 @@
   },
   {
     "pl": "nieskazitelny",
+    "display": "immaculate",
     "en": [
       "immaculate"
     ],
@@ -1792,6 +2079,7 @@
   },
   {
     "pl": "naturalny, wrodzony",
+    "display": "inbuilt",
     "en": [
       "inbuilt"
     ],
@@ -1799,6 +2087,7 @@
   },
   {
     "pl": "nawiązać kontakt wzrokowy",
+    "display": "make eye contact",
     "en": [
       "make eye contact"
     ],
@@ -1806,6 +2095,7 @@
   },
   {
     "pl": "dziarsko się ruszać",
+    "display": "move briskly",
     "en": [
       "move briskly"
     ],
@@ -1813,6 +2103,7 @@
   },
   {
     "pl": "odsłonić, pokazać",
+    "display": "reveal",
     "en": [
       "reveal"
     ],
@@ -1820,6 +2111,7 @@
   },
   {
     "pl": "przewracać oczami",
+    "display": "roll one's eyes",
     "en": [
       "roll one's eyes"
     ],
@@ -1827,6 +2119,7 @@
   },
   {
     "pl": "zaangażować się w coś",
+    "display": "engage in sth",
     "en": [
       "engage in sth"
     ],
@@ -1834,6 +2127,7 @@
   },
   {
     "pl": "zwiększyć oczekiwaną długość życia",
+    "display": "increase one's life expectancy",
     "en": [
       "increase one's life expectancy"
     ],
@@ -1841,6 +2135,7 @@
   },
   {
     "pl": "przekazać",
+    "display": "pass on",
     "en": [
       "pass on"
     ],
@@ -1848,6 +2143,7 @@
   },
   {
     "pl": "zrealizować pełen potencjał wzrostu",
+    "display": "realize one's full growth potential",
     "en": [
       "realize one's full growth potential"
     ],
@@ -1855,6 +2151,7 @@
   },
   {
     "pl": "zmniejszyć rozmiar",
+    "display": "reduce in size",
     "en": [
       "reduce in size"
     ],

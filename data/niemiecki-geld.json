@@ -1,6 +1,7 @@
 [
   {
     "pl": "gotówka",
+    "display": "das Bargeld",
     "en": [
       "das Bargeld"
     ],
@@ -8,6 +9,7 @@
   },
   {
     "pl": "drobne pieniądze",
+    "display": "das Kleingeld",
     "en": [
       "das Kleingeld"
     ],
@@ -15,6 +17,7 @@
   },
   {
     "pl": "reszta (pieniądze)",
+    "display": "das Rückgeld",
     "en": [
       "das Rückgeld"
     ],
@@ -22,6 +25,7 @@
   },
   {
     "pl": "potrzebować",
+    "display": "brauchen",
     "en": [
       "brauchen"
     ],
@@ -29,6 +33,7 @@
   },
   {
     "pl": "płacić gotówką",
+    "display": "bar zahlen",
     "en": [
       "bar zahlen"
     ],
@@ -36,6 +41,7 @@
   },
   {
     "pl": "das Bargeld",
+    "display": "gotówka",
     "en": [
       "gotówka"
     ],
@@ -43,6 +49,7 @@
   },
   {
     "pl": "das Kleingeld",
+    "display": "drobne pieniądze",
     "en": [
       "drobne pieniądze"
     ],
@@ -50,6 +57,7 @@
   },
   {
     "pl": "das Rückgeld",
+    "display": "reszta",
     "en": [
       "reszta"
     ],
@@ -57,6 +65,7 @@
   },
   {
     "pl": "brauchen",
+    "display": "potrzebować",
     "en": [
       "potrzebować"
     ],
@@ -64,6 +73,7 @@
   },
   {
     "pl": "bar zahlen",
+    "display": "płacić gotówką",
     "en": [
       "płacić gotówką"
     ],
@@ -71,6 +81,7 @@
   },
   {
     "pl": "zbliżeniowo",
+    "display": "kontaktlos",
     "en": [
       "kontaktlos"
     ],
@@ -78,6 +89,7 @@
   },
   {
     "pl": "wprowadzać",
+    "display": "eingeben",
     "en": [
       "eingeben"
     ],
@@ -85,6 +97,7 @@
   },
   {
     "pl": "naciskać klawisz",
+    "display": "auf die Taste drücken",
     "en": [
       "auf die Taste drücken"
     ],
@@ -92,6 +105,7 @@
   },
   {
     "pl": "kontaktlos",
+    "display": "zbliżeniowo",
     "en": [
       "zbliżeniowo"
     ],
@@ -99,6 +113,7 @@
   },
   {
     "pl": "eingeben",
+    "display": "wprowadzać",
     "en": [
       "wprowadzać"
     ],
@@ -106,6 +121,7 @@
   },
   {
     "pl": "auf die Taste drücken",
+    "display": "naciskać klawisz",
     "en": [
       "naciskać klawisz"
     ],
@@ -113,6 +129,7 @@
   },
   {
     "pl": "bankomat",
+    "display": "der Geldautomat",
     "en": [
       "der Geldautomat"
     ],
@@ -120,6 +137,7 @@
   },
   {
     "pl": "prowadzenie konta",
+    "display": "die Kontoführung",
     "en": [
       "die Kontoführung"
     ],
@@ -127,6 +145,7 @@
   },
   {
     "pl": "dowód osobisty",
+    "display": "der Personalausweis",
     "en": [
       "der Personalausweis"
     ],
@@ -134,6 +153,7 @@
   },
   {
     "pl": "konto oszczędnościowe",
+    "display": "das Sparkonto",
     "en": [
       "das Sparkonto"
     ],
@@ -141,6 +161,7 @@
   },
   {
     "pl": "podpis",
+    "display": "die Unterschrift",
     "en": [
       "die Unterschrift"
     ],
@@ -148,6 +169,7 @@
   },
   {
     "pl": "podejmować (pieniądze)",
+    "display": "abheben",
     "en": [
       "abheben"
     ],
@@ -155,6 +177,7 @@
   },
   {
     "pl": "otwierać (konto)",
+    "display": "eröffnen",
     "en": [
       "eröffnen"
     ],
@@ -162,6 +185,7 @@
   },
   {
     "pl": "dostać kartę płatniczą",
+    "display": "eine Bankkarte bekommen",
     "en": [
       "eine Bankkarte bekommen"
     ],
@@ -169,6 +193,7 @@
   },
   {
     "pl": "der Geldautomat",
+    "display": "bankomat",
     "en": [
       "bankomat"
     ],
@@ -176,6 +201,7 @@
   },
   {
     "pl": "die Kontoführung",
+    "display": "prowadzenie konta",
     "en": [
       "prowadzenie konta"
     ],
@@ -183,6 +209,7 @@
   },
   {
     "pl": "der Personalausweis",
+    "display": "dowód osobisty",
     "en": [
       "dowód osobisty"
     ],
@@ -190,6 +217,7 @@
   },
   {
     "pl": "das Sparkonto",
+    "display": "konto oszczędnościowe",
     "en": [
       "konto oszczędnościowe"
     ],
@@ -197,6 +225,7 @@
   },
   {
     "pl": "die Unterschrift",
+    "display": "podpis",
     "en": [
       "podpis"
     ],
@@ -204,6 +233,7 @@
   },
   {
     "pl": "abheben",
+    "display": "podejmować",
     "en": [
       "podejmować"
     ],
@@ -211,6 +241,7 @@
   },
   {
     "pl": "eröffnen",
+    "display": "otwierać",
     "en": [
       "otwierać"
     ],
@@ -218,6 +249,7 @@
   },
   {
     "pl": "eine Bankkarte bekommen",
+    "display": "dostać kartę płatniczą",
     "en": [
       "dostać kartę płatniczą"
     ],
@@ -225,6 +257,7 @@
   },
   {
     "pl": "kwota",
+    "display": "der Betrag",
     "en": [
       "der Betrag"
     ],
@@ -232,6 +265,7 @@
   },
   {
     "pl": "numer PIN",
+    "display": "die Geheimzahl",
     "en": [
       "die Geheimzahl"
     ],
@@ -239,6 +273,7 @@
   },
   {
     "pl": "potwierdzać",
+    "display": "bestätigen",
     "en": [
       "bestätigen"
     ],
@@ -246,6 +281,7 @@
   },
   {
     "pl": "wziąć, odebrać",
+    "display": "entnehmen",
     "en": [
       "entnehmen"
     ],
@@ -253,6 +289,7 @@
   },
   {
     "pl": "der Betrag",
+    "display": "kwota",
     "en": [
       "kwota"
     ],
@@ -260,6 +297,7 @@
   },
   {
     "pl": "die Geheimzahl",
+    "display": "numer PIN",
     "en": [
       "numer PIN"
     ],
@@ -267,6 +305,7 @@
   },
   {
     "pl": "bestätigen",
+    "display": "potwierdzać",
     "en": [
       "potwierdzać"
     ],
@@ -274,6 +313,7 @@
   },
   {
     "pl": "wziąć, odebrać",
+    "display": "entnehmen",
     "en": [
       "entnehmen"
     ],
@@ -281,6 +321,7 @@
   },
   {
     "pl": "długi",
+    "display": "die Schulden",
     "en": [
       "die Schulden"
     ],
@@ -288,6 +329,7 @@
   },
   {
     "pl": "kieszonkowe",
+    "display": "das Taschengeld",
     "en": [
       "das Taschengeld"
     ],
@@ -295,6 +337,7 @@
   },
   {
     "pl": "wydawać",
+    "display": "ausgeben",
     "en": [
       "ausgeben"
     ],
@@ -302,6 +345,7 @@
   },
   {
     "pl": "obchodzić się",
+    "display": "umgehen",
     "en": [
       "umgehen"
     ],
@@ -309,6 +353,7 @@
   },
   {
     "pl": "zarabiać",
+    "display": "verdienen",
     "en": [
       "verdienen"
     ],
@@ -316,6 +361,7 @@
   },
   {
     "pl": "die Schulden",
+    "display": "długi",
     "en": [
       "długi"
     ],
@@ -323,6 +369,7 @@
   },
   {
     "pl": "das Taschengeld",
+    "display": "kieszonkowe",
     "en": [
       "kieszonkowe"
     ],
@@ -330,6 +377,7 @@
   },
   {
     "pl": "ausgeben",
+    "display": "wydawać",
     "en": [
       "wydawać"
     ],
@@ -337,6 +385,7 @@
   },
   {
     "pl": "umgehen",
+    "display": "obchodzić się",
     "en": [
       "obchodzić się"
     ],
@@ -344,6 +393,7 @@
   },
   {
     "pl": "verdienen",
+    "display": "zarabiać",
     "en": [
       "zarabiać"
     ],
