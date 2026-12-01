@@ -1,437 +1,628 @@
 [
   {
     "pl": "być",
-    "en": "be, was/were, been",
+    "en": [
+      "be, was, been",
+      "be, were, been"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "zostać",
-    "en": "become, became, become",
+    "en": [
+      "become, became, become"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "zaczynać",
-    "en": "begin, began, begun",
+    "en": [
+      "begin, began, begun"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "zginać",
-    "en": "bend, bent, bent",
+    "en": [
+      "bend, bent, bent"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "gryźć",
-    "en": "bite, bit, bitten",
+    "en": [
+      "bite, bit, bitten"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "dmuchać",
-    "en": "blow, blew, blown",
+    "en": [
+      "blow, blew, blown"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "łamać",
-    "en": "break, broke, broken",
+    "en": [
+      "break, broke, broken"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "przynosić",
-    "en": "bring, brought, brought",
+    "en": [
+      "bring, brought, brought"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "budować",
-    "en": "build, built, built",
+    "en": [
+      "build, built, built"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "palić",
-    "en": "burn, burned/burnt, burned/burnt",
+    "en": [
+      "burn, burned, burned",
+      "burn, burned, burnt",
+      "burn, burnt, burned",
+      "burn, burnt, burnt"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "kupować",
-    "en": "buy, bought, bought",
+    "en": [
+      "buy, bought, bought"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "móc",
-    "en": "can, could, been able to",
+    "en": [
+      "can, could, been able to"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "łapać",
-    "en": "catch, caught, caught",
+    "en": [
+      "catch, caught, caught"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "wybierać",
-    "en": "choose, chose, chosen",
+    "en": [
+      "choose, chose, chosen"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "przychodzić",
-    "en": "come, came, come",
+    "en": [
+      "come, came, come"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "kosztować",
-    "en": "cost, cost, cost",
+    "en": [
+      "cost, cost, cost"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "ciąć",
-    "en": "cut, cut, cut",
+    "en": [
+      "cut, cut, cut"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "robić",
-    "en": "do, did, done",
+    "en": [
+      "do, did, done"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "rysować",
-    "en": "draw, drew, drawn",
+    "en": [
+      "draw, drew, drawn"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "pić",
-    "en": "drink, drank, drunk",
+    "en": [
+      "drink, drank, drunk"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "jeździć",
-    "en": "drive, drove, driven",
+    "en": [
+      "drive, drove, driven"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "jeść",
-    "en": "eat, ate, eaten",
+    "en": [
+      "eat, ate, eaten"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "upadać",
-    "en": "fall, fell, fallen",
+    "en": [
+      "fall, fell, fallen"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "czuć",
-    "en": "feel, felt, felt",
+    "en": [
+      "feel, felt, felt"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "walczyć",
-    "en": "fight, fought, fought",
+    "en": [
+      "fight, fought, fought"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "znajdować",
-    "en": "find, found, found",
+    "en": [
+      "find, found, found"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "latać",
-    "en": "fly, flew, flown",
+    "en": [
+      "fly, flew, flown"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "zapominać",
-    "en": "forget, forgot, forgotten",
+    "en": [
+      "forget, forgot, forgotten"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "dostawać",
-    "en": "get, got, got",
+    "en": [
+      "get, got, got"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "dawać",
-    "en": "give, gave, given",
+    "en": [
+      "give, gave, given"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "iść",
-    "en": "go, went, gone",
+    "en": [
+      "go, went, gone"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "rosnąć",
-    "en": "grow, grew, grown",
+    "en": [
+      "grow, grew, grown"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "wieszać",
-    "en": "hang, hung, hung",
+    "en": [
+      "hang, hung, hung"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "mieć",
-    "en": "have, had, had",
+    "en": [
+      "have, had, had"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "słyszeć",
-    "en": "hear, heard, heard",
+    "en": [
+      "hear, heard, heard"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "chować",
-    "en": "hide, hid, hidden",
+    "en": [
+      "hide, hid, hidden"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "uderzać",
-    "en": "hit, hit, hit",
+    "en": [
+      "hit, hit, hit"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "trzymać",
-    "en": "keep, kept, kept",
+    "en": [
+      "keep, kept, kept"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "wiedzieć/znać",
-    "en": "know, knew, known",
+    "en": [
+      "know, knew, known"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "kłaść",
-    "en": "lay, laid, laid",
+    "en": [
+      "lay, laid, laid"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "prowadzić",
-    "en": "lead, led, led",
+    "en": [
+      "lead, led, led"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "uczyć się",
-    "en": "learn, learned/learnt, learned/learnt",
+    "en": [
+      "learn, learned, learned",
+      "learn, learned, learnt",
+      "learn, learnt, learned",
+      "learn, learnt, learnt"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "zostawiać",
-    "en": "leave, left, left",
+    "en": [
+      "leave, left, left"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "pożyczać (komuś)",
-    "en": "lend, lent, lent",
+    "en": [
+      "lend, lent, lent"
+    ],
     "cat": "Czasowniki nieregularne - część 1"
   },
   {
     "pl": "tracić",
-    "en": "lose, lost, lost",
+    "en": [
+      "lose, lost, lost"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "robić/tworzyć",
-    "en": "make, made, made",
+    "en": [
+      "make, made, made"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "znaczyć",
-    "en": "mean, meant, meant",
+    "en": [
+      "mean, meant, meant"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "spotykać",
-    "en": "meet, met, met",
+    "en": [
+      "meet, met, met"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "przezwyciężyć",
-    "en": "overcome, overcame, overcome",
+    "en": [
+      "overcome, overcame, overcome"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "płacić",
-    "en": "pay, paid, paid",
+    "en": [
+      "pay, paid, paid"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "kłaść/stawiać",
-    "en": "put, put, put",
+    "en": [
+      "put, put, put"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "czytać",
-    "en": "read, read, read",
+    "en": [
+      "read, read, read"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "jeździć (konno/rowerem)",
-    "en": "ride, rode, ridden",
+    "en": [
+      "ride, rode, ridden"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "dzwonić",
-    "en": "ring, rang, rung",
+    "en": [
+      "ring, rang, rung"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "biegać",
-    "en": "run, ran, run",
+    "en": [
+      "run, ran, run"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "mówić",
-    "en": "say, said, said",
+    "en": [
+      "say, said, said"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "widzieć",
-    "en": "see, saw, seen",
+    "en": [
+      "see, saw, seen"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "sprzedawać",
-    "en": "sell, sold, sold",
+    "en": [
+      "sell, sold, sold"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "wysyłać",
-    "en": "send, sent, sent",
+    "en": [
+      "send, sent, sent"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "ustawiać",
-    "en": "set, set, set",
+    "en": [
+      "set, set, set"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "trząść",
-    "en": "shake, shook, shaken",
+    "en": [
+      "shake, shook, shaken"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "świecić",
-    "en": "shine, shone, shone",
+    "en": [
+      "shine, shone, shone"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "strzelać",
-    "en": "shoot, shot, shot",
+    "en": [
+      "shoot, shot, shot"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "pokazywać",
-    "en": "show, showed, showed/shown",
+    "en": [
+      "show, showed, showed",
+      "show, showed, shown"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "zamykać",
-    "en": "shut, shut, shut",
+    "en": [
+      "shut, shut, shut"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "śpiewać",
-    "en": "sing, sang, sung",
+    "en": [
+      "sing, sang, sung"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "tonąć",
-    "en": "sink, sank, sunk",
+    "en": [
+      "sink, sank, sunk"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "siedzieć",
-    "en": "sit, sat, sat",
+    "en": [
+      "sit, sat, sat"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "spać",
-    "en": "sleep, slept, slept",
+    "en": [
+      "sleep, slept, slept"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "wąchać",
-    "en": "smell, smelled/smelt, smelled/smelt",
+    "en": [
+      "smell, smelled, smelled",
+      "smell, smelled, smelt",
+      "smell, smelt, smelled",
+      "smell, smelt, smelt"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "mówić",
-    "en": "speak, spoke, spoken",
+    "en": [
+      "speak, spoke, spoken"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "literować",
-    "en": "spell, spelled/spelt, spelled/spelt",
+    "en": [
+      "spell, spelled, spelled",
+      "spell, spelled, spelt",
+      "spell, spelt, spelled",
+      "spell, spelt, spelt"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "wydawać",
-    "en": "spend, spent, spent",
+    "en": [
+      "spend, spent, spent"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "rozlewać",
-    "en": "spill, spilled/spilt, spilled/spilt",
+    "en": [
+      "spill, spilled, spilled",
+      "spill, spilled, spilt",
+      "spill, spilt, spilled",
+      "spill, spilt, spilt"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "stać",
-    "en": "stand, stood, stood",
+    "en": [
+      "stand, stood, stood"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "kraść",
-    "en": "steal, stole, stolen",
+    "en": [
+      "steal, stole, stolen"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "pływać",
-    "en": "swim, swam, swum",
+    "en": [
+      "swim, swam, swum"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "brać",
-    "en": "take, took, taken",
+    "en": [
+      "take, took, taken"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "uczyć",
-    "en": "teach, taught, taught",
+    "en": [
+      "teach, taught, taught"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "mówić/opowiadać",
-    "en": "tell, told, told",
+    "en": [
+      "tell, told, told"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "myśleć",
-    "en": "think, thought, thought",
+    "en": [
+      "think, thought, thought"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "rzucać",
-    "en": "throw, threw, thrown",
+    "en": [
+      "throw, threw, thrown"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "rozumieć",
-    "en": "understand, understood, understood",
+    "en": [
+      "understand, understood, understood"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "budzić się",
-    "en": "wake, woke, woken",
+    "en": [
+      "wake, woke, woken"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "nosić/ubierać",
-    "en": "wear, wore, worn",
+    "en": [
+      "wear, wore, worn"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "wygrywać",
-    "en": "win, won, won",
+    "en": [
+      "win, won, won"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   },
   {
     "pl": "pisać",
-    "en": "write, wrote, written",
+    "en": [
+      "write, wrote, written"
+    ],
     "cat": "Czasowniki nieregularne - część 2"
   }
 ]

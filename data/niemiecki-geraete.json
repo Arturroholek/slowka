@@ -1,31 +1,205 @@
 [
-  {"pl":"codzienność", "en":"Alltag", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"wiertarka", "en":"Bohrmaschine", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"lokomotywa parowa", "en":"Dampflokomotive", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"wynalazca", "en":"Erfinder", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"wynalazek", "en":"Erfindung", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"aparat fotograficzny", "en":"Fotoapparat", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"urządzenie", "en":"Gerät", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"lodówka", "en":"Kühlschrank", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"laser", "en":"Laser", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"pendrive", "en":"USB-Stick", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"narzędzie", "en":"Werkzeug", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"pasta do zębów", "en":"Zahnpasta", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"rozwiązywać", "en":"lösen", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"używać", "en":"nutzen", "cat":"Przedmioty i wynalazki (Lektion 1)"},
-  {"pl":"suszarka do włosów", "en":"Föhn", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"ekspres do kawy", "en":"Kaffeemaschine", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"aparat fotograficzny", "en":"Kamera", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"ładowarka", "en":"Ladegerät", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"mikrofalówka", "en":"Mikrowelle", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"mikser", "en":"Mixer", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"obiektyw", "en":"Objektiv", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"apteczka podróżna", "en":"Reiseapotheke", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"rzecz", "en":"Sache", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"latarka", "en":"Taschenlampe", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"toster", "en":"Toaster", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"czajnik elektryczny", "en":"Wasserkocher", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"pożyczać", "en":"leihen", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"naprawiać", "en":"reparieren", "cat":"Urządzenia (Lektion 2)"},
-  {"pl":"suszyć", "en":"trocknen", "cat":"Urządzenia (Lektion 2)"}
+  {
+    "pl": "codzienność",
+    "en": [
+      "Alltag"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "wiertarka",
+    "en": [
+      "Bohrmaschine"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "lokomotywa parowa",
+    "en": [
+      "Dampflokomotive"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "wynalazca",
+    "en": [
+      "Erfinder"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "wynalazek",
+    "en": [
+      "Erfindung"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "aparat fotograficzny",
+    "en": [
+      "Fotoapparat"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "urządzenie",
+    "en": [
+      "Gerät"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "lodówka",
+    "en": [
+      "Kühlschrank"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "laser",
+    "en": [
+      "Laser"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "pendrive",
+    "en": [
+      "USB-Stick"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "narzędzie",
+    "en": [
+      "Werkzeug"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "pasta do zębów",
+    "en": [
+      "Zahnpasta"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "rozwiązywać",
+    "en": [
+      "lösen"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "używać",
+    "en": [
+      "nutzen"
+    ],
+    "cat": "Przedmioty i wynalazki (Lektion 1)"
+  },
+  {
+    "pl": "suszarka do włosów",
+    "en": [
+      "Föhn"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "ekspres do kawy",
+    "en": [
+      "Kaffeemaschine"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "aparat fotograficzny",
+    "en": [
+      "Kamera"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "ładowarka",
+    "en": [
+      "Ladegerät"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "mikrofalówka",
+    "en": [
+      "Mikrowelle"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "mikser",
+    "en": [
+      "Mixer"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "obiektyw",
+    "en": [
+      "Objektiv"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "apteczka podróżna",
+    "en": [
+      "Reiseapotheke"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "rzecz",
+    "en": [
+      "Sache"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "latarka",
+    "en": [
+      "Taschenlampe"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "toster",
+    "en": [
+      "Toaster"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "czajnik elektryczny",
+    "en": [
+      "Wasserkocher"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "pożyczać",
+    "en": [
+      "leihen"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "naprawiać",
+    "en": [
+      "reparieren"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  },
+  {
+    "pl": "suszyć",
+    "en": [
+      "trocknen"
+    ],
+    "cat": "Urządzenia (Lektion 2)"
+  }
 ]

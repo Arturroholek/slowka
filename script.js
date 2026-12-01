@@ -37,7 +37,22 @@ function saveHardAll(obj){
   try{ localStorage.setItem(HARD_KEY, JSON.stringify(obj)); }catch(e){}
 }
 function subjectKey(){ return activeSubject ? (activeSubject.id || activeSubject.file) : ''; }
-function wordKey(w){ return w.pl+'|'+w.en; }
+function wordKey(w){ return w.pl+'|'+answersOf(w)[0]; }
+
+// Trudne słówka zapisane w starym formacie (pl|en jako tekst) -> nowy klucz
+function migrateHard(){
+  var all=loadHardAll(), key=subjectKey(), list=all[key];
+  if(!list||!list.length) return;
+  var changed=false;
+  var out=list.map(function(k){
+    if(words.some(function(w){ return wordKey(w)===k; })) return k;
+    var pl=k.split('|')[0];
+    var m=words.filter(function(w){ return w.pl===pl; });
+    if(m.length===1){ changed=true; return wordKey(m[0]); }
+    return k;
+  });
+  if(changed){ all[key]=out; saveHardAll(all); }
+}
 
 function isHard(w){
   var list=loadHardAll()[subjectKey()]||[];
@@ -65,31 +80,37 @@ function shuffle(arr){
   return a;
 }
 
-// Normalizuje tekst: usuwa przecinki, ujednolica ukośniki i spacje
+// Pole "en" to tablica wszystkich poprawnych wersji odpowiedzi.
+// (stary format - pojedynczy tekst - też działa)
+function answersOf(w){
+  return Array.isArray(w.en) ? w.en : [w.en];
+}
+
+// Normalizuje tekst: wielkość liter, a przecinki, ukośniki i spacje
+// traktuje tak samo ("be, was, been" = "be was been" = "be/was/been")
 function normAnswer(s){
-  return s.toLowerCase()
-          .replace(/,/g,' ')
-          .replace(/\s*\/\s*/g,'/')
+  return String(s).toLowerCase()
+          .replace(/[,\/]/g,' ')
           .replace(/\s+/g,' ')
           .trim();
 }
 
-// Buduje zbiór akceptowanych odpowiedzi z pola "en".
-function acceptableAnswers(en){
-  var set={};
-  set[normAnswer(en)]=true;
-  var forms=en.split(',').map(function(f){return f.trim();});
-  var combos=[''];
-  for(var i=0;i<forms.length;i++){
-    var alts=forms[i].split('/').map(function(a){return a.trim();});
-    var next=[];
-    for(var c=0;c<combos.length;c++)
-      for(var a=0;a<alts.length;a++)
-        next.push(combos[c]+(combos[c]?' ':'')+alts[a]);
-    combos=next;
-  }
-  for(var k=0;k<combos.length;k++) set[normAnswer(combos[k])]=true;
+// Zbiór akceptowanych odpowiedzi z tablicy "en".
+function acceptableAnswers(w){
+  var set={}, list=answersOf(w);
+  for(var i=0;i<list.length;i++) set[normAnswer(list[i])]=true;
   return set;
+}
+
+function escHtml(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+// Poprawna odpowiedź do wyświetlenia: pierwsza wersja + pozostałe
+function answerHtml(w){
+  var list=answersOf(w);
+  var html='<b>'+escHtml(list[0])+'</b>';
+  if(list.length>1) html+=' <span style="font-weight:400;opacity:.8">(też: '+list.slice(1).map(escHtml).join('; ')+')</span>';
+  return html;
 }
 
 function showScreen(id){
@@ -172,6 +193,7 @@ function loadSubject(idx){
     .then(function(r){ return r.json(); })
     .then(function(data){
       words = data;
+      migrateHard();
       buildCategoryData();
       showPicker();
     })
@@ -399,7 +421,7 @@ function check(){
   answered=true;
 
   // puste pole = "nie wiem" -> liczone jako błędna odpowiedź
-  var acc=acceptableAnswers(queue[current].en);
+  var acc=acceptableAnswers(queue[current]);
   var isCorrect=!!val&&acc[normAnswer(val)]===true;
 
   inp.disabled=true;
@@ -409,13 +431,13 @@ function check(){
     sessionCorrect++;historyBits[current]=true;
     inp.classList.add('correct');
     fb.className='feedback correct-fb show';
-    fb.innerHTML='<span>✓</span> Świetnie! <b>'+queue[current].en+'</b>';
+    fb.innerHTML='<span>✓</span> Świetnie! '+answerHtml(queue[current]);
     document.getElementById('scoreDisplay').textContent=sessionCorrect;
   } else {
     historyBits[current]=false;wrongQueue.push(queue[current]);
     inp.classList.add('wrong');
     fb.className='feedback wrong-fb show';
-    fb.innerHTML='<span>✗</span> Poprawna: <b>'+queue[current].en+'</b>';
+    fb.innerHTML='<span>✗</span> Poprawna: '+answerHtml(queue[current]);
   }
   document.getElementById('progressFill').style.width=((current+1)/queue.length*100)+'%';
   document.getElementById('nextBtn').className='next-btn show';
