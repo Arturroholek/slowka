@@ -102,7 +102,7 @@ function normAnswer(s){
 // Zbiór akceptowanych odpowiedzi z tablicy "en".
 function acceptableAnswers(w){
   var set={}, list=answersOf(w);
-  for(var i=0;i<list.length;i++) set[normAnswer(list[i])]=true;
+  for(var i=0;i<list.length;i++) set[normAnswer(list[i])]=true; set[normAnswer(w.display)]=true;
   return set;
 }
 
