@@ -1,4 +1,12 @@
-[ 
+[ {
+  "id": "angielski-praca",
+  "name": "Angielski – Praca",
+  "emoji": "💼",
+  "desc": "Zawody, szukanie pracy, warunki zatrudnienia i kariera",
+  "file": "data/angielski-praca.json",
+  "lang": "en",
+  "question": "Przetłumacz na angielski"
+},
   {
     "id": "ang-zaw-k1-s171",
     "name": "Angielski zawodowy – K1 s.171",
