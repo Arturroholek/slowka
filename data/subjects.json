@@ -1,4 +1,5 @@
-[ {
+[ 
+  {
   "id": "angielski-praca",
   "name": "Angielski – Praca",
   "emoji": "💼",
@@ -15,5 +16,14 @@
     "file": "data/ang_zaw_k1_s171.json",
     "lang": "en",
     "question": "Przetłumacz na angielski"
-  }
+},
+  {
+  "id": "niemiecki-praca-zawod",
+  "name": "Niemiecki – Praca i zawód",
+  "emoji": "💼",
+  "desc": "Zawody, cechy charakteru, prace dodatkowe i ogłoszenia o pracę",
+  "file": "data/niemiecki-praca-zawod.json",
+  "lang": "de",
+  "question": "Przetłumacz na niemiecki"
+}
 ]
